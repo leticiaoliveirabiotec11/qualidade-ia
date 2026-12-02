@@ -1,0 +1,1141 @@
+texto,categoria
+chegou molhado por causa da chuva no transporte!!,Avaria no transporte
+preciso de ajuda: o pedido chegou trocado com o de outro cliente. favor verificar,Pedido errado
+"o tecido rasgou com pouco uso, qualidade muito baixa. favor verificar",Defeito no tecido
+"bom dia, o rastreio esta parado ha dias. isso prejudicou nosso cliente",Atraso na entrega
+a cor desbotou na primeira lavagem. favor verificar,Cor divergente
+"boa tarde, chegou com fios puxados e manchas no rolo. quero a troca",Defeito no tecido
+"boa tarde, pedi azul marinho e veio um azul bem mais claro. aguardo retorno",Cor divergente
+"o tecido rasgou com pouco uso, qualidade muito baixa!!",Defeito no tecido
+reclamacao: o rolo chegou amassado e marcado pela fita,Avaria no transporte
+reclamacao: encontramos falhas na trama ao longo da peca.,Defeito no tecido
+preciso de ajuda: recebi um produto diferente do que pedi. aguardo retorno,Pedido errado
+"reclamacao: o tecido rasgou com pouco uso, qualidade muito baixa.",Defeito no tecido
+"pessoal, o rolo veio com menos metros do que o informado. isso prejudicou nosso cliente",Metragem incorreta
+"boa tarde, chegou molhado por causa da chuva no transporte. quero a troca",Avaria no transporte
+"bom dia, prometeram para segunda e so chegou na sexta. aguardo retorno",Atraso na entrega
+reclamacao: o pedido chegou trocado com o de outro cliente.,Pedido errado
+preciso de ajuda: pedi azul marinho e veio um azul bem mais claro. isso prejudicou nosso cliente,Cor divergente
+"boa tarde, chegou molhado por causa da chuva no transporte.",Avaria no transporte
+preciso de ajuda: a largura do tecido esta menor do que a especificada!!,Metragem incorreta
+"boa tarde, o vermelho chegou puxando para o laranja. quero a troca",Cor divergente
+reclamacao: o acabamento do tecido esta com defeito e embolinhando. quero a troca,Defeito no tecido
+"pessoal, o rolo veio com menos metros do que o informado. aguardo retorno",Metragem incorreta
+preciso de ajuda: mandaram a referencia errada. aguardo retorno,Pedido errado
+preciso de ajuda: veio com mancha de oleo no meio do rolo. favor verificar,Defeito no tecido
+"pessoal, veio com mancha de oleo no meio do rolo e tambem o vermelho chegou puxando para o laranja. aguardo retorno",Defeito no tecido
+o acabamento do tecido esta com defeito e embolinhando. aguardo retorno,Defeito no tecido
+"pessoal, a tonalidade variou de um rolo para o outro. quero a troca",Cor divergente
+"boa tarde, o acabamento do tecido esta com defeito e embolinhando e tambem faltaram cerca de 5 metros no rolo. aguardo retorno",Defeito no tecido
+"pessoal, chegou com fios puxados e manchas no rolo e tambem o vermelho chegou puxando para o laranja. favor verificar",Defeito no tecido
+preciso de ajuda: veio com mancha de oleo no meio do rolo. favor verificar,Defeito no tecido
+"bom dia, veio com mancha de oleo no meio do rolo e tambem o pedido chegou trocado com o de outro cliente",Defeito no tecido
+"ola, o tom esta diferente do lote anterior e tambem a metragem da nota nao confere com a medida real.",Cor divergente
+"boa tarde, o tom esta diferente do lote anterior e tambem encontramos falhas na trama ao longo da peca. quero a troca",Cor divergente
+preciso de ajuda: a tonalidade variou de um rolo para o outro. favor verificar,Cor divergente
+"boa tarde, embalagem rasgada e rolo sujo de poeira. aguardo retorno",Avaria no transporte
+reclamacao: chegou com fios puxados e manchas no rolo e tambem faltaram cerca de 5 metros no rolo!!,Defeito no tecido
+"pessoal, a caixa chegou amassada e o tecido molhado. favor verificar",Avaria no transporte
+"bom dia, a cor nao bate com o mostruario. aguardo retorno",Cor divergente
+preciso de ajuda: a tonalidade variou de um rolo para o outro. favor verificar,Cor divergente
+"ola, ainda nao recebi e o prazo ja venceu. quero a troca",Atraso na entrega
+reclamacao: o acabamento do tecido esta com defeito e embolinhando!!,Defeito no tecido
+faltaram cerca de 5 metros no rolo. aguardo retorno,Metragem incorreta
+reclamacao: veio viscose no lugar de linho.,Pedido errado
+"pessoal, veio com mancha de oleo no meio do rolo!!",Defeito no tecido
+"reclamacao: ainda nao recebi e o prazo ja venceu e tambem o tecido rasgou com pouco uso, qualidade muito baixa",Atraso na entrega
+reclamacao: chegou com fios puxados e manchas no rolo e tambem a quantidade de rolos nao confere com o pedido.,Defeito no tecido
+reclamacao: encontramos falhas na trama ao longo da peca. aguardo retorno,Defeito no tecido
+"boa tarde, o pedido chegou trocado com o de outro cliente. favor verificar",Pedido errado
+preciso de ajuda: veio viscose no lugar de linho. favor verificar,Pedido errado
+"bom dia, comprei 50 metros e recebi 46. isso prejudicou nosso cliente",Metragem incorreta
+reclamacao: o rolo chegou amassado e marcado pela fita.,Avaria no transporte
+preciso de ajuda: o vermelho chegou puxando para o laranja!!,Cor divergente
+"ola, medimos o rolo e a metragem estava errada. quero a troca",Metragem incorreta
+"boa tarde, a transportadora entregou a caixa toda danificada!!",Avaria no transporte
+a entrega atrasou e perdemos a producao. aguardo retorno,Atraso na entrega
+"reclamacao: o tecido rasgou com pouco uso, qualidade muito baixa e tambem a metragem da nota nao confere com a medida real!!",Defeito no tecido
+"pessoal, prometeram para segunda e so chegou na sexta. aguardo retorno",Atraso na entrega
+"pessoal, o acabamento do tecido esta com defeito e embolinhando!!",Defeito no tecido
+"reclamacao: o tecido rasgou com pouco uso, qualidade muito baixa e tambem a tonalidade variou de um rolo para o outro.",Defeito no tecido
+"ola, o tom esta diferente do lote anterior!!",Cor divergente
+reclamacao: embalagem rasgada e rolo sujo de poeira e tambem a largura do tecido esta menor do que a especificada. aguardo retorno,Avaria no transporte
+"boa tarde, comprei 50 metros e recebi 46",Metragem incorreta
+"boa tarde, encontramos falhas na trama ao longo da peca. favor verificar",Defeito no tecido
+preciso de ajuda: a cor nao bate com o mostruario e tambem recebi um produto diferente do que pedi. quero a troca,Cor divergente
+"pessoal, prometeram para segunda e so chegou na sexta. favor verificar",Atraso na entrega
+"ola, o rolo veio com menos metros do que o informado. favor verificar",Metragem incorreta
+"pessoal, faltaram cerca de 5 metros no rolo. isso prejudicou nosso cliente",Metragem incorreta
+"boa tarde, a cor desbotou na primeira lavagem!!",Cor divergente
+a cor desbotou na primeira lavagem e tambem a caixa chegou amassada e o tecido molhado. aguardo retorno,Cor divergente
+"pessoal, embalagem rasgada e rolo sujo de poeira. aguardo retorno",Avaria no transporte
+preciso de ajuda: o vermelho chegou puxando para o laranja e tambem comprei 50 metros e recebi 46!!,Cor divergente
+"reclamacao: atrasou de novo, terceira vez este mes e tambem o rolo chegou amassado e marcado pela fita. isso prejudicou nosso cliente",Atraso na entrega
+"bom dia, o rolo chegou amassado e marcado pela fita",Avaria no transporte
+a caixa chegou amassada e o tecido molhado e tambem pedi azul marinho e veio um azul bem mais claro.,Avaria no transporte
+"ola, a cor desbotou na primeira lavagem!!",Cor divergente
+"ola, veio com mancha de oleo no meio do rolo. quero a troca",Defeito no tecido
+preciso de ajuda: a caixa chegou amassada e o tecido molhado!!,Avaria no transporte
+"ola, o vermelho chegou puxando para o laranja",Cor divergente
+"bom dia, a cor desbotou na primeira lavagem",Cor divergente
+veio com mancha de oleo no meio do rolo. quero a troca,Defeito no tecido
+chegou com fios puxados e manchas no rolo. quero a troca,Defeito no tecido
+"boa tarde, o tecido veio com furos em varios pontos e tambem a entrega atrasou e perdemos a producao. isso prejudicou nosso cliente",Defeito no tecido
+enviaram a estampa errada. quero a troca,Pedido errado
+"ola, a metragem da nota nao confere com a medida real!!",Metragem incorreta
+"boa tarde, a cor desbotou na primeira lavagem. isso prejudicou nosso cliente",Cor divergente
+pedi azul marinho e veio um azul bem mais claro.,Cor divergente
+"bom dia, comprei 50 metros e recebi 46",Metragem incorreta
+"bom dia, a cor desbotou na primeira lavagem.",Cor divergente
+"pessoal, encontramos falhas na trama ao longo da peca. isso prejudicou nosso cliente",Defeito no tecido
+"boa tarde, o tom esta diferente do lote anterior e tambem o pedido chegou duas semanas depois do prazo",Cor divergente
+"bom dia, a quantidade de rolos nao confere com o pedido",Pedido errado
+preciso de ajuda: ainda nao recebi e o prazo ja venceu.,Atraso na entrega
+o rolo veio com menos metros do que o informado,Metragem incorreta
+preciso de ajuda: veio com mancha de oleo no meio do rolo. isso prejudicou nosso cliente,Defeito no tecido
+"ola, a tonalidade variou de um rolo para o outro e tambem o rolo chegou amassado e marcado pela fita. isso prejudicou nosso cliente",Cor divergente
+"pessoal, a cor nao bate com o mostruario",Cor divergente
+preciso de ajuda: o tecido veio com furos em varios pontos. favor verificar,Defeito no tecido
+preciso de ajuda: a cor nao bate com o mostruario. quero a troca,Cor divergente
+"boa tarde, a cor desbotou na primeira lavagem e tambem embalagem rasgada e rolo sujo de poeira",Cor divergente
+"boa tarde, o rolo chegou amassado e marcado pela fita",Avaria no transporte
+"boa tarde, o rolo veio com menos metros do que o informado. quero a troca",Metragem incorreta
+"ola, veio com mancha de oleo no meio do rolo. favor verificar",Defeito no tecido
+"bom dia, o rastreio esta parado ha dias",Atraso na entrega
+"boa tarde, o rolo chegou amassado e marcado pela fita. isso prejudicou nosso cliente",Avaria no transporte
+"bom dia, medimos o rolo e a metragem estava errada",Metragem incorreta
+"boa tarde, encontramos falhas na trama ao longo da peca e tambem recebi um produto diferente do que pedi.",Defeito no tecido
+o tecido veio com furos em varios pontos. quero a troca,Defeito no tecido
+preciso de ajuda: pedi azul marinho e veio um azul bem mais claro e tambem chegou molhado por causa da chuva no transporte,Cor divergente
+"ola, a transportadora entregou a caixa toda danificada e tambem a cor nao bate com o mostruario.",Avaria no transporte
+reclamacao: a cor nao bate com o mostruario e tambem o pedido chegou trocado com o de outro cliente,Cor divergente
+"ola, a tonalidade variou de um rolo para o outro. aguardo retorno",Cor divergente
+preciso de ajuda: a largura do tecido esta menor do que a especificada.,Metragem incorreta
+preciso de ajuda: a metragem da nota nao confere com a medida real. isso prejudicou nosso cliente,Metragem incorreta
+"pessoal, recebi um produto diferente do que pedi. favor verificar",Pedido errado
+reclamacao: medimos o rolo e a metragem estava errada.,Metragem incorreta
+"pessoal, embalagem rasgada e rolo sujo de poeira!!",Avaria no transporte
+"ola, a transportadora entregou a caixa toda danificada.",Avaria no transporte
+"bom dia, embalagem rasgada e rolo sujo de poeira. isso prejudicou nosso cliente",Avaria no transporte
+"reclamacao: o tecido rasgou com pouco uso, qualidade muito baixa. isso prejudicou nosso cliente",Defeito no tecido
+encontramos falhas na trama ao longo da peca e tambem o pedido chegou trocado com o de outro cliente!!,Defeito no tecido
+"boa tarde, o tecido rasgou com pouco uso, qualidade muito baixa",Defeito no tecido
+"ola, o acabamento do tecido esta com defeito e embolinhando",Defeito no tecido
+"bom dia, a cor nao bate com o mostruario. isso prejudicou nosso cliente",Cor divergente
+"boa tarde, embalagem rasgada e rolo sujo de poeira.",Avaria no transporte
+preciso de ajuda: o tom esta diferente do lote anterior.,Cor divergente
+preciso de ajuda: o rastreio esta parado ha dias e tambem a quantidade de rolos nao confere com o pedido. isso prejudicou nosso cliente,Atraso na entrega
+"pessoal, a cor desbotou na primeira lavagem!!",Cor divergente
+"bom dia, recebi um produto diferente do que pedi!!",Pedido errado
+"bom dia, faltaram cerca de 5 metros no rolo. quero a troca",Metragem incorreta
+"boa tarde, medimos o rolo e a metragem estava errada. isso prejudicou nosso cliente",Metragem incorreta
+"bom dia, o vermelho chegou puxando para o laranja e tambem embalagem rasgada e rolo sujo de poeira!!",Cor divergente
+enviaram a estampa errada e tambem o rolo veio com menos metros do que o informado. quero a troca,Pedido errado
+veio com mancha de oleo no meio do rolo. aguardo retorno,Defeito no tecido
+preciso de ajuda: o vermelho chegou puxando para o laranja e tambem comprei 50 metros e recebi 46. quero a troca,Cor divergente
+"pessoal, o vermelho chegou puxando para o laranja. quero a troca",Cor divergente
+preciso de ajuda: veio com mancha de oleo no meio do rolo e tambem a caixa chegou amassada e o tecido molhado. favor verificar,Defeito no tecido
+"bom dia, a cor nao bate com o mostruario e tambem chegou molhado por causa da chuva no transporte. quero a troca",Cor divergente
+"boa tarde, a tonalidade variou de um rolo para o outro.",Cor divergente
+"ola, a quantidade de rolos nao confere com o pedido",Pedido errado
+"pessoal, enviaram a estampa errada!!",Pedido errado
+"preciso de ajuda: atrasou de novo, terceira vez este mes e tambem o rolo chegou amassado e marcado pela fita. quero a troca",Atraso na entrega
+"boa tarde, a cor desbotou na primeira lavagem e tambem encontramos falhas na trama ao longo da peca",Cor divergente
+"boa tarde, o tom esta diferente do lote anterior e tambem a caixa chegou amassada e o tecido molhado. favor verificar",Cor divergente
+"boa tarde, o tecido veio com furos em varios pontos. quero a troca",Defeito no tecido
+"bom dia, veio com mancha de oleo no meio do rolo",Defeito no tecido
+"bom dia, comprei 50 metros e recebi 46. quero a troca",Metragem incorreta
+o acabamento do tecido esta com defeito e embolinhando e tambem enviaram a estampa errada. quero a troca,Defeito no tecido
+"bom dia, veio com mancha de oleo no meio do rolo e tambem enviaram a estampa errada!!",Defeito no tecido
+"boa tarde, a metragem da nota nao confere com a medida real. favor verificar",Metragem incorreta
+"pessoal, o rolo chegou amassado e marcado pela fita.",Avaria no transporte
+reclamacao: o pedido chegou duas semanas depois do prazo e tambem veio com mancha de oleo no meio do rolo. aguardo retorno,Atraso na entrega
+"bom dia, encontramos falhas na trama ao longo da peca. isso prejudicou nosso cliente",Defeito no tecido
+"boa tarde, a cor desbotou na primeira lavagem.",Cor divergente
+"bom dia, a entrega atrasou e perdemos a producao. aguardo retorno",Atraso na entrega
+medimos o rolo e a metragem estava errada.,Metragem incorreta
+"bom dia, o tecido veio com furos em varios pontos e tambem o pedido chegou trocado com o de outro cliente!!",Defeito no tecido
+"pessoal, a entrega atrasou e perdemos a producao",Atraso na entrega
+preciso de ajuda: pedi azul marinho e veio um azul bem mais claro.,Cor divergente
+preciso de ajuda: medimos o rolo e a metragem estava errada!!,Metragem incorreta
+"boa tarde, o tom esta diferente do lote anterior e tambem prometeram para segunda e so chegou na sexta",Cor divergente
+preciso de ajuda: o rolo chegou amassado e marcado pela fita. quero a troca,Avaria no transporte
+"bom dia, chegou com fios puxados e manchas no rolo. quero a troca",Defeito no tecido
+"bom dia, a cor desbotou na primeira lavagem.",Cor divergente
+"boa tarde, o acabamento do tecido esta com defeito e embolinhando e tambem a metragem da nota nao confere com a medida real. aguardo retorno",Defeito no tecido
+o acabamento do tecido esta com defeito e embolinhando.,Defeito no tecido
+"boa tarde, medimos o rolo e a metragem estava errada. quero a troca",Metragem incorreta
+"ola, o rolo chegou amassado e marcado pela fita e tambem mandaram a referencia errada",Avaria no transporte
+preciso de ajuda: comprei 50 metros e recebi 46. quero a troca,Metragem incorreta
+"pessoal, o pedido chegou trocado com o de outro cliente. quero a troca",Pedido errado
+"preciso de ajuda: atrasou de novo, terceira vez este mes",Atraso na entrega
+"pessoal, o tecido veio com furos em varios pontos. favor verificar",Defeito no tecido
+preciso de ajuda: o rastreio esta parado ha dias.,Atraso na entrega
+mandaram a referencia errada.,Pedido errado
+"pessoal, veio com mancha de oleo no meio do rolo e tambem a quantidade de rolos nao confere com o pedido.",Defeito no tecido
+o acabamento do tecido esta com defeito e embolinhando e tambem chegou molhado por causa da chuva no transporte. favor verificar,Defeito no tecido
+reclamacao: o rolo chegou amassado e marcado pela fita e tambem a entrega atrasou e perdemos a producao,Avaria no transporte
+faltaram cerca de 5 metros no rolo. isso prejudicou nosso cliente,Metragem incorreta
+"pessoal, o acabamento do tecido esta com defeito e embolinhando. quero a troca",Defeito no tecido
+preciso de ajuda: a cor nao bate com o mostruario. isso prejudicou nosso cliente,Cor divergente
+"pessoal, embalagem rasgada e rolo sujo de poeira!!",Avaria no transporte
+"boa tarde, chegou com fios puxados e manchas no rolo. favor verificar",Defeito no tecido
+"pessoal, encontramos falhas na trama ao longo da peca. isso prejudicou nosso cliente",Defeito no tecido
+"pessoal, embalagem rasgada e rolo sujo de poeira e tambem a tonalidade variou de um rolo para o outro.",Avaria no transporte
+"bom dia, veio com mancha de oleo no meio do rolo. aguardo retorno",Defeito no tecido
+o tecido veio com furos em varios pontos e tambem o vermelho chegou puxando para o laranja!!,Defeito no tecido
+reclamacao: chegou molhado por causa da chuva no transporte!!,Avaria no transporte
+reclamacao: faltaram cerca de 5 metros no rolo. quero a troca,Metragem incorreta
+"pessoal, veio com mancha de oleo no meio do rolo. favor verificar",Defeito no tecido
+"reclamacao: atrasou de novo, terceira vez este mes. favor verificar",Atraso na entrega
+"ola, pedi azul marinho e veio um azul bem mais claro!!",Cor divergente
+"bom dia, prometeram para segunda e so chegou na sexta. quero a troca",Atraso na entrega
+"boa tarde, enviaram a estampa errada e tambem chegou molhado por causa da chuva no transporte. aguardo retorno",Pedido errado
+"boa tarde, o acabamento do tecido esta com defeito e embolinhando. isso prejudicou nosso cliente",Defeito no tecido
+"boa tarde, o vermelho chegou puxando para o laranja. quero a troca",Cor divergente
+"ola, o vermelho chegou puxando para o laranja.",Cor divergente
+"bom dia, prometeram para segunda e so chegou na sexta. aguardo retorno",Atraso na entrega
+"pessoal, o rolo veio com menos metros do que o informado e tambem a cor desbotou na primeira lavagem. isso prejudicou nosso cliente",Metragem incorreta
+"boa tarde, ainda nao recebi e o prazo ja venceu. aguardo retorno",Atraso na entrega
+"ola, chegou molhado por causa da chuva no transporte e tambem medimos o rolo e a metragem estava errada.",Avaria no transporte
+"ola, o vermelho chegou puxando para o laranja e tambem recebi um produto diferente do que pedi.",Cor divergente
+veio viscose no lugar de linho. isso prejudicou nosso cliente,Pedido errado
+"pessoal, a caixa chegou amassada e o tecido molhado",Avaria no transporte
+"ola, o tecido veio com furos em varios pontos. isso prejudicou nosso cliente",Defeito no tecido
+"preciso de ajuda: o tecido rasgou com pouco uso, qualidade muito baixa. favor verificar",Defeito no tecido
+a cor desbotou na primeira lavagem e tambem o rolo veio com menos metros do que o informado. isso prejudicou nosso cliente,Cor divergente
+preciso de ajuda: encontramos falhas na trama ao longo da peca!!,Defeito no tecido
+"pessoal, o acabamento do tecido esta com defeito e embolinhando. quero a troca",Defeito no tecido
+"ola, o pedido chegou duas semanas depois do prazo!!",Atraso na entrega
+preciso de ajuda: a cor nao bate com o mostruario e tambem chegou molhado por causa da chuva no transporte. quero a troca,Cor divergente
+reclamacao: encontramos falhas na trama ao longo da peca,Defeito no tecido
+"pessoal, encontramos falhas na trama ao longo da peca e tambem enviaram a estampa errada. favor verificar",Defeito no tecido
+"pessoal, a caixa chegou amassada e o tecido molhado e tambem encontramos falhas na trama ao longo da peca. aguardo retorno",Avaria no transporte
+"bom dia, o pacote veio violado e com o plastico furado e tambem o pedido chegou duas semanas depois do prazo. favor verificar",Avaria no transporte
+"bom dia, o tom esta diferente do lote anterior.",Cor divergente
+comprei 50 metros e recebi 46,Metragem incorreta
+reclamacao: faltaram cerca de 5 metros no rolo e tambem a tonalidade variou de um rolo para o outro. quero a troca,Metragem incorreta
+"ola, chegou molhado por causa da chuva no transporte",Avaria no transporte
+"boa tarde, veio viscose no lugar de linho. quero a troca",Pedido errado
+"pessoal, chegou com fios puxados e manchas no rolo.",Defeito no tecido
+reclamacao: encontramos falhas na trama ao longo da peca,Defeito no tecido
+"pessoal, a tonalidade variou de um rolo para o outro e tambem o pedido chegou trocado com o de outro cliente!!",Cor divergente
+"boa tarde, a cor nao bate com o mostruario. favor verificar",Cor divergente
+"ola, medimos o rolo e a metragem estava errada!!",Metragem incorreta
+reclamacao: encontramos falhas na trama ao longo da peca,Defeito no tecido
+"boa tarde, o vermelho chegou puxando para o laranja. isso prejudicou nosso cliente",Cor divergente
+reclamacao: veio com mancha de oleo no meio do rolo. favor verificar,Defeito no tecido
+o tom esta diferente do lote anterior e tambem chegou com fios puxados e manchas no rolo. aguardo retorno,Cor divergente
+preciso de ajuda: recebi um produto diferente do que pedi e tambem o acabamento do tecido esta com defeito e embolinhando.,Pedido errado
+"pessoal, o tecido veio com furos em varios pontos",Defeito no tecido
+"bom dia, comprei 50 metros e recebi 46. favor verificar",Metragem incorreta
+"ola, o pedido chegou trocado com o de outro cliente. aguardo retorno",Pedido errado
+"pessoal, o vermelho chegou puxando para o laranja!!",Cor divergente
+"bom dia, pedi azul marinho e veio um azul bem mais claro",Cor divergente
+reclamacao: o acabamento do tecido esta com defeito e embolinhando e tambem o rolo chegou amassado e marcado pela fita,Defeito no tecido
+"boa tarde, o rolo veio com menos metros do que o informado!!",Metragem incorreta
+"pessoal, enviaram a estampa errada.",Pedido errado
+preciso de ajuda: prometeram para segunda e so chegou na sexta!!,Atraso na entrega
+"ola, veio com mancha de oleo no meio do rolo e tambem a cor nao bate com o mostruario",Defeito no tecido
+"bom dia, o pacote veio violado e com o plastico furado e tambem medimos o rolo e a metragem estava errada.",Avaria no transporte
+"pessoal, o pacote veio violado e com o plastico furado. quero a troca",Avaria no transporte
+reclamacao: medimos o rolo e a metragem estava errada. isso prejudicou nosso cliente,Metragem incorreta
+"ola, o vermelho chegou puxando para o laranja. quero a troca",Cor divergente
+preciso de ajuda: a cor nao bate com o mostruario,Cor divergente
+preciso de ajuda: a cor nao bate com o mostruario. isso prejudicou nosso cliente,Cor divergente
+"pessoal, pedi azul marinho e veio um azul bem mais claro. favor verificar",Cor divergente
+reclamacao: ainda nao recebi e o prazo ja venceu. quero a troca,Atraso na entrega
+reclamacao: comprei 50 metros e recebi 46 e tambem veio com mancha de oleo no meio do rolo,Metragem incorreta
+reclamacao: a metragem da nota nao confere com a medida real.,Metragem incorreta
+"bom dia, chegou molhado por causa da chuva no transporte e tambem o tecido rasgou com pouco uso, qualidade muito baixa",Avaria no transporte
+reclamacao: o pacote veio violado e com o plastico furado e tambem o acabamento do tecido esta com defeito e embolinhando. favor verificar,Avaria no transporte
+a metragem da nota nao confere com a medida real.,Metragem incorreta
+a transportadora entregou a caixa toda danificada!!,Avaria no transporte
+o tecido veio com furos em varios pontos. aguardo retorno,Defeito no tecido
+"bom dia, o tecido veio com furos em varios pontos",Defeito no tecido
+"ola, a metragem da nota nao confere com a medida real!!",Metragem incorreta
+reclamacao: veio viscose no lugar de linho. favor verificar,Pedido errado
+preciso de ajuda: encontramos falhas na trama ao longo da peca. quero a troca,Defeito no tecido
+"boa tarde, veio com mancha de oleo no meio do rolo. favor verificar",Defeito no tecido
+recebi um produto diferente do que pedi. favor verificar,Pedido errado
+comprei 50 metros e recebi 46.,Metragem incorreta
+"boa tarde, a cor desbotou na primeira lavagem.",Cor divergente
+preciso de ajuda: o acabamento do tecido esta com defeito e embolinhando,Defeito no tecido
+"ola, a cor nao bate com o mostruario. quero a troca",Cor divergente
+"pessoal, o vermelho chegou puxando para o laranja!!",Cor divergente
+"pessoal, o vermelho chegou puxando para o laranja.",Cor divergente
+"bom dia, a largura do tecido esta menor do que a especificada. favor verificar",Metragem incorreta
+"pessoal, o rolo veio com menos metros do que o informado e tambem o pedido chegou trocado com o de outro cliente. favor verificar",Metragem incorreta
+medimos o rolo e a metragem estava errada e tambem a entrega atrasou e perdemos a producao,Metragem incorreta
+o vermelho chegou puxando para o laranja. aguardo retorno,Cor divergente
+"pessoal, enviaram a estampa errada e tambem a cor desbotou na primeira lavagem. isso prejudicou nosso cliente",Pedido errado
+"bom dia, a quantidade de rolos nao confere com o pedido e tambem o tom esta diferente do lote anterior. quero a troca",Pedido errado
+"ola, veio viscose no lugar de linho!!",Pedido errado
+preciso de ajuda: veio com mancha de oleo no meio do rolo. quero a troca,Defeito no tecido
+"preciso de ajuda: o tecido rasgou com pouco uso, qualidade muito baixa e tambem o tom esta diferente do lote anterior.",Defeito no tecido
+preciso de ajuda: encontramos falhas na trama ao longo da peca.,Defeito no tecido
+preciso de ajuda: comprei 50 metros e recebi 46 e tambem o rolo chegou amassado e marcado pela fita. favor verificar,Metragem incorreta
+"boa tarde, o tecido veio com furos em varios pontos. favor verificar",Defeito no tecido
+"reclamacao: o tecido rasgou com pouco uso, qualidade muito baixa",Defeito no tecido
+"bom dia, veio com mancha de oleo no meio do rolo. quero a troca",Defeito no tecido
+"ola, a cor nao bate com o mostruario. isso prejudicou nosso cliente",Cor divergente
+preciso de ajuda: chegou com fios puxados e manchas no rolo e tambem a tonalidade variou de um rolo para o outro. favor verificar,Defeito no tecido
+"boa tarde, encontramos falhas na trama ao longo da peca. favor verificar",Defeito no tecido
+"boa tarde, o tom esta diferente do lote anterior",Cor divergente
+"bom dia, comprei 50 metros e recebi 46. aguardo retorno",Metragem incorreta
+"bom dia, o pedido chegou duas semanas depois do prazo!!",Atraso na entrega
+"boa tarde, chegou com fios puxados e manchas no rolo. quero a troca",Defeito no tecido
+preciso de ajuda: comprei 50 metros e recebi 46!!,Metragem incorreta
+"bom dia, a cor nao bate com o mostruario e tambem o rastreio esta parado ha dias",Cor divergente
+"boa tarde, embalagem rasgada e rolo sujo de poeira. isso prejudicou nosso cliente",Avaria no transporte
+"ola, o tom esta diferente do lote anterior e tambem o pedido chegou duas semanas depois do prazo.",Cor divergente
+reclamacao: a cor nao bate com o mostruario!!,Cor divergente
+"boa tarde, o vermelho chegou puxando para o laranja!!",Cor divergente
+preciso de ajuda: a cor desbotou na primeira lavagem e tambem encontramos falhas na trama ao longo da peca. isso prejudicou nosso cliente,Cor divergente
+preciso de ajuda: o rolo veio com menos metros do que o informado. quero a troca,Metragem incorreta
+"bom dia, a caixa chegou amassada e o tecido molhado. aguardo retorno",Avaria no transporte
+preciso de ajuda: comprei 50 metros e recebi 46 e tambem a cor nao bate com o mostruario.,Metragem incorreta
+"bom dia, embalagem rasgada e rolo sujo de poeira.",Avaria no transporte
+"pessoal, a largura do tecido esta menor do que a especificada",Metragem incorreta
+"pessoal, a caixa chegou amassada e o tecido molhado. quero a troca",Avaria no transporte
+reclamacao: veio viscose no lugar de linho e tambem o acabamento do tecido esta com defeito e embolinhando.,Pedido errado
+comprei 50 metros e recebi 46. favor verificar,Metragem incorreta
+"preciso de ajuda: o tecido rasgou com pouco uso, qualidade muito baixa. favor verificar",Defeito no tecido
+"ola, a cor desbotou na primeira lavagem. aguardo retorno",Cor divergente
+"bom dia, o acabamento do tecido esta com defeito e embolinhando. isso prejudicou nosso cliente",Defeito no tecido
+"ola, o rolo chegou amassado e marcado pela fita. aguardo retorno",Avaria no transporte
+"bom dia, o tecido veio com furos em varios pontos e tambem a largura do tecido esta menor do que a especificada. favor verificar",Defeito no tecido
+"boa tarde, chegou molhado por causa da chuva no transporte. aguardo retorno",Avaria no transporte
+"bom dia, o acabamento do tecido esta com defeito e embolinhando!!",Defeito no tecido
+"ola, veio viscose no lugar de linho. quero a troca",Pedido errado
+"boa tarde, a cor desbotou na primeira lavagem!!",Cor divergente
+a cor desbotou na primeira lavagem. favor verificar,Cor divergente
+preciso de ajuda: veio com mancha de oleo no meio do rolo. isso prejudicou nosso cliente,Defeito no tecido
+medimos o rolo e a metragem estava errada e tambem recebi um produto diferente do que pedi. aguardo retorno,Metragem incorreta
+"pessoal, pedi azul marinho e veio um azul bem mais claro. quero a troca",Cor divergente
+reclamacao: o acabamento do tecido esta com defeito e embolinhando. aguardo retorno,Defeito no tecido
+"ola, a tonalidade variou de um rolo para o outro e tambem o pacote veio violado e com o plastico furado. quero a troca",Cor divergente
+reclamacao: comprei 50 metros e recebi 46. quero a troca,Metragem incorreta
+a largura do tecido esta menor do que a especificada.,Metragem incorreta
+"pessoal, medimos o rolo e a metragem estava errada. isso prejudicou nosso cliente",Metragem incorreta
+"boa tarde, a quantidade de rolos nao confere com o pedido. quero a troca",Pedido errado
+"boa tarde, ainda nao recebi e o prazo ja venceu e tambem medimos o rolo e a metragem estava errada. favor verificar",Atraso na entrega
+"bom dia, encontramos falhas na trama ao longo da peca. quero a troca",Defeito no tecido
+preciso de ajuda: faltaram cerca de 5 metros no rolo e tambem o pedido chegou trocado com o de outro cliente. favor verificar,Metragem incorreta
+"reclamacao: a largura do tecido esta menor do que a especificada e tambem o tecido rasgou com pouco uso, qualidade muito baixa. quero a troca",Metragem incorreta
+"ola, faltaram cerca de 5 metros no rolo e tambem o acabamento do tecido esta com defeito e embolinhando. isso prejudicou nosso cliente",Metragem incorreta
+"ola, veio viscose no lugar de linho e tambem encontramos falhas na trama ao longo da peca",Pedido errado
+reclamacao: encontramos falhas na trama ao longo da peca e tambem faltaram cerca de 5 metros no rolo,Defeito no tecido
+preciso de ajuda: medimos o rolo e a metragem estava errada e tambem veio viscose no lugar de linho.,Metragem incorreta
+a transportadora entregou a caixa toda danificada!!,Avaria no transporte
+"ola, veio viscose no lugar de linho e tambem o vermelho chegou puxando para o laranja",Pedido errado
+"ola, prometeram para segunda e so chegou na sexta. isso prejudicou nosso cliente",Atraso na entrega
+reclamacao: a largura do tecido esta menor do que a especificada e tambem a cor desbotou na primeira lavagem. favor verificar,Metragem incorreta
+preciso de ajuda: a largura do tecido esta menor do que a especificada. favor verificar,Metragem incorreta
+"bom dia, chegou com fios puxados e manchas no rolo. quero a troca",Defeito no tecido
+"pessoal, pedi azul marinho e veio um azul bem mais claro. aguardo retorno",Cor divergente
+reclamacao: o acabamento do tecido esta com defeito e embolinhando e tambem a largura do tecido esta menor do que a especificada!!,Defeito no tecido
+reclamacao: o acabamento do tecido esta com defeito e embolinhando. aguardo retorno,Defeito no tecido
+"ola, encontramos falhas na trama ao longo da peca. favor verificar",Defeito no tecido
+"bom dia, a tonalidade variou de um rolo para o outro. isso prejudicou nosso cliente",Cor divergente
+"bom dia, o pedido chegou duas semanas depois do prazo. isso prejudicou nosso cliente",Atraso na entrega
+reclamacao: veio viscose no lugar de linho. isso prejudicou nosso cliente,Pedido errado
+"ola, o rolo chegou amassado e marcado pela fita. aguardo retorno",Avaria no transporte
+o tom esta diferente do lote anterior. favor verificar,Cor divergente
+preciso de ajuda: a quantidade de rolos nao confere com o pedido. favor verificar,Pedido errado
+o rastreio esta parado ha dias.,Atraso na entrega
+"bom dia, o tom esta diferente do lote anterior. aguardo retorno",Cor divergente
+"ola, comprei 50 metros e recebi 46. quero a troca",Metragem incorreta
+medimos o rolo e a metragem estava errada.,Metragem incorreta
+chegou molhado por causa da chuva no transporte e tambem o pedido chegou duas semanas depois do prazo.,Avaria no transporte
+reclamacao: veio com mancha de oleo no meio do rolo. quero a troca,Defeito no tecido
+"pessoal, pedi azul marinho e veio um azul bem mais claro!!",Cor divergente
+embalagem rasgada e rolo sujo de poeira!!,Avaria no transporte
+reclamacao: o rastreio esta parado ha dias e tambem comprei 50 metros e recebi 46. favor verificar,Atraso na entrega
+"pessoal, a tonalidade variou de um rolo para o outro e tambem a largura do tecido esta menor do que a especificada. favor verificar",Cor divergente
+chegou com fios puxados e manchas no rolo. isso prejudicou nosso cliente,Defeito no tecido
+"pessoal, chegou molhado por causa da chuva no transporte. quero a troca",Avaria no transporte
+"pessoal, o tom esta diferente do lote anterior!!",Cor divergente
+veio viscose no lugar de linho,Pedido errado
+"o tecido rasgou com pouco uso, qualidade muito baixa e tambem a tonalidade variou de um rolo para o outro",Defeito no tecido
+"bom dia, encontramos falhas na trama ao longo da peca e tambem o pedido chegou duas semanas depois do prazo.",Defeito no tecido
+preciso de ajuda: o rastreio esta parado ha dias!!,Atraso na entrega
+"pessoal, o pedido chegou trocado com o de outro cliente",Pedido errado
+"pessoal, o acabamento do tecido esta com defeito e embolinhando. aguardo retorno",Defeito no tecido
+"pessoal, a cor desbotou na primeira lavagem. isso prejudicou nosso cliente",Cor divergente
+"pessoal, faltaram cerca de 5 metros no rolo. aguardo retorno",Metragem incorreta
+"pessoal, o pedido chegou duas semanas depois do prazo. isso prejudicou nosso cliente",Atraso na entrega
+chegou com fios puxados e manchas no rolo e tambem medimos o rolo e a metragem estava errada!!,Defeito no tecido
+"bom dia, recebi um produto diferente do que pedi. aguardo retorno",Pedido errado
+"pessoal, pedi azul marinho e veio um azul bem mais claro.",Cor divergente
+"o tecido rasgou com pouco uso, qualidade muito baixa. favor verificar",Defeito no tecido
+"pessoal, o tecido veio com furos em varios pontos e tambem enviaram a estampa errada",Defeito no tecido
+reclamacao: mandaram a referencia errada.,Pedido errado
+chegou com fios puxados e manchas no rolo e tambem a caixa chegou amassada e o tecido molhado.,Defeito no tecido
+"ola, chegou molhado por causa da chuva no transporte. favor verificar",Avaria no transporte
+"boa tarde, o pacote veio violado e com o plastico furado. quero a troca",Avaria no transporte
+"pessoal, veio com mancha de oleo no meio do rolo. quero a troca",Defeito no tecido
+"pessoal, o tecido rasgou com pouco uso, qualidade muito baixa e tambem chegou molhado por causa da chuva no transporte. isso prejudicou nosso cliente",Defeito no tecido
+"ola, comprei 50 metros e recebi 46 e tambem a cor desbotou na primeira lavagem. favor verificar",Metragem incorreta
+o pedido chegou trocado com o de outro cliente e tambem a cor nao bate com o mostruario. favor verificar,Pedido errado
+"atrasou de novo, terceira vez este mes.",Atraso na entrega
+"ola, o vermelho chegou puxando para o laranja. aguardo retorno",Cor divergente
+"ola, o tecido veio com furos em varios pontos",Defeito no tecido
+reclamacao: veio com mancha de oleo no meio do rolo. aguardo retorno,Defeito no tecido
+reclamacao: prometeram para segunda e so chegou na sexta. isso prejudicou nosso cliente,Atraso na entrega
+preciso de ajuda: chegou com fios puxados e manchas no rolo e tambem a tonalidade variou de um rolo para o outro. quero a troca,Defeito no tecido
+reclamacao: o rastreio esta parado ha dias. isso prejudicou nosso cliente,Atraso na entrega
+"pessoal, comprei 50 metros e recebi 46.",Metragem incorreta
+a metragem da nota nao confere com a medida real.,Metragem incorreta
+"boa tarde, a caixa chegou amassada e o tecido molhado",Avaria no transporte
+"boa tarde, o pacote veio violado e com o plastico furado e tambem encontramos falhas na trama ao longo da peca. isso prejudicou nosso cliente",Avaria no transporte
+"boa tarde, a cor desbotou na primeira lavagem. quero a troca",Cor divergente
+comprei 50 metros e recebi 46,Metragem incorreta
+preciso de ajuda: a tonalidade variou de um rolo para o outro e tambem chegou com fios puxados e manchas no rolo. aguardo retorno,Cor divergente
+a largura do tecido esta menor do que a especificada.,Metragem incorreta
+veio com mancha de oleo no meio do rolo e tambem recebi um produto diferente do que pedi.,Defeito no tecido
+"pessoal, o tom esta diferente do lote anterior!!",Cor divergente
+"boa tarde, mandaram a referencia errada. favor verificar",Pedido errado
+"ola, a largura do tecido esta menor do que a especificada e tambem o pedido chegou trocado com o de outro cliente. quero a troca",Metragem incorreta
+"boa tarde, o tecido rasgou com pouco uso, qualidade muito baixa. quero a troca",Defeito no tecido
+reclamacao: o acabamento do tecido esta com defeito e embolinhando. isso prejudicou nosso cliente,Defeito no tecido
+pedi azul marinho e veio um azul bem mais claro. favor verificar,Cor divergente
+"bom dia, a quantidade de rolos nao confere com o pedido e tambem o vermelho chegou puxando para o laranja. favor verificar",Pedido errado
+"boa tarde, pedi azul marinho e veio um azul bem mais claro. aguardo retorno",Cor divergente
+"pessoal, o vermelho chegou puxando para o laranja. isso prejudicou nosso cliente",Cor divergente
+"ola, pedi azul marinho e veio um azul bem mais claro. aguardo retorno",Cor divergente
+"bom dia, chegou com fios puxados e manchas no rolo. aguardo retorno",Defeito no tecido
+"reclamacao: o tecido rasgou com pouco uso, qualidade muito baixa. favor verificar",Defeito no tecido
+a metragem da nota nao confere com a medida real. isso prejudicou nosso cliente,Metragem incorreta
+"ola, veio com mancha de oleo no meio do rolo e tambem ainda nao recebi e o prazo ja venceu. isso prejudicou nosso cliente",Defeito no tecido
+"ola, a largura do tecido esta menor do que a especificada e tambem o pedido chegou duas semanas depois do prazo",Metragem incorreta
+o tecido veio com furos em varios pontos e tambem o vermelho chegou puxando para o laranja. favor verificar,Defeito no tecido
+"bom dia, o vermelho chegou puxando para o laranja. aguardo retorno",Cor divergente
+"boa tarde, veio com mancha de oleo no meio do rolo",Defeito no tecido
+"preciso de ajuda: atrasou de novo, terceira vez este mes e tambem recebi um produto diferente do que pedi. favor verificar",Atraso na entrega
+preciso de ajuda: enviaram a estampa errada.,Pedido errado
+reclamacao: ainda nao recebi e o prazo ja venceu. isso prejudicou nosso cliente,Atraso na entrega
+"boa tarde, o tecido veio com furos em varios pontos.",Defeito no tecido
+"pessoal, recebi um produto diferente do que pedi e tambem o tecido rasgou com pouco uso, qualidade muito baixa. aguardo retorno",Pedido errado
+"ola, enviaram a estampa errada. isso prejudicou nosso cliente",Pedido errado
+"pessoal, encontramos falhas na trama ao longo da peca e tambem a cor nao bate com o mostruario. favor verificar",Defeito no tecido
+"bom dia, atrasou de novo, terceira vez este mes",Atraso na entrega
+"boa tarde, veio com mancha de oleo no meio do rolo.",Defeito no tecido
+"boa tarde, o pacote veio violado e com o plastico furado e tambem o vermelho chegou puxando para o laranja",Avaria no transporte
+"reclamacao: o tecido rasgou com pouco uso, qualidade muito baixa. quero a troca",Defeito no tecido
+preciso de ajuda: o rastreio esta parado ha dias. isso prejudicou nosso cliente,Atraso na entrega
+preciso de ajuda: recebi um produto diferente do que pedi. isso prejudicou nosso cliente,Pedido errado
+"o tecido rasgou com pouco uso, qualidade muito baixa. quero a troca",Defeito no tecido
+preciso de ajuda: o rolo chegou amassado e marcado pela fita e tambem comprei 50 metros e recebi 46!!,Avaria no transporte
+pedi azul marinho e veio um azul bem mais claro e tambem faltaram cerca de 5 metros no rolo!!,Cor divergente
+"bom dia, o tecido veio com furos em varios pontos. isso prejudicou nosso cliente",Defeito no tecido
+reclamacao: a cor desbotou na primeira lavagem. isso prejudicou nosso cliente,Cor divergente
+reclamacao: medimos o rolo e a metragem estava errada,Metragem incorreta
+"ola, enviaram a estampa errada!!",Pedido errado
+"ola, chegou molhado por causa da chuva no transporte. isso prejudicou nosso cliente",Avaria no transporte
+"bom dia, comprei 50 metros e recebi 46 e tambem enviaram a estampa errada. aguardo retorno",Metragem incorreta
+preciso de ajuda: o pedido chegou trocado com o de outro cliente e tambem o acabamento do tecido esta com defeito e embolinhando. aguardo retorno,Pedido errado
+"boa tarde, o tecido rasgou com pouco uso, qualidade muito baixa!!",Defeito no tecido
+"ola, o tom esta diferente do lote anterior.",Cor divergente
+preciso de ajuda: o acabamento do tecido esta com defeito e embolinhando e tambem a entrega atrasou e perdemos a producao,Defeito no tecido
+preciso de ajuda: a cor nao bate com o mostruario. favor verificar,Cor divergente
+"pessoal, veio viscose no lugar de linho",Pedido errado
+"pessoal, o acabamento do tecido esta com defeito e embolinhando e tambem a entrega atrasou e perdemos a producao. quero a troca",Defeito no tecido
+"boa tarde, veio viscose no lugar de linho e tambem o pacote veio violado e com o plastico furado!!",Pedido errado
+a metragem da nota nao confere com a medida real.,Metragem incorreta
+reclamacao: o tecido veio com furos em varios pontos.,Defeito no tecido
+"pessoal, a entrega atrasou e perdemos a producao. favor verificar",Atraso na entrega
+"boa tarde, o rolo veio com menos metros do que o informado e tambem chegou molhado por causa da chuva no transporte!!",Metragem incorreta
+"pessoal, a largura do tecido esta menor do que a especificada. aguardo retorno",Metragem incorreta
+recebi um produto diferente do que pedi,Pedido errado
+veio com mancha de oleo no meio do rolo!!,Defeito no tecido
+"bom dia, prometeram para segunda e so chegou na sexta. aguardo retorno",Atraso na entrega
+reclamacao: comprei 50 metros e recebi 46 e tambem pedi azul marinho e veio um azul bem mais claro. quero a troca,Metragem incorreta
+"pessoal, veio com mancha de oleo no meio do rolo e tambem comprei 50 metros e recebi 46.",Defeito no tecido
+"ola, comprei 50 metros e recebi 46",Metragem incorreta
+"pessoal, o pedido chegou trocado com o de outro cliente. favor verificar",Pedido errado
+"ola, o tom esta diferente do lote anterior e tambem mandaram a referencia errada.",Cor divergente
+preciso de ajuda: a entrega atrasou e perdemos a producao e tambem enviaram a estampa errada. isso prejudicou nosso cliente,Atraso na entrega
+veio com mancha de oleo no meio do rolo!!,Defeito no tecido
+"bom dia, a cor nao bate com o mostruario. quero a troca",Cor divergente
+"ola, o tecido rasgou com pouco uso, qualidade muito baixa",Defeito no tecido
+a caixa chegou amassada e o tecido molhado. quero a troca,Avaria no transporte
+"pessoal, veio viscose no lugar de linho e tambem a cor nao bate com o mostruario",Pedido errado
+preciso de ajuda: a tonalidade variou de um rolo para o outro!!,Cor divergente
+comprei 50 metros e recebi 46. favor verificar,Metragem incorreta
+preciso de ajuda: comprei 50 metros e recebi 46.,Metragem incorreta
+preciso de ajuda: veio com mancha de oleo no meio do rolo e tambem ainda nao recebi e o prazo ja venceu,Defeito no tecido
+reclamacao: pedi azul marinho e veio um azul bem mais claro,Cor divergente
+"boa tarde, embalagem rasgada e rolo sujo de poeira. favor verificar",Avaria no transporte
+"boa tarde, pedi azul marinho e veio um azul bem mais claro. favor verificar",Cor divergente
+ainda nao recebi e o prazo ja venceu. favor verificar,Atraso na entrega
+"boa tarde, embalagem rasgada e rolo sujo de poeira. favor verificar",Avaria no transporte
+"ola, o rolo veio com menos metros do que o informado. isso prejudicou nosso cliente",Metragem incorreta
+"preciso de ajuda: veio viscose no lugar de linho e tambem o tecido rasgou com pouco uso, qualidade muito baixa. favor verificar",Pedido errado
+preciso de ajuda: o vermelho chegou puxando para o laranja e tambem prometeram para segunda e so chegou na sexta. aguardo retorno,Cor divergente
+reclamacao: o rolo veio com menos metros do que o informado.,Metragem incorreta
+"pessoal, a caixa chegou amassada e o tecido molhado e tambem veio com mancha de oleo no meio do rolo",Avaria no transporte
+preciso de ajuda: a quantidade de rolos nao confere com o pedido,Pedido errado
+"ola, a cor desbotou na primeira lavagem. quero a troca",Cor divergente
+"pessoal, recebi um produto diferente do que pedi. favor verificar",Pedido errado
+"boa tarde, a entrega atrasou e perdemos a producao. favor verificar",Atraso na entrega
+"boa tarde, o rolo chegou amassado e marcado pela fita. quero a troca",Avaria no transporte
+"pessoal, a metragem da nota nao confere com a medida real. isso prejudicou nosso cliente",Metragem incorreta
+"ola, a largura do tecido esta menor do que a especificada. favor verificar",Metragem incorreta
+ainda nao recebi e o prazo ja venceu,Atraso na entrega
+"ola, pedi azul marinho e veio um azul bem mais claro e tambem a caixa chegou amassada e o tecido molhado. quero a troca",Cor divergente
+"ola, a caixa chegou amassada e o tecido molhado",Avaria no transporte
+"boa tarde, enviaram a estampa errada. quero a troca",Pedido errado
+"ola, o pacote veio violado e com o plastico furado.",Avaria no transporte
+"bom dia, veio com mancha de oleo no meio do rolo. favor verificar",Defeito no tecido
+reclamacao: veio com mancha de oleo no meio do rolo e tambem a cor nao bate com o mostruario. quero a troca,Defeito no tecido
+a cor nao bate com o mostruario!!,Cor divergente
+mandaram a referencia errada. favor verificar,Pedido errado
+reclamacao: encontramos falhas na trama ao longo da peca. aguardo retorno,Defeito no tecido
+reclamacao: o pedido chegou trocado com o de outro cliente e tambem chegou molhado por causa da chuva no transporte!!,Pedido errado
+"bom dia, o tecido rasgou com pouco uso, qualidade muito baixa. favor verificar",Defeito no tecido
+"bom dia, o acabamento do tecido esta com defeito e embolinhando!!",Defeito no tecido
+"bom dia, encontramos falhas na trama ao longo da peca e tambem a largura do tecido esta menor do que a especificada. favor verificar",Defeito no tecido
+preciso de ajuda: pedi azul marinho e veio um azul bem mais claro e tambem o tecido veio com furos em varios pontos. aguardo retorno,Cor divergente
+reclamacao: ainda nao recebi e o prazo ja venceu,Atraso na entrega
+"bom dia, a caixa chegou amassada e o tecido molhado. favor verificar",Avaria no transporte
+reclamacao: a tonalidade variou de um rolo para o outro. quero a troca,Cor divergente
+"boa tarde, o tecido veio com furos em varios pontos.",Defeito no tecido
+"bom dia, ainda nao recebi e o prazo ja venceu.",Atraso na entrega
+"pessoal, o acabamento do tecido esta com defeito e embolinhando. favor verificar",Defeito no tecido
+"pessoal, a metragem da nota nao confere com a medida real e tambem veio com mancha de oleo no meio do rolo.",Metragem incorreta
+pedi azul marinho e veio um azul bem mais claro!!,Cor divergente
+"ola, a metragem da nota nao confere com a medida real.",Metragem incorreta
+"ola, pedi azul marinho e veio um azul bem mais claro.",Cor divergente
+"ola, pedi azul marinho e veio um azul bem mais claro. quero a troca",Cor divergente
+preciso de ajuda: comprei 50 metros e recebi 46!!,Metragem incorreta
+preciso de ajuda: pedi azul marinho e veio um azul bem mais claro!!,Cor divergente
+"bom dia, a caixa chegou amassada e o tecido molhado. quero a troca",Avaria no transporte
+o tom esta diferente do lote anterior. favor verificar,Cor divergente
+preciso de ajuda: comprei 50 metros e recebi 46,Metragem incorreta
+"boa tarde, o pedido chegou trocado com o de outro cliente. favor verificar",Pedido errado
+preciso de ajuda: mandaram a referencia errada.,Pedido errado
+"preciso de ajuda: o tecido rasgou com pouco uso, qualidade muito baixa.",Defeito no tecido
+"pessoal, o vermelho chegou puxando para o laranja e tambem o rolo veio com menos metros do que o informado. aguardo retorno",Cor divergente
+reclamacao: enviaram a estampa errada. favor verificar,Pedido errado
+preciso de ajuda: a cor nao bate com o mostruario. quero a troca,Cor divergente
+mandaram a referencia errada. quero a troca,Pedido errado
+o rolo veio com menos metros do que o informado. isso prejudicou nosso cliente,Metragem incorreta
+"ola, encontramos falhas na trama ao longo da peca!!",Defeito no tecido
+"boa tarde, a tonalidade variou de um rolo para o outro. isso prejudicou nosso cliente",Cor divergente
+"preciso de ajuda: o tecido rasgou com pouco uso, qualidade muito baixa!!",Defeito no tecido
+"boa tarde, faltaram cerca de 5 metros no rolo e tambem o acabamento do tecido esta com defeito e embolinhando. aguardo retorno",Metragem incorreta
+"boa tarde, veio com mancha de oleo no meio do rolo.",Defeito no tecido
+preciso de ajuda: ainda nao recebi e o prazo ja venceu. isso prejudicou nosso cliente,Atraso na entrega
+"pessoal, o acabamento do tecido esta com defeito e embolinhando. favor verificar",Defeito no tecido
+"ola, o pacote veio violado e com o plastico furado!!",Avaria no transporte
+"bom dia, a transportadora entregou a caixa toda danificada. favor verificar",Avaria no transporte
+"ola, o tecido rasgou com pouco uso, qualidade muito baixa e tambem o pacote veio violado e com o plastico furado. isso prejudicou nosso cliente",Defeito no tecido
+"bom dia, veio com mancha de oleo no meio do rolo!!",Defeito no tecido
+preciso de ajuda: veio com mancha de oleo no meio do rolo. aguardo retorno,Defeito no tecido
+o tecido veio com furos em varios pontos.,Defeito no tecido
+"ola, medimos o rolo e a metragem estava errada e tambem o pedido chegou duas semanas depois do prazo",Metragem incorreta
+"boa tarde, o vermelho chegou puxando para o laranja e tambem atrasou de novo, terceira vez este mes. quero a troca",Cor divergente
+preciso de ajuda: veio viscose no lugar de linho,Pedido errado
+"ola, o vermelho chegou puxando para o laranja",Cor divergente
+"ola, a largura do tecido esta menor do que a especificada!!",Metragem incorreta
+preciso de ajuda: embalagem rasgada e rolo sujo de poeira. quero a troca,Avaria no transporte
+preciso de ajuda: a cor nao bate com o mostruario.,Cor divergente
+"ola, o tom esta diferente do lote anterior. quero a troca",Cor divergente
+"boa tarde, a transportadora entregou a caixa toda danificada!!",Avaria no transporte
+"pessoal, o tecido rasgou com pouco uso, qualidade muito baixa. aguardo retorno",Defeito no tecido
+reclamacao: o tecido veio com furos em varios pontos. quero a troca,Defeito no tecido
+"bom dia, a cor nao bate com o mostruario. isso prejudicou nosso cliente",Cor divergente
+o acabamento do tecido esta com defeito e embolinhando. aguardo retorno,Defeito no tecido
+reclamacao: a largura do tecido esta menor do que a especificada e tambem a tonalidade variou de um rolo para o outro. quero a troca,Metragem incorreta
+"bom dia, chegou com fios puxados e manchas no rolo!!",Defeito no tecido
+"ola, faltaram cerca de 5 metros no rolo e tambem o tecido veio com furos em varios pontos. aguardo retorno",Metragem incorreta
+"boa tarde, chegou com fios puxados e manchas no rolo. favor verificar",Defeito no tecido
+"pessoal, pedi azul marinho e veio um azul bem mais claro!!",Cor divergente
+"boa tarde, embalagem rasgada e rolo sujo de poeira e tambem medimos o rolo e a metragem estava errada. quero a troca",Avaria no transporte
+"ola, a largura do tecido esta menor do que a especificada. favor verificar",Metragem incorreta
+reclamacao: o tom esta diferente do lote anterior e tambem o pedido chegou duas semanas depois do prazo!!,Cor divergente
+"bom dia, veio com mancha de oleo no meio do rolo e tambem o rolo chegou amassado e marcado pela fita!!",Defeito no tecido
+preciso de ajuda: prometeram para segunda e so chegou na sexta e tambem faltaram cerca de 5 metros no rolo. isso prejudicou nosso cliente,Atraso na entrega
+"pessoal, chegou com fios puxados e manchas no rolo. isso prejudicou nosso cliente",Defeito no tecido
+"bom dia, o tecido rasgou com pouco uso, qualidade muito baixa",Defeito no tecido
+preciso de ajuda: veio viscose no lugar de linho e tambem o pedido chegou duas semanas depois do prazo!!,Pedido errado
+"o tecido rasgou com pouco uso, qualidade muito baixa.",Defeito no tecido
+"bom dia, o rastreio esta parado ha dias e tambem o pacote veio violado e com o plastico furado.",Atraso na entrega
+reclamacao: veio viscose no lugar de linho e tambem encontramos falhas na trama ao longo da peca. favor verificar,Pedido errado
+"pessoal, o tecido veio com furos em varios pontos. favor verificar",Defeito no tecido
+"reclamacao: o tecido rasgou com pouco uso, qualidade muito baixa. quero a troca",Defeito no tecido
+"bom dia, o tecido rasgou com pouco uso, qualidade muito baixa. isso prejudicou nosso cliente",Defeito no tecido
+preciso de ajuda: enviaram a estampa errada. favor verificar,Pedido errado
+preciso de ajuda: o pedido chegou trocado com o de outro cliente,Pedido errado
+o pedido chegou trocado com o de outro cliente!!,Pedido errado
+preciso de ajuda: o rastreio esta parado ha dias.,Atraso na entrega
+"bom dia, a cor desbotou na primeira lavagem e tambem o pacote veio violado e com o plastico furado!!",Cor divergente
+"pessoal, o tom esta diferente do lote anterior. favor verificar",Cor divergente
+preciso de ajuda: o tecido veio com furos em varios pontos. aguardo retorno,Defeito no tecido
+"pessoal, comprei 50 metros e recebi 46 e tambem a entrega atrasou e perdemos a producao. aguardo retorno",Metragem incorreta
+"pessoal, medimos o rolo e a metragem estava errada. isso prejudicou nosso cliente",Metragem incorreta
+"boa tarde, a metragem da nota nao confere com a medida real.",Metragem incorreta
+"bom dia, a caixa chegou amassada e o tecido molhado. isso prejudicou nosso cliente",Avaria no transporte
+preciso de ajuda: o vermelho chegou puxando para o laranja,Cor divergente
+"ola, veio viscose no lugar de linho. favor verificar",Pedido errado
+"pessoal, recebi um produto diferente do que pedi",Pedido errado
+o tom esta diferente do lote anterior!!,Cor divergente
+"ola, a cor nao bate com o mostruario. aguardo retorno",Cor divergente
+"bom dia, o tecido veio com furos em varios pontos. quero a troca",Defeito no tecido
+preciso de ajuda: a transportadora entregou a caixa toda danificada!!,Avaria no transporte
+"pessoal, a transportadora entregou a caixa toda danificada e tambem a cor desbotou na primeira lavagem!!",Avaria no transporte
+"ola, a cor desbotou na primeira lavagem e tambem recebi um produto diferente do que pedi. favor verificar",Cor divergente
+"bom dia, a cor desbotou na primeira lavagem e tambem o tecido rasgou com pouco uso, qualidade muito baixa",Cor divergente
+"ola, veio com mancha de oleo no meio do rolo",Defeito no tecido
+preciso de ajuda: o tecido veio com furos em varios pontos e tambem enviaram a estampa errada. aguardo retorno,Defeito no tecido
+"boa tarde, embalagem rasgada e rolo sujo de poeira e tambem recebi um produto diferente do que pedi!!",Avaria no transporte
+"pessoal, medimos o rolo e a metragem estava errada e tambem a entrega atrasou e perdemos a producao.",Metragem incorreta
+"boa tarde, veio com mancha de oleo no meio do rolo!!",Defeito no tecido
+"pessoal, o tecido veio com furos em varios pontos e tambem enviaram a estampa errada!!",Defeito no tecido
+preciso de ajuda: o rastreio esta parado ha dias. favor verificar,Atraso na entrega
+"bom dia, o acabamento do tecido esta com defeito e embolinhando. isso prejudicou nosso cliente",Defeito no tecido
+"ola, o rolo chegou amassado e marcado pela fita.",Avaria no transporte
+pedi azul marinho e veio um azul bem mais claro. aguardo retorno,Cor divergente
+o rolo chegou amassado e marcado pela fita,Avaria no transporte
+"bom dia, o pedido chegou duas semanas depois do prazo. isso prejudicou nosso cliente",Atraso na entrega
+reclamacao: embalagem rasgada e rolo sujo de poeira. aguardo retorno,Avaria no transporte
+"ola, o vermelho chegou puxando para o laranja!!",Cor divergente
+"bom dia, o rolo chegou amassado e marcado pela fita",Avaria no transporte
+preciso de ajuda: o rastreio esta parado ha dias. quero a troca,Atraso na entrega
+"ola, pedi azul marinho e veio um azul bem mais claro. aguardo retorno",Cor divergente
+"ola, o vermelho chegou puxando para o laranja. quero a troca",Cor divergente
+reclamacao: a caixa chegou amassada e o tecido molhado.,Avaria no transporte
+"ola, embalagem rasgada e rolo sujo de poeira e tambem o tecido rasgou com pouco uso, qualidade muito baixa",Avaria no transporte
+"ola, o tom esta diferente do lote anterior.",Cor divergente
+reclamacao: o vermelho chegou puxando para o laranja. aguardo retorno,Cor divergente
+"ola, o acabamento do tecido esta com defeito e embolinhando e tambem recebi um produto diferente do que pedi. quero a troca",Defeito no tecido
+"ola, prometeram para segunda e so chegou na sexta e tambem o tecido veio com furos em varios pontos. isso prejudicou nosso cliente",Atraso na entrega
+"ola, a cor nao bate com o mostruario. quero a troca",Cor divergente
+preciso de ajuda: medimos o rolo e a metragem estava errada. favor verificar,Metragem incorreta
+"ola, chegou com fios puxados e manchas no rolo. isso prejudicou nosso cliente",Defeito no tecido
+preciso de ajuda: a cor nao bate com o mostruario. quero a troca,Cor divergente
+"bom dia, o rolo veio com menos metros do que o informado e tambem o vermelho chegou puxando para o laranja.",Metragem incorreta
+"bom dia, comprei 50 metros e recebi 46",Metragem incorreta
+"bom dia, chegou com fios puxados e manchas no rolo",Defeito no tecido
+"ola, o rastreio esta parado ha dias e tambem chegou com fios puxados e manchas no rolo. aguardo retorno",Atraso na entrega
+reclamacao: pedi azul marinho e veio um azul bem mais claro. favor verificar,Cor divergente
+"boa tarde, o pedido chegou trocado com o de outro cliente e tambem a caixa chegou amassada e o tecido molhado. quero a troca",Pedido errado
+reclamacao: o rolo chegou amassado e marcado pela fita!!,Avaria no transporte
+"boa tarde, a transportadora entregou a caixa toda danificada. isso prejudicou nosso cliente",Avaria no transporte
+"boa tarde, chegou com fios puxados e manchas no rolo. favor verificar",Defeito no tecido
+"pessoal, a cor nao bate com o mostruario. quero a troca",Cor divergente
+"boa tarde, a metragem da nota nao confere com a medida real e tambem o rolo chegou amassado e marcado pela fita. quero a troca",Metragem incorreta
+mandaram a referencia errada e tambem veio com mancha de oleo no meio do rolo.,Pedido errado
+reclamacao: o tecido veio com furos em varios pontos!!,Defeito no tecido
+"boa tarde, chegou com fios puxados e manchas no rolo!!",Defeito no tecido
+preciso de ajuda: pedi azul marinho e veio um azul bem mais claro e tambem o tecido veio com furos em varios pontos. quero a troca,Cor divergente
+"ola, a largura do tecido esta menor do que a especificada",Metragem incorreta
+"pessoal, a quantidade de rolos nao confere com o pedido!!",Pedido errado
+"pessoal, o rolo veio com menos metros do que o informado. isso prejudicou nosso cliente",Metragem incorreta
+reclamacao: o tom esta diferente do lote anterior.,Cor divergente
+"ola, o vermelho chegou puxando para o laranja. quero a troca",Cor divergente
+preciso de ajuda: a entrega atrasou e perdemos a producao.,Atraso na entrega
+"boa tarde, o rastreio esta parado ha dias!!",Atraso na entrega
+"pessoal, o rolo chegou amassado e marcado pela fita. aguardo retorno",Avaria no transporte
+"pessoal, enviaram a estampa errada.",Pedido errado
+chegou com fios puxados e manchas no rolo!!,Defeito no tecido
+"boa tarde, a cor nao bate com o mostruario. aguardo retorno",Cor divergente
+"pessoal, o tecido veio com furos em varios pontos e tambem atrasou de novo, terceira vez este mes.",Defeito no tecido
+"bom dia, embalagem rasgada e rolo sujo de poeira",Avaria no transporte
+"boa tarde, o tom esta diferente do lote anterior. aguardo retorno",Cor divergente
+"pessoal, o pedido chegou trocado com o de outro cliente e tambem chegou molhado por causa da chuva no transporte. isso prejudicou nosso cliente",Pedido errado
+preciso de ajuda: veio viscose no lugar de linho.,Pedido errado
+"bom dia, o acabamento do tecido esta com defeito e embolinhando. quero a troca",Defeito no tecido
+"ola, o tecido rasgou com pouco uso, qualidade muito baixa!!",Defeito no tecido
+preciso de ajuda: o acabamento do tecido esta com defeito e embolinhando,Defeito no tecido
+a cor nao bate com o mostruario. quero a troca,Cor divergente
+"bom dia, o tecido rasgou com pouco uso, qualidade muito baixa. favor verificar",Defeito no tecido
+"boa tarde, a tonalidade variou de um rolo para o outro. favor verificar",Cor divergente
+"pessoal, embalagem rasgada e rolo sujo de poeira",Avaria no transporte
+preciso de ajuda: a entrega atrasou e perdemos a producao.,Atraso na entrega
+preciso de ajuda: a largura do tecido esta menor do que a especificada,Metragem incorreta
+reclamacao: o pedido chegou trocado com o de outro cliente.,Pedido errado
+reclamacao: a tonalidade variou de um rolo para o outro!!,Cor divergente
+a tonalidade variou de um rolo para o outro. isso prejudicou nosso cliente,Cor divergente
+a largura do tecido esta menor do que a especificada e tambem o pacote veio violado e com o plastico furado. aguardo retorno,Metragem incorreta
+chegou com fios puxados e manchas no rolo e tambem ainda nao recebi e o prazo ja venceu. quero a troca,Defeito no tecido
+preciso de ajuda: o tecido veio com furos em varios pontos. favor verificar,Defeito no tecido
+preciso de ajuda: o pacote veio violado e com o plastico furado. isso prejudicou nosso cliente,Avaria no transporte
+"bom dia, chegou com fios puxados e manchas no rolo e tambem a entrega atrasou e perdemos a producao. isso prejudicou nosso cliente",Defeito no tecido
+"bom dia, embalagem rasgada e rolo sujo de poeira.",Avaria no transporte
+"preciso de ajuda: o tecido rasgou com pouco uso, qualidade muito baixa",Defeito no tecido
+"pessoal, a transportadora entregou a caixa toda danificada. aguardo retorno",Avaria no transporte
+"ola, encontramos falhas na trama ao longo da peca. favor verificar",Defeito no tecido
+"pessoal, enviaram a estampa errada!!",Pedido errado
+reclamacao: o tom esta diferente do lote anterior. favor verificar,Cor divergente
+"bom dia, comprei 50 metros e recebi 46",Metragem incorreta
+reclamacao: o tecido veio com furos em varios pontos. isso prejudicou nosso cliente,Defeito no tecido
+"bom dia, o tecido rasgou com pouco uso, qualidade muito baixa. aguardo retorno",Defeito no tecido
+"ola, mandaram a referencia errada.",Pedido errado
+preciso de ajuda: faltaram cerca de 5 metros no rolo. favor verificar,Metragem incorreta
+reclamacao: o vermelho chegou puxando para o laranja. isso prejudicou nosso cliente,Cor divergente
+"boa tarde, o acabamento do tecido esta com defeito e embolinhando.",Defeito no tecido
+"boa tarde, chegou com fios puxados e manchas no rolo",Defeito no tecido
+o acabamento do tecido esta com defeito e embolinhando!!,Defeito no tecido
+"ola, a cor desbotou na primeira lavagem e tambem a entrega atrasou e perdemos a producao. favor verificar",Cor divergente
+preciso de ajuda: prometeram para segunda e so chegou na sexta.,Atraso na entrega
+"pessoal, o rolo veio com menos metros do que o informado e tambem enviaram a estampa errada",Metragem incorreta
+"boa tarde, encontramos falhas na trama ao longo da peca e tambem prometeram para segunda e so chegou na sexta. aguardo retorno",Defeito no tecido
+preciso de ajuda: a quantidade de rolos nao confere com o pedido!!,Pedido errado
+preciso de ajuda: a quantidade de rolos nao confere com o pedido e tambem pedi azul marinho e veio um azul bem mais claro!!,Pedido errado
+"pessoal, a tonalidade variou de um rolo para o outro.",Cor divergente
+"ola, a metragem da nota nao confere com a medida real!!",Metragem incorreta
+"bom dia, faltaram cerca de 5 metros no rolo. quero a troca",Metragem incorreta
+"bom dia, o pedido chegou trocado com o de outro cliente.",Pedido errado
+"pessoal, recebi um produto diferente do que pedi e tambem o vermelho chegou puxando para o laranja. quero a troca",Pedido errado
+"preciso de ajuda: o tecido rasgou com pouco uso, qualidade muito baixa. quero a troca",Defeito no tecido
+"boa tarde, o acabamento do tecido esta com defeito e embolinhando e tambem o vermelho chegou puxando para o laranja. favor verificar",Defeito no tecido
+"bom dia, pedi azul marinho e veio um azul bem mais claro",Cor divergente
+preciso de ajuda: o pacote veio violado e com o plastico furado e tambem o acabamento do tecido esta com defeito e embolinhando. isso prejudicou nosso cliente,Avaria no transporte
+preciso de ajuda: chegou com fios puxados e manchas no rolo e tambem medimos o rolo e a metragem estava errada. aguardo retorno,Defeito no tecido
+"bom dia, o rolo veio com menos metros do que o informado. quero a troca",Metragem incorreta
+reclamacao: o rolo chegou amassado e marcado pela fita. aguardo retorno,Avaria no transporte
+"ola, medimos o rolo e a metragem estava errada. aguardo retorno",Metragem incorreta
+"bom dia, a transportadora entregou a caixa toda danificada. isso prejudicou nosso cliente",Avaria no transporte
+o pacote veio violado e com o plastico furado e tambem chegou com fios puxados e manchas no rolo. aguardo retorno,Avaria no transporte
+"bom dia, o acabamento do tecido esta com defeito e embolinhando. aguardo retorno",Defeito no tecido
+reclamacao: medimos o rolo e a metragem estava errada. isso prejudicou nosso cliente,Metragem incorreta
+reclamacao: a tonalidade variou de um rolo para o outro.,Cor divergente
+"bom dia, veio com mancha de oleo no meio do rolo. quero a troca",Defeito no tecido
+"pessoal, medimos o rolo e a metragem estava errada!!",Metragem incorreta
+"bom dia, veio com mancha de oleo no meio do rolo e tambem atrasou de novo, terceira vez este mes. favor verificar",Defeito no tecido
+reclamacao: a cor desbotou na primeira lavagem. isso prejudicou nosso cliente,Cor divergente
+"reclamacao: o tecido rasgou com pouco uso, qualidade muito baixa!!",Defeito no tecido
+"ola, o acabamento do tecido esta com defeito e embolinhando!!",Defeito no tecido
+"boa tarde, o acabamento do tecido esta com defeito e embolinhando!!",Defeito no tecido
+"pessoal, o pedido chegou trocado com o de outro cliente",Pedido errado
+"bom dia, a quantidade de rolos nao confere com o pedido. quero a troca",Pedido errado
+recebi um produto diferente do que pedi. quero a troca,Pedido errado
+"bom dia, o tecido rasgou com pouco uso, qualidade muito baixa e tambem o pedido chegou duas semanas depois do prazo. aguardo retorno",Defeito no tecido
+preciso de ajuda: mandaram a referencia errada e tambem medimos o rolo e a metragem estava errada!!,Pedido errado
+o tom esta diferente do lote anterior. quero a troca,Cor divergente
+reclamacao: enviaram a estampa errada!!,Pedido errado
+"boa tarde, chegou molhado por causa da chuva no transporte e tambem o acabamento do tecido esta com defeito e embolinhando.",Avaria no transporte
+"bom dia, a quantidade de rolos nao confere com o pedido e tambem a largura do tecido esta menor do que a especificada. quero a troca",Pedido errado
+"boa tarde, chegou com fios puxados e manchas no rolo. quero a troca",Defeito no tecido
+preciso de ajuda: a tonalidade variou de um rolo para o outro. quero a troca,Cor divergente
+preciso de ajuda: o rolo chegou amassado e marcado pela fita.,Avaria no transporte
+reclamacao: a cor nao bate com o mostruario e tambem chegou molhado por causa da chuva no transporte.,Cor divergente
+"reclamacao: o tecido rasgou com pouco uso, qualidade muito baixa",Defeito no tecido
+"boa tarde, veio com mancha de oleo no meio do rolo.",Defeito no tecido
+"bom dia, mandaram a referencia errada. favor verificar",Pedido errado
+"bom dia, a metragem da nota nao confere com a medida real!!",Metragem incorreta
+"boa tarde, a metragem da nota nao confere com a medida real e tambem encontramos falhas na trama ao longo da peca. quero a troca",Metragem incorreta
+"boa tarde, a metragem da nota nao confere com a medida real e tambem o rastreio esta parado ha dias. aguardo retorno",Metragem incorreta
+"boa tarde, o tecido rasgou com pouco uso, qualidade muito baixa. isso prejudicou nosso cliente",Defeito no tecido
+"pessoal, a largura do tecido esta menor do que a especificada. quero a troca",Metragem incorreta
+"pessoal, pedi azul marinho e veio um azul bem mais claro. favor verificar",Cor divergente
+"boa tarde, o rastreio esta parado ha dias. favor verificar",Atraso na entrega
+reclamacao: encontramos falhas na trama ao longo da peca.,Defeito no tecido
+"pessoal, pedi azul marinho e veio um azul bem mais claro e tambem o rolo veio com menos metros do que o informado.",Cor divergente
+"bom dia, comprei 50 metros e recebi 46 e tambem o acabamento do tecido esta com defeito e embolinhando. favor verificar",Metragem incorreta
+"ola, a tonalidade variou de um rolo para o outro. aguardo retorno",Cor divergente
+a caixa chegou amassada e o tecido molhado,Avaria no transporte
+"ola, a tonalidade variou de um rolo para o outro.",Cor divergente
+veio com mancha de oleo no meio do rolo. favor verificar,Defeito no tecido
+"boa tarde, comprei 50 metros e recebi 46. isso prejudicou nosso cliente",Metragem incorreta
+"ola, recebi um produto diferente do que pedi. favor verificar",Pedido errado
+"pessoal, veio viscose no lugar de linho e tambem o vermelho chegou puxando para o laranja.",Pedido errado
+"pessoal, enviaram a estampa errada e tambem o rolo veio com menos metros do que o informado. favor verificar",Pedido errado
+"bom dia, a cor nao bate com o mostruario.",Cor divergente
+preciso de ajuda: o vermelho chegou puxando para o laranja,Cor divergente
+"ola, mandaram a referencia errada. aguardo retorno",Pedido errado
+"reclamacao: chegou molhado por causa da chuva no transporte e tambem atrasou de novo, terceira vez este mes. isso prejudicou nosso cliente",Avaria no transporte
+preciso de ajuda: o acabamento do tecido esta com defeito e embolinhando!!,Defeito no tecido
+reclamacao: encontramos falhas na trama ao longo da peca e tambem o pedido chegou trocado com o de outro cliente. favor verificar,Defeito no tecido
+"reclamacao: o tecido rasgou com pouco uso, qualidade muito baixa",Defeito no tecido
+"preciso de ajuda: atrasou de novo, terceira vez este mes. favor verificar",Atraso na entrega
+"ola, a caixa chegou amassada e o tecido molhado. isso prejudicou nosso cliente",Avaria no transporte
+reclamacao: enviaram a estampa errada.,Pedido errado
+preciso de ajuda: pedi azul marinho e veio um azul bem mais claro!!,Cor divergente
+"pessoal, veio com mancha de oleo no meio do rolo. quero a troca",Defeito no tecido
+o rolo veio com menos metros do que o informado. isso prejudicou nosso cliente,Metragem incorreta
+"ola, o rolo veio com menos metros do que o informado e tambem chegou molhado por causa da chuva no transporte. favor verificar",Metragem incorreta
+"boa tarde, o acabamento do tecido esta com defeito e embolinhando",Defeito no tecido
+reclamacao: faltaram cerca de 5 metros no rolo. aguardo retorno,Metragem incorreta
+"pessoal, medimos o rolo e a metragem estava errada. quero a troca",Metragem incorreta
+"pessoal, a caixa chegou amassada e o tecido molhado. favor verificar",Avaria no transporte
+"boa tarde, comprei 50 metros e recebi 46 e tambem embalagem rasgada e rolo sujo de poeira.",Metragem incorreta
+preciso de ajuda: o pedido chegou trocado com o de outro cliente e tambem veio com mancha de oleo no meio do rolo. isso prejudicou nosso cliente,Pedido errado
+"boa tarde, chegou molhado por causa da chuva no transporte e tambem a quantidade de rolos nao confere com o pedido. aguardo retorno",Avaria no transporte
+preciso de ajuda: o acabamento do tecido esta com defeito e embolinhando. favor verificar,Defeito no tecido
+"preciso de ajuda: o tecido rasgou com pouco uso, qualidade muito baixa. isso prejudicou nosso cliente",Defeito no tecido
+reclamacao: pedi azul marinho e veio um azul bem mais claro. aguardo retorno,Cor divergente
+"boa tarde, o tecido rasgou com pouco uso, qualidade muito baixa. favor verificar",Defeito no tecido
+reclamacao: a transportadora entregou a caixa toda danificada. isso prejudicou nosso cliente,Avaria no transporte
+preciso de ajuda: ainda nao recebi e o prazo ja venceu e tambem enviaram a estampa errada. aguardo retorno,Atraso na entrega
+"boa tarde, chegou com fios puxados e manchas no rolo!!",Defeito no tecido
+"pessoal, encontramos falhas na trama ao longo da peca. aguardo retorno",Defeito no tecido
+reclamacao: a entrega atrasou e perdemos a producao. isso prejudicou nosso cliente,Atraso na entrega
+"ola, o rolo chegou amassado e marcado pela fita e tambem a cor nao bate com o mostruario!!",Avaria no transporte
+"pessoal, comprei 50 metros e recebi 46 e tambem a quantidade de rolos nao confere com o pedido.",Metragem incorreta
+"o tecido rasgou com pouco uso, qualidade muito baixa. quero a troca",Defeito no tecido
+"ola, o tecido veio com furos em varios pontos e tambem a caixa chegou amassada e o tecido molhado. favor verificar",Defeito no tecido
+"pessoal, atrasou de novo, terceira vez este mes. aguardo retorno",Atraso na entrega
+mandaram a referencia errada e tambem veio com mancha de oleo no meio do rolo!!,Pedido errado
+"bom dia, o pedido chegou trocado com o de outro cliente!!",Pedido errado
+"bom dia, chegou molhado por causa da chuva no transporte!!",Avaria no transporte
+preciso de ajuda: enviaram a estampa errada e tambem o tom esta diferente do lote anterior. isso prejudicou nosso cliente,Pedido errado
+"preciso de ajuda: atrasou de novo, terceira vez este mes. isso prejudicou nosso cliente",Atraso na entrega
+preciso de ajuda: a cor desbotou na primeira lavagem,Cor divergente
+reclamacao: a cor desbotou na primeira lavagem. favor verificar,Cor divergente
+"boa tarde, encontramos falhas na trama ao longo da peca. favor verificar",Defeito no tecido
+"reclamacao: a cor nao bate com o mostruario e tambem o tecido rasgou com pouco uso, qualidade muito baixa. isso prejudicou nosso cliente",Cor divergente
+reclamacao: veio com mancha de oleo no meio do rolo. favor verificar,Defeito no tecido
+"pessoal, o pedido chegou trocado com o de outro cliente. favor verificar",Pedido errado
+reclamacao: o tecido veio com furos em varios pontos e tambem o pedido chegou trocado com o de outro cliente. quero a troca,Defeito no tecido
+"pessoal, o tecido veio com furos em varios pontos. favor verificar",Defeito no tecido
+"boa tarde, o vermelho chegou puxando para o laranja. aguardo retorno",Cor divergente
+"boa tarde, o acabamento do tecido esta com defeito e embolinhando. isso prejudicou nosso cliente",Defeito no tecido
+preciso de ajuda: veio com mancha de oleo no meio do rolo.,Defeito no tecido
+"ola, a cor desbotou na primeira lavagem.",Cor divergente
+"pessoal, a tonalidade variou de um rolo para o outro. isso prejudicou nosso cliente",Cor divergente
+"ola, o pedido chegou duas semanas depois do prazo. quero a troca",Atraso na entrega
+"pessoal, o rolo chegou amassado e marcado pela fita. aguardo retorno",Avaria no transporte
+a cor desbotou na primeira lavagem,Cor divergente
+"pessoal, o acabamento do tecido esta com defeito e embolinhando",Defeito no tecido
+"bom dia, veio viscose no lugar de linho. isso prejudicou nosso cliente",Pedido errado
+reclamacao: o rastreio esta parado ha dias e tambem encontramos falhas na trama ao longo da peca. isso prejudicou nosso cliente,Atraso na entrega
+reclamacao: embalagem rasgada e rolo sujo de poeira. isso prejudicou nosso cliente,Avaria no transporte
+chegou com fios puxados e manchas no rolo.,Defeito no tecido
+chegou com fios puxados e manchas no rolo,Defeito no tecido
+reclamacao: o pedido chegou trocado com o de outro cliente. aguardo retorno,Pedido errado
+o rastreio esta parado ha dias. aguardo retorno,Atraso na entrega
+"ola, a cor nao bate com o mostruario.",Cor divergente
+"atrasou de novo, terceira vez este mes",Atraso na entrega
+reclamacao: pedi azul marinho e veio um azul bem mais claro!!,Cor divergente
+"boa tarde, veio com mancha de oleo no meio do rolo e tambem comprei 50 metros e recebi 46. aguardo retorno",Defeito no tecido
+"bom dia, o acabamento do tecido esta com defeito e embolinhando. favor verificar",Defeito no tecido
+"ola, a metragem da nota nao confere com a medida real. aguardo retorno",Metragem incorreta
+preciso de ajuda: o rolo chegou amassado e marcado pela fita e tambem o acabamento do tecido esta com defeito e embolinhando. quero a troca,Avaria no transporte
+"atrasou de novo, terceira vez este mes. aguardo retorno",Atraso na entrega
+pedi azul marinho e veio um azul bem mais claro. quero a troca,Cor divergente
+"bom dia, o tom esta diferente do lote anterior.",Cor divergente
+preciso de ajuda: ainda nao recebi e o prazo ja venceu. quero a troca,Atraso na entrega
+reclamacao: faltaram cerca de 5 metros no rolo e tambem a tonalidade variou de um rolo para o outro. favor verificar,Metragem incorreta
+preciso de ajuda: veio com mancha de oleo no meio do rolo.,Defeito no tecido
+"boa tarde, mandaram a referencia errada. quero a troca",Pedido errado
+"pessoal, recebi um produto diferente do que pedi",Pedido errado
+reclamacao: encontramos falhas na trama ao longo da peca. favor verificar,Defeito no tecido
+"bom dia, atrasou de novo, terceira vez este mes!!",Atraso na entrega
+"ola, o rastreio esta parado ha dias",Atraso na entrega
+pedi azul marinho e veio um azul bem mais claro. isso prejudicou nosso cliente,Cor divergente
+"pessoal, o rolo chegou amassado e marcado pela fita. aguardo retorno",Avaria no transporte
+preciso de ajuda: prometeram para segunda e so chegou na sexta e tambem comprei 50 metros e recebi 46. isso prejudicou nosso cliente,Atraso na entrega
+o pedido chegou duas semanas depois do prazo. isso prejudicou nosso cliente,Atraso na entrega
+"ola, o pacote veio violado e com o plastico furado. isso prejudicou nosso cliente",Avaria no transporte
+a largura do tecido esta menor do que a especificada. quero a troca,Metragem incorreta
+"pessoal, o tecido veio com furos em varios pontos e tambem o tom esta diferente do lote anterior. aguardo retorno",Defeito no tecido
+preciso de ajuda: comprei 50 metros e recebi 46,Metragem incorreta
+o pedido chegou duas semanas depois do prazo e tambem encontramos falhas na trama ao longo da peca. favor verificar,Atraso na entrega
+"ola, o tecido veio com furos em varios pontos. isso prejudicou nosso cliente",Defeito no tecido
+"boa tarde, a transportadora entregou a caixa toda danificada. favor verificar",Avaria no transporte
+preciso de ajuda: comprei 50 metros e recebi 46. favor verificar,Metragem incorreta
+"ola, veio viscose no lugar de linho e tambem a tonalidade variou de um rolo para o outro",Pedido errado
+"boa tarde, o tecido veio com furos em varios pontos. isso prejudicou nosso cliente",Defeito no tecido
+"pessoal, o rolo chegou amassado e marcado pela fita. quero a troca",Avaria no transporte
+"bom dia, veio viscose no lugar de linho. aguardo retorno",Pedido errado
+preciso de ajuda: veio viscose no lugar de linho. quero a troca,Pedido errado
+"boa tarde, o acabamento do tecido esta com defeito e embolinhando e tambem a transportadora entregou a caixa toda danificada. quero a troca",Defeito no tecido
+chegou com fios puxados e manchas no rolo. aguardo retorno,Defeito no tecido
+"bom dia, embalagem rasgada e rolo sujo de poeira. aguardo retorno",Avaria no transporte
+"pessoal, encontramos falhas na trama ao longo da peca e tambem faltaram cerca de 5 metros no rolo!!",Defeito no tecido
+"ola, o vermelho chegou puxando para o laranja. isso prejudicou nosso cliente",Cor divergente
+"boa tarde, a cor desbotou na primeira lavagem e tambem o acabamento do tecido esta com defeito e embolinhando!!",Cor divergente
+"bom dia, enviaram a estampa errada. quero a troca",Pedido errado
+o rolo veio com menos metros do que o informado. isso prejudicou nosso cliente,Metragem incorreta
+preciso de ajuda: veio viscose no lugar de linho e tambem o acabamento do tecido esta com defeito e embolinhando. favor verificar,Pedido errado
+"pessoal, a metragem da nota nao confere com a medida real!!",Metragem incorreta
+"ola, encontramos falhas na trama ao longo da peca e tambem o vermelho chegou puxando para o laranja!!",Defeito no tecido
+"bom dia, o acabamento do tecido esta com defeito e embolinhando.",Defeito no tecido
+preciso de ajuda: o acabamento do tecido esta com defeito e embolinhando e tambem o rastreio esta parado ha dias. aguardo retorno,Defeito no tecido
+"bom dia, a cor nao bate com o mostruario. quero a troca",Cor divergente
+"boa tarde, o pedido chegou duas semanas depois do prazo e tambem a largura do tecido esta menor do que a especificada. quero a troca",Atraso na entrega
+preciso de ajuda: o tecido veio com furos em varios pontos,Defeito no tecido
+"pessoal, a entrega atrasou e perdemos a producao",Atraso na entrega
+"bom dia, medimos o rolo e a metragem estava errada. favor verificar",Metragem incorreta
+"ola, ainda nao recebi e o prazo ja venceu. quero a troca",Atraso na entrega
+preciso de ajuda: veio viscose no lugar de linho!!,Pedido errado
+preciso de ajuda: o tecido veio com furos em varios pontos e tambem o pedido chegou trocado com o de outro cliente. aguardo retorno,Defeito no tecido
+preciso de ajuda: enviaram a estampa errada. isso prejudicou nosso cliente,Pedido errado
+o tecido veio com furos em varios pontos.,Defeito no tecido
+a cor desbotou na primeira lavagem,Cor divergente
+comprei 50 metros e recebi 46 e tambem o acabamento do tecido esta com defeito e embolinhando!!,Metragem incorreta
+"bom dia, o tecido veio com furos em varios pontos",Defeito no tecido
+"o tecido rasgou com pouco uso, qualidade muito baixa. favor verificar",Defeito no tecido
+"bom dia, recebi um produto diferente do que pedi",Pedido errado
+reclamacao: comprei 50 metros e recebi 46!!,Metragem incorreta
+"pessoal, comprei 50 metros e recebi 46. favor verificar",Metragem incorreta
+"pessoal, enviaram a estampa errada.",Pedido errado
+"ola, enviaram a estampa errada. quero a troca",Pedido errado
+"atrasou de novo, terceira vez este mes.",Atraso na entrega
+preciso de ajuda: chegou com fios puxados e manchas no rolo. aguardo retorno,Defeito no tecido
+reclamacao: comprei 50 metros e recebi 46. isso prejudicou nosso cliente,Metragem incorreta
+"boa tarde, o tecido rasgou com pouco uso, qualidade muito baixa. aguardo retorno",Defeito no tecido
+"pessoal, a cor desbotou na primeira lavagem!!",Cor divergente
+"boa tarde, veio com mancha de oleo no meio do rolo e tambem enviaram a estampa errada. favor verificar",Defeito no tecido
+reclamacao: o pedido chegou trocado com o de outro cliente e tambem o acabamento do tecido esta com defeito e embolinhando. quero a troca,Pedido errado
+"ola, embalagem rasgada e rolo sujo de poeira e tambem o tom esta diferente do lote anterior!!",Avaria no transporte
+"boa tarde, o rolo veio com menos metros do que o informado e tambem chegou com fios puxados e manchas no rolo. aguardo retorno",Metragem incorreta
+reclamacao: o pedido chegou duas semanas depois do prazo. quero a troca,Atraso na entrega
+"ola, atrasou de novo, terceira vez este mes. aguardo retorno",Atraso na entrega
+"bom dia, o rolo veio com menos metros do que o informado.",Metragem incorreta
+"bom dia, o pedido chegou trocado com o de outro cliente e tambem encontramos falhas na trama ao longo da peca. isso prejudicou nosso cliente",Pedido errado
+o tom esta diferente do lote anterior. quero a troca,Cor divergente
+"reclamacao: o rolo chegou amassado e marcado pela fita e tambem o tecido rasgou com pouco uso, qualidade muito baixa.",Avaria no transporte
+"boa tarde, a largura do tecido esta menor do que a especificada e tambem a quantidade de rolos nao confere com o pedido",Metragem incorreta
+"boa tarde, atrasou de novo, terceira vez este mes e tambem veio com mancha de oleo no meio do rolo. isso prejudicou nosso cliente",Atraso na entrega
+"boa tarde, encontramos falhas na trama ao longo da peca",Defeito no tecido
+"boa tarde, encontramos falhas na trama ao longo da peca",Defeito no tecido
+"bom dia, o pedido chegou trocado com o de outro cliente!!",Pedido errado
+a tonalidade variou de um rolo para o outro. aguardo retorno,Cor divergente
+"boa tarde, veio viscose no lugar de linho",Pedido errado
+ainda nao recebi e o prazo ja venceu. aguardo retorno,Atraso na entrega
+"bom dia, a largura do tecido esta menor do que a especificada. isso prejudicou nosso cliente",Metragem incorreta
+"ola, a transportadora entregou a caixa toda danificada. favor verificar",Avaria no transporte
+"pessoal, a cor nao bate com o mostruario. aguardo retorno",Cor divergente
+"boa tarde, o vermelho chegou puxando para o laranja. isso prejudicou nosso cliente",Cor divergente
+"pessoal, o tom esta diferente do lote anterior!!",Cor divergente
+"pessoal, o tecido rasgou com pouco uso, qualidade muito baixa e tambem o pacote veio violado e com o plastico furado.",Defeito no tecido
+"bom dia, encontramos falhas na trama ao longo da peca. quero a troca",Defeito no tecido
+a entrega atrasou e perdemos a producao e tambem o vermelho chegou puxando para o laranja!!,Atraso na entrega
+"pessoal, o rolo veio com menos metros do que o informado",Metragem incorreta
+"bom dia, encontramos falhas na trama ao longo da peca. isso prejudicou nosso cliente",Defeito no tecido
+"pessoal, a transportadora entregou a caixa toda danificada.",Avaria no transporte
+o pedido chegou duas semanas depois do prazo e tambem embalagem rasgada e rolo sujo de poeira. aguardo retorno,Atraso na entrega
+"ola, recebi um produto diferente do que pedi.",Pedido errado
+"pessoal, o tecido rasgou com pouco uso, qualidade muito baixa. aguardo retorno",Defeito no tecido
+preciso de ajuda: medimos o rolo e a metragem estava errada. quero a troca,Metragem incorreta
+"boa tarde, a quantidade de rolos nao confere com o pedido. isso prejudicou nosso cliente",Pedido errado
+reclamacao: a transportadora entregou a caixa toda danificada.,Avaria no transporte
+preciso de ajuda: veio com mancha de oleo no meio do rolo e tambem o pedido chegou trocado com o de outro cliente!!,Defeito no tecido
+"ola, veio com mancha de oleo no meio do rolo. aguardo retorno",Defeito no tecido
+"bom dia, atrasou de novo, terceira vez este mes. isso prejudicou nosso cliente",Atraso na entrega
+preciso de ajuda: a tonalidade variou de um rolo para o outro e tambem mandaram a referencia errada!!,Cor divergente
+preciso de ajuda: o tecido veio com furos em varios pontos. favor verificar,Defeito no tecido
+"ola, o acabamento do tecido esta com defeito e embolinhando.",Defeito no tecido
+"ola, encontramos falhas na trama ao longo da peca e tambem veio viscose no lugar de linho. favor verificar",Defeito no tecido
+"bom dia, o vermelho chegou puxando para o laranja",Cor divergente
+"pessoal, o pacote veio violado e com o plastico furado. favor verificar",Avaria no transporte
+"boa tarde, chegou com fios puxados e manchas no rolo e tambem o pedido chegou duas semanas depois do prazo. isso prejudicou nosso cliente",Defeito no tecido
+"pessoal, a cor nao bate com o mostruario e tambem o pedido chegou trocado com o de outro cliente.",Cor divergente
+reclamacao: prometeram para segunda e so chegou na sexta e tambem medimos o rolo e a metragem estava errada. isso prejudicou nosso cliente,Atraso na entrega
+"boa tarde, enviaram a estampa errada.",Pedido errado
+"reclamacao: atrasou de novo, terceira vez este mes!!",Atraso na entrega
+"pessoal, mandaram a referencia errada. isso prejudicou nosso cliente",Pedido errado
+"pessoal, encontramos falhas na trama ao longo da peca. isso prejudicou nosso cliente",Defeito no tecido
+reclamacao: chegou com fios puxados e manchas no rolo,Defeito no tecido
+reclamacao: comprei 50 metros e recebi 46!!,Metragem incorreta
+reclamacao: a tonalidade variou de um rolo para o outro. aguardo retorno,Cor divergente
+"boa tarde, mandaram a referencia errada!!",Pedido errado
+reclamacao: a quantidade de rolos nao confere com o pedido. aguardo retorno,Pedido errado
+preciso de ajuda: embalagem rasgada e rolo sujo de poeira e tambem mandaram a referencia errada. isso prejudicou nosso cliente,Avaria no transporte
+o pacote veio violado e com o plastico furado. aguardo retorno,Avaria no transporte
+"boa tarde, prometeram para segunda e so chegou na sexta",Atraso na entrega
+"ola, encontramos falhas na trama ao longo da peca!!",Defeito no tecido
+"bom dia, medimos o rolo e a metragem estava errada. quero a troca",Metragem incorreta
+"pessoal, encontramos falhas na trama ao longo da peca. isso prejudicou nosso cliente",Defeito no tecido
+reclamacao: recebi um produto diferente do que pedi. quero a troca,Pedido errado
+"boa tarde, mandaram a referencia errada!!",Pedido errado
+reclamacao: veio com mancha de oleo no meio do rolo. aguardo retorno,Defeito no tecido
+preciso de ajuda: medimos o rolo e a metragem estava errada. quero a troca,Metragem incorreta
+reclamacao: a entrega atrasou e perdemos a producao!!,Atraso na entrega
+"boa tarde, veio viscose no lugar de linho.",Pedido errado
+"bom dia, o vermelho chegou puxando para o laranja. isso prejudicou nosso cliente",Cor divergente
+preciso de ajuda: ainda nao recebi e o prazo ja venceu!!,Atraso na entrega
+"pessoal, a transportadora entregou a caixa toda danificada!!",Avaria no transporte
+"ola, a cor desbotou na primeira lavagem e tambem faltaram cerca de 5 metros no rolo. isso prejudicou nosso cliente",Cor divergente
+"boa tarde, chegou com fios puxados e manchas no rolo e tambem prometeram para segunda e so chegou na sexta!!",Defeito no tecido
+"bom dia, mandaram a referencia errada!!",Pedido errado
+preciso de ajuda: a tonalidade variou de um rolo para o outro. quero a troca,Cor divergente
+reclamacao: a tonalidade variou de um rolo para o outro. quero a troca,Cor divergente
+"pessoal, embalagem rasgada e rolo sujo de poeira!!",Avaria no transporte
+"pessoal, veio com mancha de oleo no meio do rolo. isso prejudicou nosso cliente",Defeito no tecido
+"boa tarde, comprei 50 metros e recebi 46 e tambem a transportadora entregou a caixa toda danificada. aguardo retorno",Metragem incorreta
+"ola, chegou com fios puxados e manchas no rolo. isso prejudicou nosso cliente",Defeito no tecido
+reclamacao: o tom esta diferente do lote anterior. isso prejudicou nosso cliente,Cor divergente
+"bom dia, a metragem da nota nao confere com a medida real!!",Metragem incorreta
+"pessoal, a metragem da nota nao confere com a medida real",Metragem incorreta
+reclamacao: a cor nao bate com o mostruario,Cor divergente
+"boa tarde, o pacote veio violado e com o plastico furado. aguardo retorno",Avaria no transporte
+preciso de ajuda: medimos o rolo e a metragem estava errada. isso prejudicou nosso cliente,Metragem incorreta
+reclamacao: prometeram para segunda e so chegou na sexta!!,Atraso na entrega
+"bom dia, o tecido rasgou com pouco uso, qualidade muito baixa e tambem embalagem rasgada e rolo sujo de poeira!!",Defeito no tecido
+reclamacao: o pacote veio violado e com o plastico furado,Avaria no transporte
+preciso de ajuda: recebi um produto diferente do que pedi e tambem a entrega atrasou e perdemos a producao!!,Pedido errado
+reclamacao: medimos o rolo e a metragem estava errada.,Metragem incorreta
+"boa tarde, pedi azul marinho e veio um azul bem mais claro. aguardo retorno",Cor divergente
+"bom dia, a largura do tecido esta menor do que a especificada.",Metragem incorreta
+"pessoal, o tom esta diferente do lote anterior!!",Cor divergente
+reclamacao: o rastreio esta parado ha dias e tambem o rolo chegou amassado e marcado pela fita. favor verificar,Atraso na entrega
+"boa tarde, a largura do tecido esta menor do que a especificada",Metragem incorreta
+o tom esta diferente do lote anterior. isso prejudicou nosso cliente,Cor divergente
+"bom dia, encontramos falhas na trama ao longo da peca",Defeito no tecido
+preciso de ajuda: o pacote veio violado e com o plastico furado. quero a troca,Avaria no transporte
+preciso de ajuda: a quantidade de rolos nao confere com o pedido e tambem o tecido veio com furos em varios pontos. quero a troca,Pedido errado
+"bom dia, faltaram cerca de 5 metros no rolo",Metragem incorreta
+a largura do tecido esta menor do que a especificada e tambem ainda nao recebi e o prazo ja venceu. quero a troca,Metragem incorreta
+reclamacao: veio viscose no lugar de linho!!,Pedido errado
+preciso de ajuda: o tecido veio com furos em varios pontos,Defeito no tecido
+reclamacao: a tonalidade variou de um rolo para o outro. isso prejudicou nosso cliente,Cor divergente
+a cor nao bate com o mostruario.,Cor divergente
+o acabamento do tecido esta com defeito e embolinhando e tambem a tonalidade variou de um rolo para o outro. isso prejudicou nosso cliente,Defeito no tecido
+reclamacao: o pedido chegou duas semanas depois do prazo e tambem a largura do tecido esta menor do que a especificada!!,Atraso na entrega
+"pessoal, mandaram a referencia errada. favor verificar",Pedido errado
+"pessoal, a tonalidade variou de um rolo para o outro",Cor divergente
+"boa tarde, pedi azul marinho e veio um azul bem mais claro e tambem mandaram a referencia errada. isso prejudicou nosso cliente",Cor divergente
+reclamacao: a cor desbotou na primeira lavagem. quero a troca,Cor divergente
+reclamacao: o rolo veio com menos metros do que o informado,Metragem incorreta
+"boa tarde, atrasou de novo, terceira vez este mes e tambem veio com mancha de oleo no meio do rolo.",Atraso na entrega
+"ola, atrasou de novo, terceira vez este mes e tambem a metragem da nota nao confere com a medida real.",Atraso na entrega
+"bom dia, o pacote veio violado e com o plastico furado. isso prejudicou nosso cliente",Avaria no transporte
+reclamacao: a cor desbotou na primeira lavagem e tambem enviaram a estampa errada. quero a troca,Cor divergente
+"ola, o rolo veio com menos metros do que o informado e tambem embalagem rasgada e rolo sujo de poeira!!",Metragem incorreta
+"bom dia, a metragem da nota nao confere com a medida real. quero a troca",Metragem incorreta
+"boa tarde, o tecido rasgou com pouco uso, qualidade muito baixa e tambem o pedido chegou trocado com o de outro cliente. isso prejudicou nosso cliente",Defeito no tecido
+"ola, mandaram a referencia errada",Pedido errado
+reclamacao: o rolo veio com menos metros do que o informado e tambem mandaram a referencia errada. aguardo retorno,Metragem incorreta
+"boa tarde, mandaram a referencia errada e tambem o tecido veio com furos em varios pontos!!",Pedido errado
+reclamacao: a metragem da nota nao confere com a medida real. isso prejudicou nosso cliente,Metragem incorreta
+"bom dia, medimos o rolo e a metragem estava errada. aguardo retorno",Metragem incorreta
+o rolo veio com menos metros do que o informado.,Metragem incorreta
+reclamacao: comprei 50 metros e recebi 46. isso prejudicou nosso cliente,Metragem incorreta
+"pessoal, o rolo chegou amassado e marcado pela fita.",Avaria no transporte
+"pessoal, o tecido veio com furos em varios pontos e tambem a caixa chegou amassada e o tecido molhado. isso prejudicou nosso cliente",Defeito no tecido
+"pessoal, chegou com fios puxados e manchas no rolo. isso prejudicou nosso cliente",Defeito no tecido
+"boa tarde, a metragem da nota nao confere com a medida real. aguardo retorno",Metragem incorreta
+"pessoal, embalagem rasgada e rolo sujo de poeira. quero a troca",Avaria no transporte
+reclamacao: o acabamento do tecido esta com defeito e embolinhando. aguardo retorno,Defeito no tecido
+reclamacao: o tom esta diferente do lote anterior. quero a troca,Cor divergente
+"boa tarde, o tecido rasgou com pouco uso, qualidade muito baixa",Defeito no tecido
+a cor desbotou na primeira lavagem e tambem a largura do tecido esta menor do que a especificada. quero a troca,Cor divergente
+"ola, o tecido veio com furos em varios pontos!!",Defeito no tecido
+"bom dia, a largura do tecido esta menor do que a especificada e tambem a entrega atrasou e perdemos a producao. quero a troca",Metragem incorreta
+"pessoal, chegou molhado por causa da chuva no transporte!!",Avaria no transporte
+"pessoal, a entrega atrasou e perdemos a producao. quero a troca",Atraso na entrega
+"preciso de ajuda: atrasou de novo, terceira vez este mes e tambem a metragem da nota nao confere com a medida real. isso prejudicou nosso cliente",Atraso na entrega
+"boa tarde, o vermelho chegou puxando para o laranja. favor verificar",Cor divergente
+reclamacao: embalagem rasgada e rolo sujo de poeira. quero a troca,Avaria no transporte
+"pessoal, o pedido chegou trocado com o de outro cliente. isso prejudicou nosso cliente",Pedido errado
+encontramos falhas na trama ao longo da peca e tambem o pedido chegou trocado com o de outro cliente.,Defeito no tecido
+"bom dia, a quantidade de rolos nao confere com o pedido!!",Pedido errado
+preciso de ajuda: medimos o rolo e a metragem estava errada. favor verificar,Metragem incorreta
+"ola, o rolo chegou amassado e marcado pela fita. favor verificar",Avaria no transporte
+"bom dia, o pacote veio violado e com o plastico furado",Avaria no transporte
+"ola, o pedido chegou trocado com o de outro cliente!!",Pedido errado
+"pessoal, encontramos falhas na trama ao longo da peca!!",Defeito no tecido
+"bom dia, a cor desbotou na primeira lavagem. quero a troca",Cor divergente
+preciso de ajuda: a transportadora entregou a caixa toda danificada. quero a troca,Avaria no transporte
+"boa tarde, chegou molhado por causa da chuva no transporte.",Avaria no transporte
+reclamacao: o tom esta diferente do lote anterior. isso prejudicou nosso cliente,Cor divergente
+"boa tarde, a transportadora entregou a caixa toda danificada. isso prejudicou nosso cliente",Avaria no transporte
+preciso de ajuda: o pedido chegou duas semanas depois do prazo!!,Atraso na entrega
+"pessoal, atrasou de novo, terceira vez este mes e tambem a cor desbotou na primeira lavagem. favor verificar",Atraso na entrega
+reclamacao: a largura do tecido esta menor do que a especificada!!,Metragem incorreta
+"pessoal, comprei 50 metros e recebi 46. isso prejudicou nosso cliente",Metragem incorreta
+"pessoal, recebi um produto diferente do que pedi. aguardo retorno",Pedido errado
+"pessoal, o rolo veio com menos metros do que o informado. aguardo retorno",Metragem incorreta
+preciso de ajuda: a largura do tecido esta menor do que a especificada. isso prejudicou nosso cliente,Metragem incorreta
+"ola, o tecido rasgou com pouco uso, qualidade muito baixa.",Defeito no tecido
+"bom dia, o rolo chegou amassado e marcado pela fita!!",Avaria no transporte
+preciso de ajuda: a cor desbotou na primeira lavagem. favor verificar,Cor divergente
+"ola, o vermelho chegou puxando para o laranja!!",Cor divergente
+reclamacao: mandaram a referencia errada. aguardo retorno,Pedido errado
+o pacote veio violado e com o plastico furado.,Avaria no transporte
+"boa tarde, encontramos falhas na trama ao longo da peca e tambem a tonalidade variou de um rolo para o outro. favor verificar",Defeito no tecido
+"ola, o acabamento do tecido esta com defeito e embolinhando. quero a troca",Defeito no tecido
+reclamacao: ainda nao recebi e o prazo ja venceu. favor verificar,Atraso na entrega
+"boa tarde, o tecido rasgou com pouco uso, qualidade muito baixa",Defeito no tecido
+mandaram a referencia errada. quero a troca,Pedido errado
+reclamacao: o acabamento do tecido esta com defeito e embolinhando. aguardo retorno,Defeito no tecido
+reclamacao: a cor nao bate com o mostruario e tambem medimos o rolo e a metragem estava errada.,Cor divergente
+encontramos falhas na trama ao longo da peca. isso prejudicou nosso cliente,Defeito no tecido
+"boa tarde, o vermelho chegou puxando para o laranja. aguardo retorno",Cor divergente
+"boa tarde, a cor nao bate com o mostruario",Cor divergente
+preciso de ajuda: comprei 50 metros e recebi 46. aguardo retorno,Metragem incorreta
+"pessoal, a metragem da nota nao confere com a medida real.",Metragem incorreta
+"boa tarde, o tom esta diferente do lote anterior e tambem embalagem rasgada e rolo sujo de poeira. isso prejudicou nosso cliente",Cor divergente
+o acabamento do tecido esta com defeito e embolinhando e tambem medimos o rolo e a metragem estava errada. quero a troca,Defeito no tecido
+"boa tarde, chegou com fios puxados e manchas no rolo. aguardo retorno",Defeito no tecido
+preciso de ajuda: ainda nao recebi e o prazo ja venceu,Atraso na entrega
+preciso de ajuda: o vermelho chegou puxando para o laranja,Cor divergente
+"ola, pedi azul marinho e veio um azul bem mais claro e tambem encontramos falhas na trama ao longo da peca. favor verificar",Cor divergente
+o tecido veio com furos em varios pontos,Defeito no tecido
+a transportadora entregou a caixa toda danificada e tambem chegou com fios puxados e manchas no rolo. aguardo retorno,Avaria no transporte
+preciso de ajuda: encontramos falhas na trama ao longo da peca.,Defeito no tecido
+"boa tarde, o pacote veio violado e com o plastico furado",Avaria no transporte
+"ola, chegou molhado por causa da chuva no transporte",Avaria no transporte
+"ola, a tonalidade variou de um rolo para o outro. aguardo retorno",Cor divergente
+"ola, faltaram cerca de 5 metros no rolo e tambem chegou com fios puxados e manchas no rolo. aguardo retorno",Metragem incorreta
+"pessoal, veio com mancha de oleo no meio do rolo",Defeito no tecido
+"pessoal, o pedido chegou trocado com o de outro cliente!!",Pedido errado
+"boa tarde, o tom esta diferente do lote anterior. isso prejudicou nosso cliente",Cor divergente
+"ola, a caixa chegou amassada e o tecido molhado.",Avaria no transporte
+"ola, o tecido veio com furos em varios pontos. favor verificar",Defeito no tecido
+"pessoal, o pedido chegou trocado com o de outro cliente. isso prejudicou nosso cliente",Pedido errado
+"ola, o tecido veio com furos em varios pontos e tambem a cor desbotou na primeira lavagem. favor verificar",Defeito no tecido
+"bom dia, veio com mancha de oleo no meio do rolo!!",Defeito no tecido
+faltaram cerca de 5 metros no rolo. favor verificar,Metragem incorreta
+"pessoal, pedi azul marinho e veio um azul bem mais claro!!",Cor divergente
+reclamacao: medimos o rolo e a metragem estava errada!!,Metragem incorreta
+medimos o rolo e a metragem estava errada. quero a troca,Metragem incorreta
+reclamacao: enviaram a estampa errada.,Pedido errado
+preciso de ajuda: enviaram a estampa errada e tambem o rolo chegou amassado e marcado pela fita,Pedido errado
+veio com mancha de oleo no meio do rolo!!,Defeito no tecido
+reclamacao: o tecido veio com furos em varios pontos!!,Defeito no tecido
+"bom dia, embalagem rasgada e rolo sujo de poeira e tambem o rolo veio com menos metros do que o informado. favor verificar",Avaria no transporte
+preciso de ajuda: pedi azul marinho e veio um azul bem mais claro e tambem medimos o rolo e a metragem estava errada. aguardo retorno,Cor divergente
+a entrega atrasou e perdemos a producao. isso prejudicou nosso cliente,Atraso na entrega
+"boa tarde, o tecido rasgou com pouco uso, qualidade muito baixa. aguardo retorno",Defeito no tecido
+"boa tarde, mandaram a referencia errada",Pedido errado
+"ola, a largura do tecido esta menor do que a especificada. aguardo retorno",Metragem incorreta
+preciso de ajuda: a caixa chegou amassada e o tecido molhado e tambem recebi um produto diferente do que pedi. isso prejudicou nosso cliente,Avaria no transporte
+"bom dia, o acabamento do tecido esta com defeito e embolinhando. quero a troca",Defeito no tecido
+"bom dia, veio com mancha de oleo no meio do rolo. favor verificar",Defeito no tecido
+"bom dia, pedi azul marinho e veio um azul bem mais claro. favor verificar",Cor divergente
+"bom dia, faltaram cerca de 5 metros no rolo e tambem o tecido veio com furos em varios pontos. favor verificar",Metragem incorreta
+"ola, o tom esta diferente do lote anterior e tambem atrasou de novo, terceira vez este mes. isso prejudicou nosso cliente",Cor divergente
+"o tecido rasgou com pouco uso, qualidade muito baixa.",Defeito no tecido
+"ola, a transportadora entregou a caixa toda danificada e tambem o tecido rasgou com pouco uso, qualidade muito baixa. quero a troca",Avaria no transporte
+reclamacao: veio com mancha de oleo no meio do rolo.,Defeito no tecido
+"boa tarde, faltaram cerca de 5 metros no rolo e tambem o rolo chegou amassado e marcado pela fita!!",Metragem incorreta
+"boa tarde, chegou molhado por causa da chuva no transporte. favor verificar",Avaria no transporte
+reclamacao: a metragem da nota nao confere com a medida real e tambem encontramos falhas na trama ao longo da peca!!,Metragem incorreta
+"pessoal, ainda nao recebi e o prazo ja venceu",Atraso na entrega
+preciso de ajuda: comprei 50 metros e recebi 46. quero a troca,Metragem incorreta
+"pessoal, mandaram a referencia errada e tambem pedi azul marinho e veio um azul bem mais claro. quero a troca",Pedido errado
+"boa tarde, o acabamento do tecido esta com defeito e embolinhando e tambem a cor nao bate com o mostruario!!",Defeito no tecido
+"pessoal, enviaram a estampa errada. favor verificar",Pedido errado
+reclamacao: comprei 50 metros e recebi 46. favor verificar,Metragem incorreta
+preciso de ajuda: o vermelho chegou puxando para o laranja!!,Cor divergente
+"boa tarde, atrasou de novo, terceira vez este mes. favor verificar",Atraso na entrega
+"ola, o tom esta diferente do lote anterior.",Cor divergente
+"boa tarde, o rolo chegou amassado e marcado pela fita e tambem ainda nao recebi e o prazo ja venceu!!",Avaria no transporte
+"pessoal, a transportadora entregou a caixa toda danificada. favor verificar",Avaria no transporte
+reclamacao: encontramos falhas na trama ao longo da peca e tambem a cor desbotou na primeira lavagem.,Defeito no tecido
+"pessoal, veio com mancha de oleo no meio do rolo!!",Defeito no tecido
+preciso de ajuda: a cor desbotou na primeira lavagem. isso prejudicou nosso cliente,Cor divergente
+"pessoal, chegou com fios puxados e manchas no rolo e tambem embalagem rasgada e rolo sujo de poeira. favor verificar",Defeito no tecido
+veio viscose no lugar de linho!!,Pedido errado
+"boa tarde, pedi azul marinho e veio um azul bem mais claro e tambem a caixa chegou amassada e o tecido molhado",Cor divergente
+o pacote veio violado e com o plastico furado e tambem enviaram a estampa errada. favor verificar,Avaria no transporte
+"bom dia, o tom esta diferente do lote anterior!!",Cor divergente
+"pessoal, o pacote veio violado e com o plastico furado e tambem prometeram para segunda e so chegou na sexta. quero a troca",Avaria no transporte
+"ola, veio com mancha de oleo no meio do rolo",Defeito no tecido
+"pessoal, a caixa chegou amassada e o tecido molhado.",Avaria no transporte
+"ola, a entrega atrasou e perdemos a producao. isso prejudicou nosso cliente",Atraso na entrega
+"ola, chegou com fios puxados e manchas no rolo e tambem a transportadora entregou a caixa toda danificada. aguardo retorno",Defeito no tecido
+"ola, a cor nao bate com o mostruario.",Cor divergente
+reclamacao: a tonalidade variou de um rolo para o outro!!,Cor divergente
+preciso de ajuda: o tecido veio com furos em varios pontos e tambem a largura do tecido esta menor do que a especificada!!,Defeito no tecido
+"bom dia, o rastreio esta parado ha dias. favor verificar",Atraso na entrega
+ainda nao recebi e o prazo ja venceu e tambem pedi azul marinho e veio um azul bem mais claro. isso prejudicou nosso cliente,Atraso na entrega
+preciso de ajuda: o rastreio esta parado ha dias.,Atraso na entrega
+reclamacao: a caixa chegou amassada e o tecido molhado.,Avaria no transporte
+reclamacao: o pedido chegou duas semanas depois do prazo,Atraso na entrega

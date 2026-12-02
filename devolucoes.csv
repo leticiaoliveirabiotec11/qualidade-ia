@@ -1,0 +1,1211 @@
+data,fornecedor,lote,produto,motivo,valor_rs
+2025-01-01,Fornecedor C,L01172,Crepe,Metragem incorreta,470.55
+2025-01-01,Fornecedor A,L01499,Linho,Pedido errado,397.92
+2025-01-02,Fornecedor D,L01103,Linho,Metragem incorreta,369.07
+2025-01-03,Fornecedor D,L01871,Viscose,Atraso na entrega,259.33
+2025-01-03,Fornecedor E,L01665,Linho,Defeito no tecido,323.87
+2025-01-03,Fornecedor A,L01323,Viscose,Metragem incorreta,106.73
+2025-01-04,Fornecedor B,L01710,Malha,Atraso na entrega,250.3
+2025-01-04,Fornecedor E,L01175,Jeans,Cor divergente,587.14
+2025-01-04,Fornecedor D,L01151,Crepe,Pedido errado,287.97
+2025-01-04,Fornecedor A,L01256,Crepe,Defeito no tecido,352.9
+2025-01-04,Fornecedor A,L01209,Crepe,Atraso na entrega,376.12
+2025-01-05,Fornecedor E,L01621,Malha,Cor divergente,394.04
+2025-01-06,Fornecedor B,L01548,Jeans,Pedido errado,406.23
+2025-01-07,Fornecedor E,L01360,Tricoline,Defeito no tecido,520.34
+2025-01-07,Fornecedor B,L01881,Linho,Cor divergente,696.45
+2025-01-07,Fornecedor A,L01833,Crepe,Cor divergente,264.07
+2025-01-07,Fornecedor B,L01985,Malha,Defeito no tecido,65.08
+2025-01-07,Fornecedor B,L01250,Tricoline,Metragem incorreta,283.9
+2025-01-07,Fornecedor B,L01159,Jeans,Cor divergente,341.4
+2025-01-08,Fornecedor E,L01985,Viscose,Avaria no transporte,236.07
+2025-01-08,Fornecedor B,L01782,Tricoline,Pedido errado,298.93
+2025-01-08,Fornecedor B,L01251,Crepe,Avaria no transporte,1413.23
+2025-01-08,Fornecedor D,L01513,Tricoline,Metragem incorreta,431.63
+2025-01-09,Fornecedor D,L01263,Crepe,Pedido errado,307.66
+2025-01-09,Fornecedor E,L01459,Crepe,Pedido errado,383.11
+2025-01-09,Fornecedor A,L01282,Jeans,Atraso na entrega,963.15
+2025-01-09,Fornecedor C,L01265,Crepe,Avaria no transporte,227.56
+2025-01-09,Fornecedor A,L01350,Viscose,Metragem incorreta,139.65
+2025-01-10,Fornecedor D,L01533,Crepe,Atraso na entrega,91.09
+2025-01-10,Fornecedor D,L01779,Tricoline,Defeito no tecido,302.55
+2025-01-10,Fornecedor A,L01315,Malha,Metragem incorreta,343.59
+2025-01-11,Fornecedor A,L01510,Linho,Defeito no tecido,168.84
+2025-01-11,Fornecedor C,L01576,Malha,Avaria no transporte,471.03
+2025-01-11,Fornecedor A,L01158,Tricoline,Avaria no transporte,280.51
+2025-01-11,Fornecedor B,L01121,Jeans,Defeito no tecido,250.59
+2025-01-11,Fornecedor B,L01919,Tricoline,Defeito no tecido,158.89
+2025-01-12,Fornecedor B,L01880,Viscose,Cor divergente,571.31
+2025-01-12,Fornecedor B,L01967,Linho,Defeito no tecido,165.88
+2025-01-12,Fornecedor E,L01412,Viscose,Defeito no tecido,244.74
+2025-01-12,Fornecedor C,L01533,Malha,Defeito no tecido,90.98
+2025-01-12,Fornecedor C,L01266,Linho,Defeito no tecido,434.12
+2025-01-13,Fornecedor C,L01436,Linho,Defeito no tecido,452.86
+2025-01-13,Fornecedor C,L01758,Malha,Cor divergente,488.06
+2025-01-13,Fornecedor B,L01813,Linho,Cor divergente,168.36
+2025-01-14,Fornecedor E,L01950,Jeans,Pedido errado,136.6
+2025-01-14,Fornecedor D,L01720,Jeans,Cor divergente,130.66
+2025-01-15,Fornecedor B,L01103,Crepe,Defeito no tecido,634.81
+2025-01-15,Fornecedor C,L01629,Malha,Atraso na entrega,198.09
+2025-01-15,Fornecedor B,L01243,Malha,Defeito no tecido,767.5
+2025-01-15,Fornecedor B,L01703,Linho,Avaria no transporte,166.85
+2025-01-16,Fornecedor B,L01912,Crepe,Cor divergente,261.69
+2025-01-17,Fornecedor A,L01779,Crepe,Defeito no tecido,486.47
+2025-01-17,Fornecedor B,L01880,Viscose,Pedido errado,260.19
+2025-01-17,Fornecedor D,L01100,Jeans,Metragem incorreta,234.64
+2025-01-17,Fornecedor E,L01357,Jeans,Cor divergente,263.36
+2025-01-18,Fornecedor B,L01269,Linho,Defeito no tecido,536.02
+2025-01-18,Fornecedor C,L01846,Viscose,Defeito no tecido,245.63
+2025-01-18,Fornecedor B,L01251,Malha,Defeito no tecido,587.27
+2025-01-18,Fornecedor D,L01109,Tricoline,Cor divergente,150.15
+2025-01-18,Fornecedor E,L01777,Crepe,Atraso na entrega,221.88
+2025-01-19,Fornecedor E,L01997,Crepe,Defeito no tecido,522.74
+2025-01-19,Fornecedor D,L01299,Crepe,Cor divergente,358.75
+2025-01-19,Fornecedor C,L01708,Tricoline,Atraso na entrega,120.24
+2025-01-19,Fornecedor B,L01678,Jeans,Metragem incorreta,155.76
+2025-01-19,Fornecedor B,L01180,Tricoline,Defeito no tecido,127.25
+2025-01-19,Fornecedor A,L01408,Malha,Avaria no transporte,615.33
+2025-01-20,Fornecedor E,L01970,Tricoline,Defeito no tecido,381.32
+2025-01-20,Fornecedor B,L01315,Crepe,Metragem incorreta,140.24
+2025-01-20,Fornecedor D,L01165,Malha,Defeito no tecido,516.39
+2025-01-21,Fornecedor A,L01405,Crepe,Cor divergente,501.77
+2025-01-22,Fornecedor A,L01438,Jeans,Cor divergente,358.77
+2025-01-22,Fornecedor A,L01333,Linho,Defeito no tecido,299.41
+2025-01-22,Fornecedor B,L01488,Crepe,Metragem incorreta,163.0
+2025-01-22,Fornecedor B,L01760,Linho,Defeito no tecido,284.26
+2025-01-22,Fornecedor B,L01833,Linho,Cor divergente,98.42
+2025-01-22,Fornecedor D,L01769,Crepe,Cor divergente,145.58
+2025-01-22,Fornecedor B,L01597,Viscose,Defeito no tecido,458.21
+2025-01-22,Fornecedor D,L01643,Jeans,Cor divergente,186.7
+2025-01-23,Fornecedor D,L01799,Crepe,Cor divergente,453.48
+2025-01-23,Fornecedor D,L01419,Malha,Avaria no transporte,265.52
+2025-01-24,Fornecedor A,L01217,Crepe,Pedido errado,202.1
+2025-01-24,Fornecedor A,L01674,Jeans,Defeito no tecido,396.39
+2025-01-24,Fornecedor A,L01658,Tricoline,Defeito no tecido,624.45
+2025-01-24,Fornecedor D,L01570,Jeans,Metragem incorreta,151.05
+2025-01-24,Fornecedor D,L01407,Jeans,Cor divergente,41.95
+2025-01-24,Fornecedor E,L01786,Viscose,Avaria no transporte,426.04
+2025-01-25,Fornecedor D,L01756,Linho,Pedido errado,854.04
+2025-01-25,Fornecedor D,L01645,Viscose,Avaria no transporte,473.69
+2025-01-26,Fornecedor E,L01521,Crepe,Defeito no tecido,893.17
+2025-01-26,Fornecedor D,L01516,Viscose,Cor divergente,316.77
+2025-01-26,Fornecedor B,L01812,Jeans,Avaria no transporte,89.31
+2025-01-26,Fornecedor A,L01263,Crepe,Pedido errado,565.87
+2025-01-26,Fornecedor C,L01769,Jeans,Avaria no transporte,243.85
+2025-01-27,Fornecedor D,L01649,Linho,Cor divergente,99.35
+2025-01-27,Fornecedor D,L01886,Tricoline,Metragem incorreta,697.14
+2025-01-28,Fornecedor E,L01888,Tricoline,Avaria no transporte,166.81
+2025-01-28,Fornecedor E,L01152,Tricoline,Cor divergente,409.86
+2025-01-28,Fornecedor D,L01203,Malha,Atraso na entrega,256.63
+2025-01-28,Fornecedor A,L01586,Malha,Cor divergente,1225.82
+2025-01-28,Fornecedor D,L01370,Jeans,Cor divergente,230.03
+2025-01-28,Fornecedor C,L01516,Jeans,Cor divergente,199.33
+2025-01-28,Fornecedor C,L01470,Jeans,Pedido errado,194.82
+2025-01-28,Fornecedor D,L01581,Viscose,Defeito no tecido,770.39
+2025-01-28,Fornecedor B,L01290,Tricoline,Defeito no tecido,793.36
+2025-01-28,Fornecedor B,L01643,Viscose,Metragem incorreta,382.05
+2025-01-28,Fornecedor B,L01177,Malha,Defeito no tecido,551.97
+2025-01-29,Fornecedor D,L01684,Jeans,Metragem incorreta,312.36
+2025-01-29,Fornecedor D,L01522,Tricoline,Atraso na entrega,109.52
+2025-01-29,Fornecedor D,L01252,Jeans,Defeito no tecido,1178.32
+2025-01-29,Fornecedor B,L01915,Tricoline,Defeito no tecido,621.11
+2025-01-29,Fornecedor E,L01553,Jeans,Metragem incorreta,36.26
+2025-01-29,Fornecedor B,L01132,Linho,Metragem incorreta,339.08
+2025-01-29,Fornecedor C,L01697,Malha,Defeito no tecido,392.7
+2025-01-30,Fornecedor C,L01968,Tricoline,Cor divergente,419.75
+2025-01-30,Fornecedor A,L01471,Linho,Cor divergente,291.11
+2025-01-30,Fornecedor E,L01174,Tricoline,Cor divergente,143.01
+2025-01-30,Fornecedor B,L01457,Tricoline,Defeito no tecido,146.67
+2025-01-30,Fornecedor B,L01755,Crepe,Defeito no tecido,172.98
+2025-01-30,Fornecedor A,L01925,Jeans,Avaria no transporte,334.74
+2025-01-31,Fornecedor A,L01869,Viscose,Metragem incorreta,299.42
+2025-01-31,Fornecedor C,L01316,Jeans,Metragem incorreta,376.52
+2025-02-01,Fornecedor A,L02419,Jeans,Atraso na entrega,130.22
+2025-02-01,Fornecedor B,L02736,Viscose,Atraso na entrega,404.4
+2025-02-02,Fornecedor C,L02455,Jeans,Avaria no transporte,843.34
+2025-02-02,Fornecedor D,L02458,Viscose,Cor divergente,890.46
+2025-02-02,Fornecedor B,L02366,Malha,Defeito no tecido,336.02
+2025-02-02,Fornecedor B,L02666,Linho,Metragem incorreta,116.83
+2025-02-02,Fornecedor D,L02425,Crepe,Defeito no tecido,139.57
+2025-02-02,Fornecedor A,L02358,Malha,Cor divergente,416.55
+2025-02-03,Fornecedor A,L02724,Malha,Avaria no transporte,419.26
+2025-02-03,Fornecedor B,L02581,Linho,Metragem incorreta,349.55
+2025-02-03,Fornecedor C,L02758,Malha,Metragem incorreta,430.14
+2025-02-03,Fornecedor D,L02803,Viscose,Defeito no tecido,847.88
+2025-02-03,Fornecedor E,L02347,Crepe,Defeito no tecido,583.53
+2025-02-03,Fornecedor A,L02382,Malha,Avaria no transporte,312.45
+2025-02-04,Fornecedor B,L02978,Viscose,Cor divergente,462.11
+2025-02-04,Fornecedor D,L02572,Tricoline,Defeito no tecido,556.06
+2025-02-04,Fornecedor D,L02896,Viscose,Metragem incorreta,619.58
+2025-02-04,Fornecedor B,L02677,Viscose,Defeito no tecido,722.31
+2025-02-04,Fornecedor B,L02657,Viscose,Pedido errado,589.37
+2025-02-04,Fornecedor B,L02838,Viscose,Defeito no tecido,549.66
+2025-02-05,Fornecedor A,L02930,Jeans,Metragem incorreta,503.28
+2025-02-05,Fornecedor C,L02607,Tricoline,Avaria no transporte,619.9
+2025-02-06,Fornecedor B,L02960,Malha,Metragem incorreta,217.1
+2025-02-06,Fornecedor E,L02699,Malha,Metragem incorreta,482.1
+2025-02-06,Fornecedor C,L02345,Viscose,Defeito no tecido,301.01
+2025-02-06,Fornecedor D,L02581,Jeans,Metragem incorreta,176.1
+2025-02-07,Fornecedor A,L02713,Jeans,Cor divergente,180.07
+2025-02-07,Fornecedor D,L02373,Jeans,Metragem incorreta,274.77
+2025-02-07,Fornecedor A,L02463,Linho,Pedido errado,716.7
+2025-02-08,Fornecedor B,L02395,Crepe,Metragem incorreta,137.12
+2025-02-08,Fornecedor C,L02807,Malha,Cor divergente,352.63
+2025-02-08,Fornecedor A,L02790,Jeans,Metragem incorreta,771.91
+2025-02-08,Fornecedor B,L02413,Crepe,Defeito no tecido,567.46
+2025-02-08,Fornecedor E,L02685,Malha,Pedido errado,97.83
+2025-02-08,Fornecedor D,L02599,Viscose,Avaria no transporte,98.61
+2025-02-08,Fornecedor A,L02221,Jeans,Atraso na entrega,845.37
+2025-02-09,Fornecedor D,L02430,Viscose,Cor divergente,321.14
+2025-02-09,Fornecedor D,L02940,Tricoline,Cor divergente,359.17
+2025-02-09,Fornecedor D,L02841,Jeans,Defeito no tecido,223.98
+2025-02-09,Fornecedor B,L02782,Tricoline,Cor divergente,129.31
+2025-02-10,Fornecedor B,L02114,Crepe,Defeito no tecido,143.27
+2025-02-10,Fornecedor C,L02202,Viscose,Atraso na entrega,518.44
+2025-02-10,Fornecedor A,L02580,Malha,Defeito no tecido,509.05
+2025-02-10,Fornecedor E,L02871,Malha,Cor divergente,565.72
+2025-02-10,Fornecedor C,L02332,Crepe,Defeito no tecido,304.77
+2025-02-10,Fornecedor D,L02467,Linho,Defeito no tecido,676.26
+2025-02-10,Fornecedor D,L02778,Malha,Cor divergente,371.16
+2025-02-11,Fornecedor E,L02738,Crepe,Cor divergente,433.1
+2025-02-11,Fornecedor A,L02972,Crepe,Cor divergente,258.55
+2025-02-11,Fornecedor B,L02741,Crepe,Pedido errado,672.73
+2025-02-11,Fornecedor E,L02990,Tricoline,Defeito no tecido,221.06
+2025-02-11,Fornecedor B,L02653,Tricoline,Defeito no tecido,108.42
+2025-02-11,Fornecedor D,L02129,Malha,Metragem incorreta,500.62
+2025-02-11,Fornecedor B,L02655,Malha,Defeito no tecido,122.39
+2025-02-11,Fornecedor B,L02879,Malha,Cor divergente,420.0
+2025-02-12,Fornecedor B,L02737,Malha,Cor divergente,248.17
+2025-02-12,Fornecedor B,L02271,Jeans,Cor divergente,468.45
+2025-02-12,Fornecedor C,L02819,Malha,Atraso na entrega,556.55
+2025-02-13,Fornecedor E,L02495,Crepe,Cor divergente,304.78
+2025-02-13,Fornecedor D,L02566,Linho,Cor divergente,574.9
+2025-02-13,Fornecedor B,L02444,Crepe,Defeito no tecido,274.65
+2025-02-13,Fornecedor E,L02832,Viscose,Metragem incorreta,405.12
+2025-02-14,Fornecedor B,L02679,Crepe,Cor divergente,424.75
+2025-02-14,Fornecedor E,L02651,Crepe,Pedido errado,251.72
+2025-02-14,Fornecedor A,L02561,Crepe,Metragem incorreta,439.38
+2025-02-14,Fornecedor B,L02498,Jeans,Cor divergente,427.19
+2025-02-14,Fornecedor E,L02358,Tricoline,Defeito no tecido,1611.94
+2025-02-14,Fornecedor C,L02852,Linho,Cor divergente,235.54
+2025-02-15,Fornecedor B,L02404,Jeans,Avaria no transporte,578.49
+2025-02-15,Fornecedor A,L02349,Malha,Pedido errado,260.28
+2025-02-15,Fornecedor C,L02190,Linho,Pedido errado,395.58
+2025-02-15,Fornecedor B,L02179,Crepe,Cor divergente,88.94
+2025-02-15,Fornecedor B,L02805,Linho,Atraso na entrega,1295.05
+2025-02-16,Fornecedor B,L02583,Viscose,Avaria no transporte,779.7
+2025-02-16,Fornecedor A,L02175,Jeans,Defeito no tecido,448.41
+2025-02-16,Fornecedor B,L02208,Malha,Defeito no tecido,414.18
+2025-02-17,Fornecedor B,L02763,Linho,Cor divergente,281.05
+2025-02-17,Fornecedor B,L02452,Malha,Metragem incorreta,353.61
+2025-02-17,Fornecedor B,L02567,Tricoline,Pedido errado,199.41
+2025-02-17,Fornecedor A,L02766,Linho,Defeito no tecido,964.97
+2025-02-17,Fornecedor E,L02652,Malha,Avaria no transporte,44.88
+2025-02-18,Fornecedor C,L02517,Tricoline,Defeito no tecido,26.84
+2025-02-18,Fornecedor E,L02127,Malha,Pedido errado,651.66
+2025-02-18,Fornecedor A,L02595,Linho,Cor divergente,161.49
+2025-02-18,Fornecedor B,L02136,Jeans,Pedido errado,691.4
+2025-02-19,Fornecedor B,L02693,Crepe,Defeito no tecido,209.99
+2025-02-19,Fornecedor B,L02246,Viscose,Metragem incorreta,77.09
+2025-02-20,Fornecedor D,L02866,Jeans,Defeito no tecido,588.46
+2025-02-20,Fornecedor B,L02161,Jeans,Atraso na entrega,396.59
+2025-02-21,Fornecedor D,L02348,Tricoline,Defeito no tecido,269.15
+2025-02-21,Fornecedor B,L02383,Jeans,Defeito no tecido,313.35
+2025-02-21,Fornecedor D,L02141,Tricoline,Metragem incorreta,181.11
+2025-02-21,Fornecedor D,L02703,Crepe,Atraso na entrega,171.64
+2025-02-21,Fornecedor B,L02258,Tricoline,Avaria no transporte,291.58
+2025-02-22,Fornecedor B,L02714,Tricoline,Avaria no transporte,277.76
+2025-02-23,Fornecedor A,L02398,Jeans,Metragem incorreta,387.03
+2025-02-23,Fornecedor B,L02406,Tricoline,Pedido errado,353.35
+2025-02-23,Fornecedor B,L02596,Tricoline,Defeito no tecido,584.07
+2025-02-23,Fornecedor B,L02256,Crepe,Defeito no tecido,1020.45
+2025-02-23,Fornecedor D,L02382,Jeans,Cor divergente,973.24
+2025-02-25,Fornecedor E,L02748,Crepe,Defeito no tecido,1080.43
+2025-02-25,Fornecedor A,L02689,Malha,Atraso na entrega,147.05
+2025-02-25,Fornecedor D,L02806,Viscose,Cor divergente,319.8
+2025-02-25,Fornecedor A,L02513,Jeans,Defeito no tecido,190.79
+2025-02-25,Fornecedor A,L02788,Linho,Metragem incorreta,112.62
+2025-02-25,Fornecedor E,L02595,Malha,Metragem incorreta,596.36
+2025-02-25,Fornecedor A,L02312,Crepe,Atraso na entrega,406.97
+2025-02-26,Fornecedor C,L02345,Crepe,Defeito no tecido,107.38
+2025-02-26,Fornecedor B,L02117,Tricoline,Metragem incorreta,642.85
+2025-02-26,Fornecedor C,L02733,Viscose,Avaria no transporte,590.16
+2025-02-27,Fornecedor C,L02570,Crepe,Atraso na entrega,62.69
+2025-02-27,Fornecedor E,L02245,Tricoline,Metragem incorreta,780.25
+2025-02-28,Fornecedor A,L02655,Malha,Pedido errado,386.75
+2025-02-28,Fornecedor A,L02870,Malha,Avaria no transporte,418.72
+2025-03-01,Fornecedor A,L03466,Viscose,Metragem incorreta,298.35
+2025-03-01,Fornecedor D,L03370,Jeans,Cor divergente,219.28
+2025-03-02,Fornecedor D,L03546,Tricoline,Defeito no tecido,794.86
+2025-03-02,Fornecedor D,L03790,Tricoline,Defeito no tecido,486.45
+2025-03-02,Fornecedor E,L03844,Crepe,Cor divergente,1126.1
+2025-03-02,Fornecedor D,L03693,Linho,Defeito no tecido,527.7
+2025-03-02,Fornecedor C,L03353,Crepe,Defeito no tecido,105.06
+2025-03-03,Fornecedor E,L03729,Jeans,Metragem incorreta,258.65
+2025-03-03,Fornecedor B,L03417,Malha,Metragem incorreta,262.5
+2025-03-03,Fornecedor B,L03951,Tricoline,Avaria no transporte,90.19
+2025-03-03,Fornecedor E,L03182,Linho,Cor divergente,161.39
+2025-03-03,Fornecedor B,L03750,Malha,Pedido errado,315.27
+2025-03-03,Fornecedor E,L03761,Crepe,Atraso na entrega,628.73
+2025-03-03,Fornecedor A,L03402,Tricoline,Defeito no tecido,157.45
+2025-03-04,Fornecedor B,L03107,Malha,Avaria no transporte,343.96
+2025-03-04,Fornecedor B,L03579,Tricoline,Avaria no transporte,86.13
+2025-03-04,Fornecedor B,L03458,Jeans,Metragem incorreta,169.26
+2025-03-05,Fornecedor B,L03858,Crepe,Metragem incorreta,213.04
+2025-03-05,Fornecedor B,L03905,Jeans,Defeito no tecido,518.42
+2025-03-05,Fornecedor C,L03458,Linho,Cor divergente,239.89
+2025-03-06,Fornecedor E,L03920,Jeans,Cor divergente,49.31
+2025-03-06,Fornecedor B,L03990,Viscose,Atraso na entrega,61.23
+2025-03-06,Fornecedor C,L03891,Crepe,Avaria no transporte,248.83
+2025-03-06,Fornecedor B,L03716,Viscose,Defeito no tecido,64.8
+2025-03-08,Fornecedor B,L03504,Jeans,Metragem incorreta,399.0
+2025-03-09,Fornecedor A,L03153,Viscose,Metragem incorreta,144.0
+2025-03-09,Fornecedor A,L03739,Crepe,Metragem incorreta,425.1
+2025-03-09,Fornecedor B,L03483,Viscose,Cor divergente,159.75
+2025-03-09,Fornecedor B,L03567,Linho,Metragem incorreta,245.5
+2025-03-09,Fornecedor C,L03979,Viscose,Avaria no transporte,171.02
+2025-03-10,Fornecedor B,L03793,Jeans,Pedido errado,1073.06
+2025-03-10,Fornecedor A,L03434,Crepe,Avaria no transporte,434.44
+2025-03-10,Fornecedor B,L03915,Linho,Defeito no tecido,381.54
+2025-03-10,Fornecedor B,L03816,Linho,Cor divergente,259.28
+2025-03-11,Fornecedor E,L03254,Malha,Cor divergente,420.83
+2025-03-11,Fornecedor A,L03689,Malha,Cor divergente,23.39
+2025-03-11,Fornecedor D,L03892,Viscose,Defeito no tecido,177.31
+2025-03-12,Fornecedor B,L03419,Crepe,Cor divergente,487.42
+2025-03-12,Fornecedor B,L03701,Linho,Defeito no tecido,150.59
+2025-03-12,Fornecedor D,L03190,Malha,Cor divergente,270.41
+2025-03-12,Fornecedor B,L03416,Viscose,Cor divergente,170.94
+2025-03-13,Fornecedor A,L03645,Crepe,Avaria no transporte,205.49
+2025-03-13,Fornecedor E,L03518,Linho,Cor divergente,439.88
+2025-03-13,Fornecedor D,L03232,Jeans,Atraso na entrega,570.41
+2025-03-13,Fornecedor D,L03381,Tricoline,Defeito no tecido,126.14
+2025-03-13,Fornecedor C,L03564,Linho,Defeito no tecido,916.9
+2025-03-13,Fornecedor D,L03711,Jeans,Metragem incorreta,180.71
+2025-03-14,Fornecedor B,L03219,Viscose,Pedido errado,428.08
+2025-03-14,Fornecedor B,L03847,Tricoline,Cor divergente,319.56
+2025-03-14,Fornecedor D,L03396,Tricoline,Metragem incorreta,1433.74
+2025-03-14,Fornecedor D,L03802,Tricoline,Atraso na entrega,140.71
+2025-03-14,Fornecedor B,L03386,Tricoline,Defeito no tecido,238.5
+2025-03-14,Fornecedor B,L03201,Crepe,Defeito no tecido,552.62
+2025-03-15,Fornecedor B,L03341,Linho,Avaria no transporte,369.38
+2025-03-15,Fornecedor B,L03333,Malha,Avaria no transporte,384.38
+2025-03-16,Fornecedor C,L03721,Malha,Defeito no tecido,397.25
+2025-03-16,Fornecedor A,L03218,Tricoline,Defeito no tecido,193.55
+2025-03-16,Fornecedor B,L03209,Viscose,Defeito no tecido,383.67
+2025-03-17,Fornecedor B,L03724,Viscose,Cor divergente,429.45
+2025-03-17,Fornecedor A,L03748,Tricoline,Cor divergente,538.95
+2025-03-17,Fornecedor B,L03216,Linho,Cor divergente,458.15
+2025-03-17,Fornecedor A,L03320,Malha,Atraso na entrega,204.09
+2025-03-17,Fornecedor A,L03317,Viscose,Cor divergente,1105.42
+2025-03-17,Fornecedor C,L03254,Tricoline,Defeito no tecido,17.61
+2025-03-18,Fornecedor C,L03675,Linho,Metragem incorreta,433.54
+2025-03-18,Fornecedor A,L03485,Crepe,Avaria no transporte,235.32
+2025-03-18,Fornecedor D,L03760,Linho,Defeito no tecido,886.4
+2025-03-18,Fornecedor D,L03312,Jeans,Defeito no tecido,704.71
+2025-03-18,Fornecedor B,L03910,Crepe,Cor divergente,66.88
+2025-03-19,Fornecedor B,L03510,Jeans,Pedido errado,129.83
+2025-03-19,Fornecedor D,L03331,Malha,Cor divergente,401.04
+2025-03-19,Fornecedor B,L03211,Malha,Cor divergente,492.29
+2025-03-20,Fornecedor E,L03186,Tricoline,Cor divergente,458.69
+2025-03-20,Fornecedor D,L03234,Jeans,Metragem incorreta,140.91
+2025-03-20,Fornecedor B,L03674,Linho,Metragem incorreta,268.06
+2025-03-20,Fornecedor C,L03773,Crepe,Metragem incorreta,242.22
+2025-03-21,Fornecedor A,L03762,Linho,Metragem incorreta,440.65
+2025-03-21,Fornecedor B,L03711,Tricoline,Defeito no tecido,459.97
+2025-03-21,Fornecedor B,L03294,Jeans,Metragem incorreta,500.02
+2025-03-21,Fornecedor D,L03750,Jeans,Avaria no transporte,131.09
+2025-03-22,Fornecedor C,L03925,Linho,Defeito no tecido,221.14
+2025-03-22,Fornecedor B,L03707,Malha,Cor divergente,108.98
+2025-03-22,Fornecedor D,L03819,Crepe,Avaria no transporte,419.31
+2025-03-22,Fornecedor A,L03495,Linho,Defeito no tecido,579.55
+2025-03-23,Fornecedor A,L03880,Linho,Defeito no tecido,578.08
+2025-03-24,Fornecedor D,L03150,Jeans,Metragem incorreta,1465.24
+2025-03-24,Fornecedor A,L03481,Viscose,Defeito no tecido,745.83
+2025-03-24,Fornecedor D,L03447,Viscose,Defeito no tecido,482.2
+2025-03-24,Fornecedor C,L03165,Malha,Avaria no transporte,526.73
+2025-03-24,Fornecedor C,L03639,Tricoline,Cor divergente,690.76
+2025-03-24,Fornecedor B,L03788,Linho,Defeito no tecido,454.7
+2025-03-25,Fornecedor D,L03775,Crepe,Defeito no tecido,295.81
+2025-03-25,Fornecedor B,L03457,Linho,Metragem incorreta,380.09
+2025-03-25,Fornecedor B,L03597,Viscose,Atraso na entrega,27.45
+2025-03-25,Fornecedor D,L03693,Malha,Cor divergente,294.96
+2025-03-26,Fornecedor C,L03278,Tricoline,Atraso na entrega,293.82
+2025-03-26,Fornecedor B,L03652,Linho,Cor divergente,460.46
+2025-03-26,Fornecedor B,L03685,Crepe,Pedido errado,469.04
+2025-03-27,Fornecedor D,L03451,Crepe,Cor divergente,407.53
+2025-03-27,Fornecedor E,L03268,Linho,Metragem incorreta,622.59
+2025-03-27,Fornecedor D,L03251,Viscose,Avaria no transporte,302.27
+2025-03-27,Fornecedor E,L03736,Jeans,Pedido errado,71.5
+2025-03-27,Fornecedor A,L03393,Tricoline,Cor divergente,331.7
+2025-03-28,Fornecedor B,L03781,Malha,Metragem incorreta,124.31
+2025-03-28,Fornecedor E,L03792,Crepe,Defeito no tecido,607.73
+2025-03-28,Fornecedor B,L03923,Jeans,Metragem incorreta,85.39
+2025-03-29,Fornecedor C,L03742,Crepe,Pedido errado,453.32
+2025-03-29,Fornecedor C,L03887,Jeans,Defeito no tecido,199.65
+2025-03-29,Fornecedor D,L03393,Viscose,Avaria no transporte,826.08
+2025-03-29,Fornecedor D,L03524,Crepe,Metragem incorreta,291.11
+2025-03-31,Fornecedor E,L03925,Linho,Pedido errado,260.04
+2025-03-31,Fornecedor B,L03316,Viscose,Defeito no tecido,834.15
+2025-03-31,Fornecedor D,L03480,Tricoline,Metragem incorreta,463.84
+2025-03-31,Fornecedor B,L03225,Malha,Defeito no tecido,153.63
+2025-03-31,Fornecedor B,L03131,Tricoline,Metragem incorreta,266.0
+2025-03-31,Fornecedor D,L03717,Viscose,Defeito no tecido,747.41
+2025-03-31,Fornecedor D,L03394,Jeans,Pedido errado,135.29
+2025-03-31,Fornecedor D,L03653,Malha,Metragem incorreta,161.56
+2025-04-01,Fornecedor E,L04362,Viscose,Metragem incorreta,30.97
+2025-04-02,Fornecedor B,L04388,Malha,Defeito no tecido,412.18
+2025-04-02,Fornecedor D,L04686,Crepe,Defeito no tecido,296.77
+2025-04-02,Fornecedor A,L04240,Crepe,Cor divergente,897.51
+2025-04-02,Fornecedor E,L04176,Crepe,Defeito no tecido,669.61
+2025-04-03,Fornecedor A,L04341,Crepe,Avaria no transporte,438.17
+2025-04-03,Fornecedor C,L04636,Linho,Cor divergente,699.98
+2025-04-03,Fornecedor C,L04614,Crepe,Metragem incorreta,229.38
+2025-04-03,Fornecedor D,L04146,Crepe,Defeito no tecido,451.72
+2025-04-03,Fornecedor D,L04540,Jeans,Pedido errado,288.53
+2025-04-04,Fornecedor B,L04126,Crepe,Cor divergente,212.98
+2025-04-04,Fornecedor B,L04373,Malha,Defeito no tecido,351.73
+2025-04-04,Fornecedor A,L04630,Viscose,Pedido errado,313.57
+2025-04-05,Fornecedor E,L04950,Malha,Defeito no tecido,838.67
+2025-04-05,Fornecedor B,L04999,Jeans,Cor divergente,259.97
+2025-04-05,Fornecedor A,L04543,Jeans,Metragem incorreta,344.83
+2025-04-05,Fornecedor E,L04275,Crepe,Defeito no tecido,343.7
+2025-04-06,Fornecedor A,L04830,Malha,Defeito no tecido,126.46
+2025-04-06,Fornecedor B,L04570,Jeans,Cor divergente,418.04
+2025-04-07,Fornecedor B,L04947,Jeans,Defeito no tecido,189.54
+2025-04-07,Fornecedor D,L04716,Jeans,Atraso na entrega,361.86
+2025-04-07,Fornecedor B,L04885,Jeans,Avaria no transporte,528.03
+2025-04-07,Fornecedor B,L04448,Jeans,Cor divergente,245.53
+2025-04-07,Fornecedor D,L04881,Viscose,Atraso na entrega,329.17
+2025-04-08,Fornecedor D,L04408,Tricoline,Cor divergente,54.77
+2025-04-08,Fornecedor D,L04646,Viscose,Avaria no transporte,539.78
+2025-04-08,Fornecedor B,L04224,Viscose,Defeito no tecido,343.21
+2025-04-08,Fornecedor B,L04835,Viscose,Defeito no tecido,160.74
+2025-04-09,Fornecedor A,L04153,Crepe,Pedido errado,142.08
+2025-04-09,Fornecedor C,L04240,Tricoline,Defeito no tecido,230.47
+2025-04-09,Fornecedor D,L04724,Malha,Avaria no transporte,624.35
+2025-04-10,Fornecedor A,L04507,Crepe,Metragem incorreta,250.98
+2025-04-10,Fornecedor A,L04493,Jeans,Defeito no tecido,47.83
+2025-04-10,Fornecedor A,L04428,Tricoline,Atraso na entrega,300.2
+2025-04-10,Fornecedor C,L04556,Jeans,Defeito no tecido,112.77
+2025-04-10,Fornecedor D,L04143,Linho,Atraso na entrega,65.39
+2025-04-10,Fornecedor D,L04185,Viscose,Pedido errado,85.97
+2025-04-10,Fornecedor A,L04949,Malha,Avaria no transporte,376.41
+2025-04-11,Fornecedor D,L04851,Linho,Defeito no tecido,324.67
+2025-04-11,Fornecedor D,L04591,Linho,Defeito no tecido,412.3
+2025-04-11,Fornecedor A,L04528,Viscose,Defeito no tecido,295.97
+2025-04-11,Fornecedor E,L04962,Jeans,Metragem incorreta,339.45
+2025-04-11,Fornecedor E,L04291,Malha,Cor divergente,607.38
+2025-04-12,Fornecedor A,L04346,Jeans,Defeito no tecido,267.65
+2025-04-12,Fornecedor D,L04729,Malha,Defeito no tecido,306.72
+2025-04-12,Fornecedor D,L04146,Malha,Avaria no transporte,216.66
+2025-04-12,Fornecedor C,L04666,Linho,Defeito no tecido,345.58
+2025-04-12,Fornecedor E,L04329,Tricoline,Defeito no tecido,350.54
+2025-04-12,Fornecedor B,L04480,Malha,Defeito no tecido,113.5
+2025-04-12,Fornecedor A,L04627,Jeans,Atraso na entrega,144.09
+2025-04-13,Fornecedor D,L04504,Linho,Defeito no tecido,439.23
+2025-04-13,Fornecedor B,L04934,Jeans,Cor divergente,388.38
+2025-04-13,Fornecedor B,L04614,Linho,Atraso na entrega,129.03
+2025-04-14,Fornecedor D,L04237,Linho,Metragem incorreta,67.02
+2025-04-14,Fornecedor A,L04697,Linho,Cor divergente,708.62
+2025-04-14,Fornecedor D,L04509,Crepe,Defeito no tecido,316.77
+2025-04-14,Fornecedor B,L04265,Viscose,Avaria no transporte,534.43
+2025-04-15,Fornecedor E,L04572,Linho,Cor divergente,116.91
+2025-04-15,Fornecedor D,L04725,Linho,Cor divergente,521.71
+2025-04-15,Fornecedor B,L04252,Jeans,Cor divergente,1140.05
+2025-04-15,Fornecedor A,L04459,Malha,Avaria no transporte,441.7
+2025-04-15,Fornecedor A,L04144,Malha,Pedido errado,492.93
+2025-04-15,Fornecedor B,L04319,Jeans,Defeito no tecido,418.56
+2025-04-16,Fornecedor B,L04415,Malha,Cor divergente,627.09
+2025-04-16,Fornecedor C,L04742,Jeans,Cor divergente,91.47
+2025-04-16,Fornecedor E,L04350,Crepe,Defeito no tecido,357.08
+2025-04-16,Fornecedor D,L04711,Jeans,Defeito no tecido,479.64
+2025-04-16,Fornecedor D,L04955,Viscose,Cor divergente,333.04
+2025-04-16,Fornecedor B,L04144,Crepe,Metragem incorreta,457.01
+2025-04-16,Fornecedor B,L04126,Linho,Avaria no transporte,307.9
+2025-04-16,Fornecedor E,L04304,Tricoline,Defeito no tecido,399.68
+2025-04-17,Fornecedor E,L04568,Viscose,Defeito no tecido,122.34
+2025-04-17,Fornecedor C,L04475,Malha,Avaria no transporte,392.3
+2025-04-17,Fornecedor B,L04645,Malha,Metragem incorreta,443.4
+2025-04-17,Fornecedor B,L04893,Jeans,Cor divergente,282.05
+2025-04-17,Fornecedor C,L04905,Jeans,Defeito no tecido,593.19
+2025-04-18,Fornecedor C,L04381,Viscose,Defeito no tecido,635.08
+2025-04-18,Fornecedor B,L04405,Viscose,Defeito no tecido,390.77
+2025-04-18,Fornecedor C,L04432,Crepe,Avaria no transporte,711.78
+2025-04-18,Fornecedor A,L04397,Linho,Cor divergente,420.48
+2025-04-19,Fornecedor B,L04133,Jeans,Cor divergente,685.61
+2025-04-19,Fornecedor D,L04591,Viscose,Metragem incorreta,263.73
+2025-04-20,Fornecedor C,L04221,Viscose,Pedido errado,165.42
+2025-04-21,Fornecedor B,L04901,Jeans,Metragem incorreta,795.21
+2025-04-21,Fornecedor A,L04295,Linho,Cor divergente,443.39
+2025-04-21,Fornecedor E,L04175,Malha,Defeito no tecido,823.51
+2025-04-22,Fornecedor D,L04581,Linho,Metragem incorreta,240.69
+2025-04-23,Fornecedor B,L04161,Viscose,Cor divergente,584.61
+2025-04-23,Fornecedor A,L04894,Malha,Defeito no tecido,793.37
+2025-04-23,Fornecedor D,L04590,Crepe,Pedido errado,942.53
+2025-04-23,Fornecedor D,L04744,Tricoline,Avaria no transporte,150.47
+2025-04-23,Fornecedor A,L04765,Linho,Cor divergente,291.93
+2025-04-23,Fornecedor A,L04580,Malha,Avaria no transporte,576.11
+2025-04-24,Fornecedor B,L04116,Linho,Cor divergente,517.73
+2025-04-24,Fornecedor D,L04844,Tricoline,Atraso na entrega,337.48
+2025-04-24,Fornecedor B,L04772,Crepe,Avaria no transporte,518.23
+2025-04-24,Fornecedor C,L04723,Jeans,Pedido errado,720.91
+2025-04-24,Fornecedor E,L04380,Linho,Metragem incorreta,425.54
+2025-04-24,Fornecedor E,L04962,Linho,Defeito no tecido,134.74
+2025-04-25,Fornecedor D,L04961,Malha,Metragem incorreta,366.18
+2025-04-25,Fornecedor E,L04395,Crepe,Atraso na entrega,471.72
+2025-04-25,Fornecedor C,L04440,Viscose,Defeito no tecido,60.55
+2025-04-25,Fornecedor C,L04519,Jeans,Avaria no transporte,160.56
+2025-04-25,Fornecedor B,L04663,Linho,Defeito no tecido,665.77
+2025-04-25,Fornecedor B,L04988,Crepe,Cor divergente,125.0
+2025-04-26,Fornecedor B,L04664,Viscose,Metragem incorreta,884.86
+2025-04-26,Fornecedor B,L04867,Crepe,Metragem incorreta,345.66
+2025-04-26,Fornecedor B,L04737,Malha,Defeito no tecido,620.84
+2025-04-26,Fornecedor B,L04447,Jeans,Atraso na entrega,82.17
+2025-04-26,Fornecedor B,L04304,Tricoline,Defeito no tecido,789.63
+2025-04-26,Fornecedor B,L04631,Linho,Avaria no transporte,400.97
+2025-04-27,Fornecedor C,L04758,Viscose,Defeito no tecido,216.94
+2025-04-27,Fornecedor E,L04561,Linho,Defeito no tecido,562.23
+2025-04-27,Fornecedor A,L04809,Jeans,Cor divergente,148.6
+2025-04-27,Fornecedor B,L04117,Linho,Avaria no transporte,205.04
+2025-04-28,Fornecedor D,L04771,Linho,Cor divergente,106.67
+2025-04-28,Fornecedor A,L04722,Crepe,Defeito no tecido,133.74
+2025-04-28,Fornecedor D,L04427,Crepe,Atraso na entrega,828.12
+2025-04-29,Fornecedor E,L04263,Linho,Cor divergente,284.54
+2025-04-29,Fornecedor E,L04390,Tricoline,Cor divergente,591.85
+2025-04-30,Fornecedor B,L04205,Crepe,Cor divergente,696.76
+2025-04-30,Fornecedor B,L04675,Tricoline,Defeito no tecido,226.68
+2025-04-30,Fornecedor A,L04552,Crepe,Atraso na entrega,467.65
+2025-04-30,Fornecedor A,L04727,Linho,Pedido errado,109.63
+2025-04-30,Fornecedor A,L04826,Viscose,Cor divergente,434.13
+2025-04-30,Fornecedor D,L04817,Crepe,Pedido errado,38.0
+2025-05-01,Fornecedor D,L05749,Linho,Cor divergente,145.5
+2025-05-01,Fornecedor D,L05367,Crepe,Cor divergente,366.69
+2025-05-01,Fornecedor D,L05367,Jeans,Pedido errado,176.02
+2025-05-01,Fornecedor D,L05312,Jeans,Defeito no tecido,94.04
+2025-05-02,Fornecedor D,L05350,Crepe,Metragem incorreta,843.58
+2025-05-02,Fornecedor B,L05176,Crepe,Pedido errado,363.94
+2025-05-02,Fornecedor D,L05374,Malha,Metragem incorreta,245.25
+2025-05-03,Fornecedor A,L05291,Malha,Avaria no transporte,434.1
+2025-05-03,Fornecedor C,L05824,Viscose,Defeito no tecido,273.84
+2025-05-04,Fornecedor B,L05438,Viscose,Cor divergente,516.62
+2025-05-04,Fornecedor B,L05547,Viscose,Avaria no transporte,254.28
+2025-05-04,Fornecedor E,L05163,Jeans,Cor divergente,142.26
+2025-05-04,Fornecedor D,L05797,Viscose,Cor divergente,309.73
+2025-05-04,Fornecedor C,L05796,Viscose,Cor divergente,512.6
+2025-05-05,Fornecedor E,L05971,Jeans,Metragem incorreta,551.31
+2025-05-05,Fornecedor A,L05489,Crepe,Avaria no transporte,593.07
+2025-05-05,Fornecedor A,L05346,Viscose,Defeito no tecido,345.24
+2025-05-05,Fornecedor B,L05589,Viscose,Metragem incorreta,426.8
+2025-05-06,Fornecedor C,L05655,Crepe,Defeito no tecido,146.8
+2025-05-08,Fornecedor D,L05571,Linho,Metragem incorreta,487.88
+2025-05-08,Fornecedor E,L05935,Crepe,Defeito no tecido,457.67
+2025-05-08,Fornecedor C,L05685,Jeans,Avaria no transporte,1085.51
+2025-05-08,Fornecedor B,L05153,Tricoline,Pedido errado,369.26
+2025-05-08,Fornecedor B,L05464,Jeans,Avaria no transporte,76.11
+2025-05-08,Fornecedor B,L05812,Jeans,Atraso na entrega,736.8
+2025-05-08,Fornecedor B,L05665,Linho,Avaria no transporte,472.89
+2025-05-08,Fornecedor C,L05151,Crepe,Metragem incorreta,446.67
+2025-05-09,Fornecedor B,L05308,Linho,Metragem incorreta,300.16
+2025-05-10,Fornecedor A,L05555,Linho,Defeito no tecido,98.45
+2025-05-10,Fornecedor D,L05917,Viscose,Cor divergente,449.48
+2025-05-11,Fornecedor D,L05410,Tricoline,Cor divergente,338.1
+2025-05-11,Fornecedor E,L05392,Crepe,Defeito no tecido,344.58
+2025-05-12,Fornecedor E,L05525,Crepe,Cor divergente,251.99
+2025-05-12,Fornecedor B,L05373,Malha,Metragem incorreta,336.93
+2025-05-12,Fornecedor B,L05161,Jeans,Defeito no tecido,312.37
+2025-05-13,Fornecedor A,L05424,Linho,Avaria no transporte,516.9
+2025-05-13,Fornecedor C,L05873,Crepe,Metragem incorreta,165.65
+2025-05-13,Fornecedor E,L05484,Tricoline,Cor divergente,216.65
+2025-05-14,Fornecedor C,L05669,Malha,Pedido errado,460.79
+2025-05-14,Fornecedor A,L05497,Tricoline,Pedido errado,556.3
+2025-05-14,Fornecedor C,L05205,Tricoline,Cor divergente,302.51
+2025-05-14,Fornecedor B,L05518,Viscose,Avaria no transporte,129.67
+2025-05-14,Fornecedor A,L05452,Crepe,Defeito no tecido,664.29
+2025-05-14,Fornecedor C,L05483,Malha,Atraso na entrega,335.66
+2025-05-14,Fornecedor B,L05146,Jeans,Pedido errado,539.47
+2025-05-14,Fornecedor C,L05402,Viscose,Atraso na entrega,587.89
+2025-05-14,Fornecedor D,L05925,Viscose,Cor divergente,762.91
+2025-05-15,Fornecedor A,L05640,Crepe,Pedido errado,71.21
+2025-05-15,Fornecedor E,L05678,Viscose,Defeito no tecido,27.48
+2025-05-15,Fornecedor B,L05756,Jeans,Atraso na entrega,82.64
+2025-05-16,Fornecedor B,L05157,Crepe,Cor divergente,250.09
+2025-05-16,Fornecedor E,L05879,Linho,Defeito no tecido,480.69
+2025-05-16,Fornecedor D,L05588,Crepe,Metragem incorreta,184.53
+2025-05-16,Fornecedor A,L05965,Malha,Defeito no tecido,658.37
+2025-05-17,Fornecedor B,L05525,Malha,Pedido errado,511.44
+2025-05-17,Fornecedor B,L05820,Linho,Cor divergente,186.67
+2025-05-18,Fornecedor B,L05705,Crepe,Cor divergente,321.4
+2025-05-18,Fornecedor C,L05236,Crepe,Avaria no transporte,531.64
+2025-05-18,Fornecedor D,L05393,Tricoline,Defeito no tecido,803.22
+2025-05-18,Fornecedor A,L05521,Tricoline,Cor divergente,275.37
+2025-05-18,Fornecedor B,L05921,Crepe,Metragem incorreta,438.04
+2025-05-18,Fornecedor B,L05764,Linho,Avaria no transporte,743.33
+2025-05-18,Fornecedor A,L05502,Jeans,Pedido errado,636.92
+2025-05-18,Fornecedor B,L05322,Tricoline,Defeito no tecido,447.6
+2025-05-18,Fornecedor A,L05584,Viscose,Defeito no tecido,76.79
+2025-05-18,Fornecedor B,L05253,Viscose,Pedido errado,273.05
+2025-05-19,Fornecedor E,L05773,Tricoline,Atraso na entrega,844.01
+2025-05-19,Fornecedor D,L05790,Viscose,Avaria no transporte,507.61
+2025-05-19,Fornecedor A,L05717,Tricoline,Pedido errado,457.39
+2025-05-19,Fornecedor B,L05953,Viscose,Defeito no tecido,273.52
+2025-05-19,Fornecedor C,L05954,Malha,Defeito no tecido,84.92
+2025-05-20,Fornecedor A,L05134,Malha,Defeito no tecido,1367.37
+2025-05-20,Fornecedor C,L05712,Linho,Defeito no tecido,649.67
+2025-05-20,Fornecedor C,L05884,Tricoline,Defeito no tecido,288.27
+2025-05-21,Fornecedor B,L05787,Malha,Defeito no tecido,317.33
+2025-05-21,Fornecedor D,L05687,Viscose,Defeito no tecido,310.56
+2025-05-22,Fornecedor B,L05699,Crepe,Atraso na entrega,373.89
+2025-05-22,Fornecedor D,L05872,Jeans,Pedido errado,830.16
+2025-05-22,Fornecedor C,L05926,Linho,Metragem incorreta,254.11
+2025-05-22,Fornecedor C,L05445,Linho,Cor divergente,280.27
+2025-05-22,Fornecedor A,L05197,Viscose,Cor divergente,846.88
+2025-05-22,Fornecedor B,L05947,Tricoline,Atraso na entrega,219.34
+2025-05-22,Fornecedor B,L05221,Malha,Cor divergente,582.02
+2025-05-22,Fornecedor C,L05672,Viscose,Pedido errado,272.44
+2025-05-22,Fornecedor D,L05633,Viscose,Defeito no tecido,698.45
+2025-05-23,Fornecedor B,L05247,Malha,Pedido errado,394.92
+2025-05-23,Fornecedor C,L05290,Tricoline,Avaria no transporte,424.16
+2025-05-24,Fornecedor E,L05180,Jeans,Defeito no tecido,1002.41
+2025-05-24,Fornecedor B,L05993,Linho,Avaria no transporte,244.45
+2025-05-24,Fornecedor B,L05220,Crepe,Defeito no tecido,382.34
+2025-05-24,Fornecedor B,L05657,Malha,Atraso na entrega,165.9
+2025-05-24,Fornecedor B,L05757,Crepe,Avaria no transporte,355.8
+2025-05-25,Fornecedor B,L05238,Crepe,Defeito no tecido,469.99
+2025-05-25,Fornecedor B,L05728,Jeans,Pedido errado,51.3
+2025-05-25,Fornecedor D,L05106,Malha,Atraso na entrega,281.28
+2025-05-25,Fornecedor C,L05788,Linho,Metragem incorreta,835.45
+2025-05-25,Fornecedor B,L05373,Linho,Defeito no tecido,430.42
+2025-05-25,Fornecedor D,L05132,Tricoline,Metragem incorreta,535.89
+2025-05-26,Fornecedor A,L05460,Viscose,Cor divergente,254.75
+2025-05-27,Fornecedor D,L05507,Tricoline,Defeito no tecido,254.35
+2025-05-27,Fornecedor B,L05103,Crepe,Avaria no transporte,344.95
+2025-05-27,Fornecedor E,L05103,Tricoline,Defeito no tecido,361.69
+2025-05-27,Fornecedor C,L05967,Tricoline,Atraso na entrega,336.77
+2025-05-28,Fornecedor C,L05174,Viscose,Metragem incorreta,81.4
+2025-05-28,Fornecedor E,L05479,Tricoline,Metragem incorreta,351.46
+2025-05-28,Fornecedor B,L05197,Jeans,Metragem incorreta,632.7
+2025-05-29,Fornecedor B,L05842,Tricoline,Defeito no tecido,455.49
+2025-05-29,Fornecedor D,L05515,Malha,Defeito no tecido,230.71
+2025-05-29,Fornecedor B,L05609,Malha,Cor divergente,510.78
+2025-05-29,Fornecedor B,L05988,Crepe,Pedido errado,215.97
+2025-05-29,Fornecedor B,L05622,Malha,Avaria no transporte,419.87
+2025-05-30,Fornecedor C,L05261,Malha,Defeito no tecido,99.72
+2025-05-30,Fornecedor D,L05137,Malha,Cor divergente,139.43
+2025-05-30,Fornecedor D,L05138,Viscose,Metragem incorreta,511.66
+2025-05-30,Fornecedor E,L05594,Crepe,Metragem incorreta,39.11
+2025-05-30,Fornecedor B,L05354,Tricoline,Atraso na entrega,774.16
+2025-05-30,Fornecedor E,L05170,Malha,Defeito no tecido,388.38
+2025-05-31,Fornecedor C,L05402,Linho,Avaria no transporte,517.25
+2025-05-31,Fornecedor C,L05526,Jeans,Pedido errado,827.01
+2025-06-01,Fornecedor D,L06596,Viscose,Metragem incorreta,248.01
+2025-06-01,Fornecedor A,L06914,Viscose,Cor divergente,124.17
+2025-06-01,Fornecedor B,L06821,Viscose,Cor divergente,169.48
+2025-06-01,Fornecedor B,L06812,Linho,Cor divergente,631.55
+2025-06-01,Fornecedor B,L06200,Linho,Atraso na entrega,758.05
+2025-06-01,Fornecedor C,L06724,Crepe,Defeito no tecido,844.31
+2025-06-02,Fornecedor C,L06416,Crepe,Defeito no tecido,158.0
+2025-06-03,Fornecedor B,L06820,Tricoline,Avaria no transporte,437.49
+2025-06-03,Fornecedor B,L06848,Tricoline,Cor divergente,75.65
+2025-06-03,Fornecedor D,L06559,Jeans,Avaria no transporte,218.16
+2025-06-03,Fornecedor B,L06218,Crepe,Defeito no tecido,295.55
+2025-06-03,Fornecedor B,L06469,Linho,Cor divergente,450.3
+2025-06-04,Fornecedor E,L06887,Viscose,Metragem incorreta,423.01
+2025-06-04,Fornecedor B,L06548,Crepe,Metragem incorreta,175.65
+2025-06-04,Fornecedor A,L06374,Jeans,Metragem incorreta,20.67
+2025-06-05,Fornecedor A,L06828,Linho,Avaria no transporte,134.94
+2025-06-05,Fornecedor C,L06384,Tricoline,Metragem incorreta,166.98
+2025-06-05,Fornecedor B,L06707,Viscose,Defeito no tecido,780.11
+2025-06-05,Fornecedor D,L06756,Crepe,Avaria no transporte,381.51
+2025-06-05,Fornecedor B,L06375,Linho,Defeito no tecido,849.46
+2025-06-06,Fornecedor B,L06482,Crepe,Defeito no tecido,44.21
+2025-06-06,Fornecedor E,L06668,Viscose,Pedido errado,1108.8
+2025-06-06,Fornecedor A,L06545,Linho,Defeito no tecido,104.41
+2025-06-06,Fornecedor B,L06290,Crepe,Defeito no tecido,572.16
+2025-06-07,Fornecedor A,L06140,Tricoline,Metragem incorreta,478.67
+2025-06-07,Fornecedor B,L06743,Crepe,Defeito no tecido,297.11
+2025-06-07,Fornecedor B,L06927,Viscose,Cor divergente,645.09
+2025-06-07,Fornecedor B,L06535,Tricoline,Avaria no transporte,257.58
+2025-06-08,Fornecedor E,L06606,Malha,Defeito no tecido,94.87
+2025-06-08,Fornecedor C,L06404,Tricoline,Avaria no transporte,575.25
+2025-06-08,Fornecedor B,L06188,Malha,Atraso na entrega,811.81
+2025-06-08,Fornecedor C,L06666,Jeans,Defeito no tecido,846.03
+2025-06-09,Fornecedor B,L06774,Viscose,Defeito no tecido,493.25
+2025-06-09,Fornecedor B,L06786,Malha,Cor divergente,251.97
+2025-06-10,Fornecedor C,L06310,Jeans,Pedido errado,1033.6
+2025-06-10,Fornecedor A,L06106,Malha,Defeito no tecido,189.5
+2025-06-10,Fornecedor B,L06743,Crepe,Atraso na entrega,1236.75
+2025-06-10,Fornecedor B,L06843,Crepe,Defeito no tecido,595.7
+2025-06-10,Fornecedor B,L06240,Malha,Defeito no tecido,433.86
+2025-06-10,Fornecedor B,L06145,Crepe,Avaria no transporte,187.32
+2025-06-11,Fornecedor A,L06962,Malha,Cor divergente,379.49
+2025-06-11,Fornecedor C,L06820,Linho,Defeito no tecido,79.57
+2025-06-11,Fornecedor A,L06717,Crepe,Atraso na entrega,292.31
+2025-06-12,Fornecedor C,L06981,Crepe,Pedido errado,437.22
+2025-06-12,Fornecedor B,L06780,Crepe,Metragem incorreta,615.48
+2025-06-12,Fornecedor A,L06818,Jeans,Cor divergente,29.12
+2025-06-12,Fornecedor A,L06965,Malha,Cor divergente,209.03
+2025-06-12,Fornecedor B,L06125,Malha,Metragem incorreta,244.49
+2025-06-12,Fornecedor A,L06424,Viscose,Pedido errado,229.01
+2025-06-13,Fornecedor B,L06574,Crepe,Metragem incorreta,664.03
+2025-06-13,Fornecedor B,L06426,Linho,Defeito no tecido,14.79
+2025-06-13,Fornecedor B,L06402,Crepe,Metragem incorreta,293.09
+2025-06-14,Fornecedor D,L06789,Malha,Pedido errado,548.96
+2025-06-14,Fornecedor E,L06810,Viscose,Pedido errado,583.93
+2025-06-14,Fornecedor B,L06422,Viscose,Avaria no transporte,157.35
+2025-06-14,Fornecedor D,L06474,Jeans,Cor divergente,537.43
+2025-06-14,Fornecedor D,L06827,Malha,Cor divergente,78.38
+2025-06-15,Fornecedor D,L06567,Tricoline,Defeito no tecido,464.18
+2025-06-15,Fornecedor B,L06903,Viscose,Defeito no tecido,634.44
+2025-06-16,Fornecedor D,L06374,Linho,Atraso na entrega,186.17
+2025-06-16,Fornecedor D,L06708,Jeans,Atraso na entrega,200.06
+2025-06-17,Fornecedor B,L06990,Crepe,Cor divergente,120.82
+2025-06-18,Fornecedor A,L06536,Malha,Defeito no tecido,646.55
+2025-06-18,Fornecedor A,L06507,Viscose,Cor divergente,1284.31
+2025-06-18,Fornecedor B,L06617,Crepe,Defeito no tecido,403.43
+2025-06-18,Fornecedor D,L06291,Linho,Metragem incorreta,873.43
+2025-06-18,Fornecedor B,L06395,Viscose,Defeito no tecido,349.32
+2025-06-18,Fornecedor D,L06694,Crepe,Defeito no tecido,943.39
+2025-06-19,Fornecedor B,L06233,Jeans,Pedido errado,309.87
+2025-06-19,Fornecedor B,L06102,Crepe,Cor divergente,452.57
+2025-06-19,Fornecedor C,L06658,Viscose,Defeito no tecido,325.19
+2025-06-19,Fornecedor C,L06900,Viscose,Avaria no transporte,58.46
+2025-06-19,Fornecedor D,L06459,Jeans,Pedido errado,216.1
+2025-06-20,Fornecedor B,L06242,Viscose,Metragem incorreta,722.01
+2025-06-20,Fornecedor C,L06497,Jeans,Metragem incorreta,204.79
+2025-06-20,Fornecedor B,L06172,Jeans,Defeito no tecido,262.46
+2025-06-20,Fornecedor B,L06241,Jeans,Defeito no tecido,351.09
+2025-06-21,Fornecedor B,L06727,Tricoline,Metragem incorreta,342.58
+2025-06-21,Fornecedor E,L06780,Crepe,Defeito no tecido,222.4
+2025-06-21,Fornecedor B,L06881,Crepe,Metragem incorreta,342.94
+2025-06-21,Fornecedor B,L06650,Crepe,Cor divergente,103.98
+2025-06-21,Fornecedor C,L06509,Linho,Metragem incorreta,512.11
+2025-06-21,Fornecedor D,L06211,Crepe,Defeito no tecido,564.73
+2025-06-21,Fornecedor C,L06524,Malha,Defeito no tecido,1032.14
+2025-06-22,Fornecedor B,L06553,Viscose,Defeito no tecido,359.7
+2025-06-22,Fornecedor C,L06237,Linho,Pedido errado,723.32
+2025-06-22,Fornecedor D,L06502,Malha,Pedido errado,406.9
+2025-06-23,Fornecedor D,L06919,Linho,Metragem incorreta,433.61
+2025-06-23,Fornecedor B,L06511,Tricoline,Cor divergente,751.28
+2025-06-23,Fornecedor B,L06235,Crepe,Atraso na entrega,226.08
+2025-06-23,Fornecedor D,L06998,Linho,Cor divergente,286.11
+2025-06-23,Fornecedor A,L06547,Crepe,Avaria no transporte,287.09
+2025-06-24,Fornecedor C,L06572,Crepe,Avaria no transporte,447.54
+2025-06-24,Fornecedor E,L06349,Jeans,Pedido errado,971.1
+2025-06-24,Fornecedor B,L06728,Viscose,Metragem incorreta,323.96
+2025-06-25,Fornecedor C,L06884,Malha,Avaria no transporte,557.58
+2025-06-25,Fornecedor C,L06807,Tricoline,Metragem incorreta,462.97
+2025-06-25,Fornecedor A,L06904,Malha,Pedido errado,77.15
+2025-06-25,Fornecedor D,L06174,Tricoline,Avaria no transporte,523.12
+2025-06-25,Fornecedor A,L06226,Jeans,Defeito no tecido,133.36
+2025-06-26,Fornecedor B,L06502,Linho,Cor divergente,119.43
+2025-06-26,Fornecedor D,L06915,Tricoline,Defeito no tecido,522.62
+2025-06-26,Fornecedor A,L06342,Viscose,Pedido errado,1020.09
+2025-06-26,Fornecedor C,L06982,Linho,Cor divergente,1267.42
+2025-06-27,Fornecedor B,L06980,Crepe,Cor divergente,604.66
+2025-06-27,Fornecedor C,L06570,Tricoline,Defeito no tecido,430.4
+2025-06-27,Fornecedor B,L06189,Malha,Cor divergente,445.46
+2025-06-27,Fornecedor B,L06874,Tricoline,Pedido errado,739.55
+2025-06-27,Fornecedor D,L06809,Tricoline,Defeito no tecido,159.57
+2025-06-28,Fornecedor E,L06771,Viscose,Pedido errado,553.51
+2025-06-28,Fornecedor B,L06626,Crepe,Defeito no tecido,634.5
+2025-06-29,Fornecedor D,L06798,Tricoline,Pedido errado,494.11
+2025-06-29,Fornecedor C,L06887,Tricoline,Cor divergente,525.15
+2025-06-29,Fornecedor D,L06380,Tricoline,Cor divergente,277.33
+2025-07-01,Fornecedor C,L07491,Crepe,Defeito no tecido,110.68
+2025-07-01,Fornecedor A,L07163,Viscose,Pedido errado,215.09
+2025-07-01,Fornecedor E,L07877,Crepe,Pedido errado,108.54
+2025-07-01,Fornecedor B,L07371,Viscose,Avaria no transporte,342.22
+2025-07-01,Fornecedor D,L07443,Malha,Pedido errado,397.71
+2025-07-02,Fornecedor B,L07793,Linho,Atraso na entrega,256.32
+2025-07-03,Fornecedor A,L07660,Tricoline,Avaria no transporte,490.29
+2025-07-03,Fornecedor B,L07504,Crepe,Pedido errado,325.64
+2025-07-03,Fornecedor B,L07828,Viscose,Defeito no tecido,204.98
+2025-07-03,Fornecedor E,L07998,Malha,Atraso na entrega,310.78
+2025-07-03,Fornecedor D,L07497,Jeans,Cor divergente,385.58
+2025-07-03,Fornecedor C,L07292,Malha,Avaria no transporte,293.95
+2025-07-04,Fornecedor D,L07143,Malha,Defeito no tecido,1105.54
+2025-07-04,Fornecedor D,L07112,Crepe,Avaria no transporte,524.08
+2025-07-04,Fornecedor C,L07573,Tricoline,Metragem incorreta,543.27
+2025-07-05,Fornecedor E,L07898,Jeans,Metragem incorreta,565.81
+2025-07-05,Fornecedor A,L07700,Crepe,Avaria no transporte,795.39
+2025-07-05,Fornecedor D,L07155,Linho,Defeito no tecido,295.04
+2025-07-05,Fornecedor E,L07828,Linho,Cor divergente,363.65
+2025-07-06,Fornecedor E,L07978,Tricoline,Defeito no tecido,301.81
+2025-07-06,Fornecedor B,L07167,Linho,Pedido errado,485.9
+2025-07-06,Fornecedor E,L07328,Jeans,Cor divergente,262.13
+2025-07-07,Fornecedor A,L07291,Linho,Defeito no tecido,607.89
+2025-07-07,Fornecedor B,L07642,Viscose,Cor divergente,93.05
+2025-07-07,Fornecedor A,L07996,Viscose,Pedido errado,440.88
+2025-07-07,Fornecedor A,L07398,Jeans,Metragem incorreta,1278.15
+2025-07-08,Fornecedor B,L07130,Linho,Metragem incorreta,242.05
+2025-07-08,Fornecedor A,L07716,Viscose,Cor divergente,275.84
+2025-07-08,Fornecedor B,L07150,Crepe,Pedido errado,88.53
+2025-07-08,Fornecedor D,L07575,Linho,Avaria no transporte,994.07
+2025-07-08,Fornecedor B,L07957,Linho,Avaria no transporte,752.79
+2025-07-09,Fornecedor D,L07492,Crepe,Pedido errado,410.53
+2025-07-09,Fornecedor A,L07512,Viscose,Cor divergente,62.01
+2025-07-10,Fornecedor A,L07367,Linho,Metragem incorreta,459.26
+2025-07-10,Fornecedor A,L07851,Crepe,Defeito no tecido,186.78
+2025-07-10,Fornecedor C,L07343,Tricoline,Metragem incorreta,97.37
+2025-07-10,Fornecedor A,L07988,Jeans,Metragem incorreta,373.18
+2025-07-10,Fornecedor D,L07435,Tricoline,Pedido errado,841.39
+2025-07-11,Fornecedor B,L07271,Crepe,Avaria no transporte,123.41
+2025-07-11,Fornecedor B,L07239,Viscose,Metragem incorreta,79.18
+2025-07-11,Fornecedor B,L07367,Tricoline,Metragem incorreta,721.69
+2025-07-12,Fornecedor B,L07490,Linho,Metragem incorreta,322.67
+2025-07-12,Fornecedor B,L07751,Crepe,Defeito no tecido,642.46
+2025-07-13,Fornecedor B,L07203,Malha,Pedido errado,343.29
+2025-07-13,Fornecedor E,L07463,Viscose,Metragem incorreta,639.78
+2025-07-13,Fornecedor A,L07975,Malha,Defeito no tecido,421.8
+2025-07-13,Fornecedor D,L07139,Malha,Metragem incorreta,338.04
+2025-07-14,Fornecedor A,L07180,Crepe,Pedido errado,498.94
+2025-07-14,Fornecedor B,L07223,Jeans,Avaria no transporte,601.5
+2025-07-15,Fornecedor B,L07151,Linho,Pedido errado,556.87
+2025-07-15,Fornecedor B,L07371,Tricoline,Cor divergente,423.4
+2025-07-16,Fornecedor C,L07304,Tricoline,Pedido errado,437.79
+2025-07-16,Fornecedor E,L07964,Tricoline,Avaria no transporte,421.24
+2025-07-16,Fornecedor A,L07244,Linho,Metragem incorreta,153.76
+2025-07-17,Fornecedor E,L07629,Crepe,Avaria no transporte,273.68
+2025-07-17,Fornecedor E,L07522,Crepe,Defeito no tecido,332.71
+2025-07-17,Fornecedor C,L07900,Malha,Avaria no transporte,436.94
+2025-07-18,Fornecedor B,L07839,Crepe,Metragem incorreta,147.31
+2025-07-19,Fornecedor D,L07133,Viscose,Pedido errado,248.51
+2025-07-19,Fornecedor B,L07270,Linho,Cor divergente,113.13
+2025-07-19,Fornecedor A,L07163,Malha,Avaria no transporte,248.79
+2025-07-19,Fornecedor E,L07245,Jeans,Defeito no tecido,555.99
+2025-07-19,Fornecedor B,L07793,Jeans,Defeito no tecido,195.31
+2025-07-20,Fornecedor B,L07306,Viscose,Defeito no tecido,397.71
+2025-07-20,Fornecedor A,L07731,Viscose,Defeito no tecido,68.85
+2025-07-21,Fornecedor B,L07598,Crepe,Avaria no transporte,212.28
+2025-07-21,Fornecedor B,L07760,Tricoline,Defeito no tecido,778.6
+2025-07-21,Fornecedor B,L07916,Jeans,Metragem incorreta,264.3
+2025-07-21,Fornecedor B,L07554,Viscose,Atraso na entrega,38.55
+2025-07-21,Fornecedor E,L07178,Malha,Pedido errado,238.99
+2025-07-22,Fornecedor A,L07346,Linho,Atraso na entrega,36.97
+2025-07-22,Fornecedor D,L07200,Viscose,Cor divergente,86.42
+2025-07-22,Fornecedor E,L07840,Tricoline,Defeito no tecido,197.62
+2025-07-22,Fornecedor B,L07371,Tricoline,Cor divergente,892.54
+2025-07-23,Fornecedor A,L07783,Tricoline,Metragem incorreta,264.89
+2025-07-23,Fornecedor E,L07131,Malha,Cor divergente,307.49
+2025-07-23,Fornecedor B,L07813,Jeans,Defeito no tecido,206.08
+2025-07-23,Fornecedor A,L07786,Crepe,Pedido errado,549.3
+2025-07-23,Fornecedor D,L07467,Jeans,Defeito no tecido,1111.66
+2025-07-24,Fornecedor B,L07186,Jeans,Pedido errado,291.24
+2025-07-24,Fornecedor D,L07101,Tricoline,Avaria no transporte,427.18
+2025-07-24,Fornecedor E,L07771,Malha,Metragem incorreta,1293.91
+2025-07-24,Fornecedor D,L07157,Viscose,Metragem incorreta,491.92
+2025-07-24,Fornecedor B,L07504,Malha,Defeito no tecido,352.98
+2025-07-25,Fornecedor C,L07698,Viscose,Defeito no tecido,725.34
+2025-07-25,Fornecedor B,L07894,Viscose,Metragem incorreta,632.81
+2025-07-25,Fornecedor B,L07703,Viscose,Pedido errado,477.08
+2025-07-25,Fornecedor C,L07202,Tricoline,Pedido errado,116.43
+2025-07-25,Fornecedor D,L07628,Linho,Defeito no tecido,226.18
+2025-07-25,Fornecedor B,L07971,Jeans,Avaria no transporte,281.14
+2025-07-25,Fornecedor C,L07803,Viscose,Avaria no transporte,32.66
+2025-07-26,Fornecedor D,L07604,Jeans,Atraso na entrega,155.22
+2025-07-26,Fornecedor C,L07351,Viscose,Avaria no transporte,166.74
+2025-07-27,Fornecedor A,L07912,Linho,Avaria no transporte,23.33
+2025-07-27,Fornecedor B,L07176,Tricoline,Metragem incorreta,286.57
+2025-07-27,Fornecedor D,L07635,Malha,Metragem incorreta,285.26
+2025-07-27,Fornecedor B,L07428,Linho,Defeito no tecido,307.54
+2025-07-27,Fornecedor B,L07853,Linho,Atraso na entrega,364.97
+2025-07-27,Fornecedor B,L07179,Jeans,Pedido errado,266.11
+2025-07-27,Fornecedor B,L07575,Jeans,Avaria no transporte,1331.23
+2025-07-27,Fornecedor C,L07709,Linho,Cor divergente,560.34
+2025-07-28,Fornecedor D,L07375,Crepe,Defeito no tecido,164.52
+2025-07-28,Fornecedor D,L07638,Linho,Pedido errado,60.78
+2025-07-28,Fornecedor A,L07112,Viscose,Defeito no tecido,96.91
+2025-07-29,Fornecedor E,L07523,Malha,Cor divergente,90.31
+2025-07-29,Fornecedor B,L07663,Malha,Metragem incorreta,189.07
+2025-07-29,Fornecedor C,L07728,Linho,Cor divergente,98.5
+2025-07-29,Fornecedor A,L07544,Viscose,Atraso na entrega,26.35
+2025-07-30,Fornecedor B,L07679,Jeans,Cor divergente,281.65
+2025-07-30,Fornecedor D,L07586,Jeans,Atraso na entrega,411.98
+2025-07-30,Fornecedor C,L07994,Tricoline,Avaria no transporte,26.35
+2025-07-31,Fornecedor B,L07271,Viscose,Defeito no tecido,422.15
+2025-07-31,Fornecedor B,L07778,Malha,Atraso na entrega,490.6
+2025-07-31,Fornecedor E,L07686,Malha,Metragem incorreta,576.85
+2025-07-31,Fornecedor E,L07726,Viscose,Metragem incorreta,172.53
+2025-08-01,Fornecedor C,L08792,Tricoline,Avaria no transporte,328.47
+2025-08-01,Fornecedor B,L08703,Jeans,Metragem incorreta,105.63
+2025-08-01,Fornecedor E,L08972,Viscose,Pedido errado,954.45
+2025-08-01,Fornecedor A,L08495,Tricoline,Pedido errado,76.31
+2025-08-01,Fornecedor B,L08985,Crepe,Pedido errado,74.76
+2025-08-02,Fornecedor A,L08777,Tricoline,Defeito no tecido,419.24
+2025-08-02,Fornecedor B,L08697,Crepe,Defeito no tecido,1323.64
+2025-08-02,Fornecedor C,L08484,Crepe,Defeito no tecido,179.23
+2025-08-03,Fornecedor A,L08599,Linho,Pedido errado,96.16
+2025-08-03,Fornecedor D,L08840,Crepe,Cor divergente,588.57
+2025-08-04,Fornecedor B,L08581,Tricoline,Cor divergente,29.56
+2025-08-04,Fornecedor B,L08609,Crepe,Cor divergente,234.68
+2025-08-05,Fornecedor E,L08610,Tricoline,Metragem incorreta,42.72
+2025-08-05,Fornecedor B,L08310,Crepe,Avaria no transporte,205.61
+2025-08-05,Fornecedor B,L08241,Malha,Atraso na entrega,663.6
+2025-08-06,Fornecedor C,L08601,Tricoline,Metragem incorreta,360.58
+2025-08-06,Fornecedor C,L08166,Tricoline,Pedido errado,614.86
+2025-08-06,Fornecedor E,L08808,Jeans,Cor divergente,526.31
+2025-08-07,Fornecedor A,L08450,Malha,Cor divergente,222.08
+2025-08-08,Fornecedor D,L08481,Malha,Cor divergente,192.22
+2025-08-09,Fornecedor D,L08507,Linho,Pedido errado,192.94
+2025-08-10,Fornecedor D,L08530,Linho,Defeito no tecido,297.27
+2025-08-10,Fornecedor C,L08800,Tricoline,Metragem incorreta,400.74
+2025-08-10,Fornecedor B,L08370,Malha,Metragem incorreta,1608.79
+2025-08-11,Fornecedor E,L08601,Linho,Pedido errado,364.13
+2025-08-11,Fornecedor B,L08463,Crepe,Defeito no tecido,350.32
+2025-08-11,Fornecedor D,L08843,Crepe,Atraso na entrega,388.61
+2025-08-11,Fornecedor B,L08287,Tricoline,Defeito no tecido,390.52
+2025-08-11,Fornecedor D,L08673,Jeans,Pedido errado,530.44
+2025-08-12,Fornecedor D,L08833,Malha,Metragem incorreta,283.33
+2025-08-12,Fornecedor E,L08945,Tricoline,Metragem incorreta,520.75
+2025-08-12,Fornecedor A,L08548,Jeans,Metragem incorreta,414.44
+2025-08-12,Fornecedor B,L08788,Viscose,Pedido errado,656.02
+2025-08-12,Fornecedor B,L08779,Crepe,Defeito no tecido,238.4
+2025-08-13,Fornecedor B,L08528,Jeans,Pedido errado,529.88
+2025-08-13,Fornecedor B,L08806,Malha,Cor divergente,839.2
+2025-08-13,Fornecedor D,L08642,Linho,Metragem incorreta,368.11
+2025-08-13,Fornecedor D,L08698,Tricoline,Cor divergente,737.69
+2025-08-14,Fornecedor A,L08551,Tricoline,Atraso na entrega,334.06
+2025-08-14,Fornecedor B,L08588,Malha,Defeito no tecido,221.92
+2025-08-14,Fornecedor B,L08402,Viscose,Atraso na entrega,178.75
+2025-08-14,Fornecedor A,L08136,Jeans,Metragem incorreta,621.51
+2025-08-14,Fornecedor A,L08777,Tricoline,Avaria no transporte,215.21
+2025-08-14,Fornecedor A,L08147,Crepe,Avaria no transporte,338.71
+2025-08-15,Fornecedor D,L08358,Viscose,Defeito no tecido,141.65
+2025-08-15,Fornecedor E,L08246,Linho,Atraso na entrega,102.63
+2025-08-15,Fornecedor A,L08920,Jeans,Pedido errado,334.25
+2025-08-16,Fornecedor A,L08428,Viscose,Pedido errado,335.86
+2025-08-17,Fornecedor D,L08406,Crepe,Metragem incorreta,96.24
+2025-08-17,Fornecedor C,L08445,Malha,Pedido errado,291.51
+2025-08-17,Fornecedor B,L08482,Crepe,Atraso na entrega,448.63
+2025-08-18,Fornecedor E,L08311,Crepe,Metragem incorreta,562.9
+2025-08-19,Fornecedor C,L08329,Crepe,Avaria no transporte,262.1
+2025-08-20,Fornecedor D,L08129,Crepe,Metragem incorreta,76.86
+2025-08-20,Fornecedor C,L08920,Tricoline,Defeito no tecido,433.86
+2025-08-20,Fornecedor B,L08220,Linho,Cor divergente,1259.11
+2025-08-20,Fornecedor B,L08817,Viscose,Metragem incorreta,515.57
+2025-08-20,Fornecedor A,L08300,Viscose,Avaria no transporte,276.31
+2025-08-21,Fornecedor D,L08609,Linho,Metragem incorreta,447.32
+2025-08-21,Fornecedor B,L08487,Malha,Pedido errado,46.82
+2025-08-21,Fornecedor E,L08405,Viscose,Metragem incorreta,78.67
+2025-08-21,Fornecedor A,L08159,Tricoline,Metragem incorreta,1065.46
+2025-08-22,Fornecedor A,L08443,Crepe,Avaria no transporte,404.03
+2025-08-22,Fornecedor D,L08548,Viscose,Cor divergente,731.25
+2025-08-22,Fornecedor A,L08714,Jeans,Defeito no tecido,396.15
+2025-08-23,Fornecedor C,L08817,Jeans,Pedido errado,300.88
+2025-08-23,Fornecedor B,L08998,Linho,Metragem incorreta,91.51
+2025-08-23,Fornecedor E,L08826,Crepe,Defeito no tecido,271.61
+2025-08-23,Fornecedor A,L08218,Malha,Metragem incorreta,606.88
+2025-08-24,Fornecedor D,L08927,Jeans,Defeito no tecido,1054.86
+2025-08-24,Fornecedor B,L08218,Tricoline,Pedido errado,354.02
+2025-08-24,Fornecedor B,L08666,Crepe,Metragem incorreta,133.62
+2025-08-25,Fornecedor C,L08369,Jeans,Metragem incorreta,353.62
+2025-08-25,Fornecedor C,L08561,Malha,Pedido errado,85.9
+2025-08-26,Fornecedor C,L08270,Tricoline,Avaria no transporte,360.02
+2025-08-26,Fornecedor E,L08977,Jeans,Defeito no tecido,221.44
+2025-08-26,Fornecedor D,L08718,Jeans,Metragem incorreta,275.85
+2025-08-27,Fornecedor B,L08834,Crepe,Defeito no tecido,358.1
+2025-08-27,Fornecedor B,L08364,Crepe,Metragem incorreta,191.8
+2025-08-27,Fornecedor B,L08900,Viscose,Defeito no tecido,159.61
+2025-08-27,Fornecedor E,L08483,Jeans,Defeito no tecido,519.32
+2025-08-27,Fornecedor A,L08671,Jeans,Metragem incorreta,456.98
+2025-08-27,Fornecedor E,L08687,Crepe,Metragem incorreta,301.75
+2025-08-28,Fornecedor C,L08383,Linho,Avaria no transporte,599.69
+2025-08-28,Fornecedor A,L08585,Jeans,Metragem incorreta,336.49
+2025-08-28,Fornecedor E,L08326,Crepe,Defeito no tecido,459.27
+2025-08-28,Fornecedor D,L08397,Linho,Defeito no tecido,265.18
+2025-08-28,Fornecedor A,L08794,Jeans,Defeito no tecido,267.33
+2025-08-28,Fornecedor A,L08580,Malha,Defeito no tecido,244.99
+2025-08-28,Fornecedor E,L08263,Tricoline,Defeito no tecido,147.54
+2025-08-29,Fornecedor D,L08671,Viscose,Cor divergente,27.21
+2025-08-29,Fornecedor D,L08233,Malha,Pedido errado,652.73
+2025-08-30,Fornecedor D,L08787,Linho,Defeito no tecido,228.68
+2025-08-30,Fornecedor A,L08543,Jeans,Metragem incorreta,129.19
+2025-08-30,Fornecedor B,L08592,Linho,Defeito no tecido,137.31
+2025-08-30,Fornecedor A,L08931,Malha,Avaria no transporte,846.03
+2025-08-31,Fornecedor C,L08735,Tricoline,Pedido errado,308.93
+2025-08-31,Fornecedor D,L08114,Linho,Defeito no tecido,345.31
+2025-08-31,Fornecedor C,L08282,Jeans,Atraso na entrega,376.17
+2025-09-01,Fornecedor E,L09666,Jeans,Metragem incorreta,391.78
+2025-09-01,Fornecedor A,L09756,Crepe,Pedido errado,195.45
+2025-09-01,Fornecedor C,L09490,Viscose,Pedido errado,136.32
+2025-09-01,Fornecedor C,L09741,Tricoline,Defeito no tecido,322.63
+2025-09-02,Fornecedor D,L09764,Linho,Cor divergente,111.09
+2025-09-02,Fornecedor B,L09798,Linho,Pedido errado,206.13
+2025-09-03,Fornecedor A,L09155,Viscose,Defeito no tecido,165.29
+2025-09-03,Fornecedor B,L09388,Malha,Avaria no transporte,182.89
+2025-09-03,Fornecedor E,L09629,Linho,Metragem incorreta,198.37
+2025-09-03,Fornecedor D,L09321,Malha,Avaria no transporte,645.5
+2025-09-04,Fornecedor B,L09279,Crepe,Avaria no transporte,343.69
+2025-09-05,Fornecedor C,L09264,Jeans,Avaria no transporte,237.04
+2025-09-05,Fornecedor B,L09291,Viscose,Pedido errado,319.13
+2025-09-05,Fornecedor D,L09679,Jeans,Metragem incorreta,102.41
+2025-09-05,Fornecedor C,L09853,Crepe,Defeito no tecido,454.44
+2025-09-05,Fornecedor D,L09556,Viscose,Avaria no transporte,236.66
+2025-09-05,Fornecedor D,L09264,Viscose,Pedido errado,378.05
+2025-09-06,Fornecedor B,L09841,Crepe,Metragem incorreta,181.05
+2025-09-06,Fornecedor A,L09646,Viscose,Cor divergente,164.06
+2025-09-06,Fornecedor A,L09852,Jeans,Pedido errado,80.7
+2025-09-06,Fornecedor B,L09787,Jeans,Defeito no tecido,273.69
+2025-09-06,Fornecedor A,L09364,Viscose,Pedido errado,247.54
+2025-09-06,Fornecedor D,L09393,Crepe,Avaria no transporte,549.34
+2025-09-06,Fornecedor C,L09587,Jeans,Pedido errado,128.59
+2025-09-08,Fornecedor B,L09890,Jeans,Avaria no transporte,358.08
+2025-09-08,Fornecedor A,L09968,Jeans,Defeito no tecido,221.63
+2025-09-08,Fornecedor A,L09524,Linho,Cor divergente,88.46
+2025-09-08,Fornecedor B,L09288,Jeans,Cor divergente,344.02
+2025-09-08,Fornecedor C,L09487,Malha,Cor divergente,145.99
+2025-09-09,Fornecedor A,L09653,Crepe,Cor divergente,263.86
+2025-09-09,Fornecedor C,L09960,Linho,Avaria no transporte,891.28
+2025-09-09,Fornecedor C,L09954,Crepe,Defeito no tecido,525.45
+2025-09-10,Fornecedor D,L09809,Crepe,Defeito no tecido,44.6
+2025-09-10,Fornecedor D,L09308,Jeans,Defeito no tecido,822.55
+2025-09-10,Fornecedor B,L09734,Tricoline,Metragem incorreta,281.28
+2025-09-11,Fornecedor B,L09465,Viscose,Defeito no tecido,240.87
+2025-09-11,Fornecedor A,L09352,Viscose,Avaria no transporte,52.36
+2025-09-11,Fornecedor C,L09469,Linho,Cor divergente,178.3
+2025-09-12,Fornecedor E,L09316,Malha,Cor divergente,270.38
+2025-09-12,Fornecedor D,L09626,Jeans,Defeito no tecido,132.41
+2025-09-12,Fornecedor B,L09936,Linho,Cor divergente,467.37
+2025-09-14,Fornecedor C,L09122,Viscose,Metragem incorreta,231.61
+2025-09-14,Fornecedor D,L09334,Malha,Cor divergente,228.78
+2025-09-15,Fornecedor B,L09613,Jeans,Avaria no transporte,416.4
+2025-09-15,Fornecedor B,L09745,Malha,Pedido errado,327.88
+2025-09-15,Fornecedor A,L09826,Viscose,Pedido errado,217.24
+2025-09-15,Fornecedor D,L09556,Linho,Defeito no tecido,379.73
+2025-09-15,Fornecedor B,L09436,Jeans,Pedido errado,362.41
+2025-09-16,Fornecedor B,L09337,Tricoline,Cor divergente,313.36
+2025-09-16,Fornecedor B,L09590,Viscose,Avaria no transporte,16.37
+2025-09-16,Fornecedor B,L09274,Viscose,Metragem incorreta,413.78
+2025-09-17,Fornecedor C,L09242,Malha,Cor divergente,176.76
+2025-09-17,Fornecedor B,L09184,Tricoline,Pedido errado,50.36
+2025-09-17,Fornecedor D,L09800,Malha,Pedido errado,473.93
+2025-09-17,Fornecedor B,L09208,Linho,Pedido errado,251.01
+2025-09-18,Fornecedor B,L09513,Tricoline,Defeito no tecido,233.19
+2025-09-18,Fornecedor E,L09947,Tricoline,Defeito no tecido,1642.46
+2025-09-18,Fornecedor C,L09943,Crepe,Defeito no tecido,490.81
+2025-09-18,Fornecedor C,L09660,Tricoline,Pedido errado,612.45
+2025-09-18,Fornecedor C,L09583,Crepe,Metragem incorreta,396.25
+2025-09-18,Fornecedor D,L09402,Crepe,Defeito no tecido,350.06
+2025-09-18,Fornecedor D,L09615,Tricoline,Metragem incorreta,115.84
+2025-09-18,Fornecedor E,L09392,Malha,Metragem incorreta,206.1
+2025-09-19,Fornecedor B,L09923,Crepe,Avaria no transporte,208.5
+2025-09-19,Fornecedor C,L09941,Viscose,Avaria no transporte,101.33
+2025-09-19,Fornecedor B,L09317,Tricoline,Defeito no tecido,441.54
+2025-09-19,Fornecedor D,L09146,Crepe,Metragem incorreta,109.91
+2025-09-21,Fornecedor A,L09487,Linho,Defeito no tecido,376.72
+2025-09-21,Fornecedor B,L09674,Malha,Metragem incorreta,235.71
+2025-09-21,Fornecedor D,L09541,Jeans,Pedido errado,349.4
+2025-09-21,Fornecedor D,L09476,Jeans,Pedido errado,126.79
+2025-09-21,Fornecedor E,L09119,Crepe,Cor divergente,551.74
+2025-09-21,Fornecedor A,L09624,Tricoline,Defeito no tecido,228.67
+2025-09-22,Fornecedor C,L09827,Malha,Metragem incorreta,599.28
+2025-09-22,Fornecedor B,L09534,Tricoline,Defeito no tecido,212.03
+2025-09-22,Fornecedor A,L09168,Linho,Metragem incorreta,398.1
+2025-09-23,Fornecedor C,L09218,Linho,Metragem incorreta,252.82
+2025-09-24,Fornecedor D,L09893,Malha,Defeito no tecido,597.22
+2025-09-24,Fornecedor B,L09741,Tricoline,Pedido errado,387.19
+2025-09-24,Fornecedor E,L09802,Viscose,Metragem incorreta,65.75
+2025-09-24,Fornecedor A,L09357,Viscose,Atraso na entrega,79.73
+2025-09-25,Fornecedor C,L09740,Jeans,Defeito no tecido,507.16
+2025-09-25,Fornecedor C,L09842,Viscose,Metragem incorreta,274.65
+2025-09-26,Fornecedor E,L09987,Crepe,Defeito no tecido,61.12
+2025-09-26,Fornecedor C,L09696,Viscose,Pedido errado,525.86
+2025-09-26,Fornecedor B,L09686,Jeans,Pedido errado,512.41
+2025-09-26,Fornecedor B,L09801,Linho,Defeito no tecido,136.44
+2025-09-28,Fornecedor E,L09619,Crepe,Avaria no transporte,174.16
+2025-09-28,Fornecedor D,L09946,Viscose,Metragem incorreta,177.4
+2025-09-28,Fornecedor A,L09791,Crepe,Defeito no tecido,547.64
+2025-09-28,Fornecedor D,L09553,Viscose,Metragem incorreta,656.18
+2025-09-29,Fornecedor B,L09757,Jeans,Defeito no tecido,721.97
+2025-09-30,Fornecedor B,L09910,Linho,Pedido errado,721.34
+2025-09-30,Fornecedor D,L09662,Malha,Pedido errado,185.82
+2025-10-01,Fornecedor B,L10882,Jeans,Pedido errado,401.01
+2025-10-01,Fornecedor C,L10889,Malha,Avaria no transporte,358.83
+2025-10-01,Fornecedor B,L10521,Tricoline,Atraso na entrega,468.72
+2025-10-03,Fornecedor D,L10315,Viscose,Atraso na entrega,220.01
+2025-10-03,Fornecedor A,L10615,Linho,Defeito no tecido,441.46
+2025-10-03,Fornecedor B,L10508,Crepe,Defeito no tecido,329.16
+2025-10-03,Fornecedor D,L10181,Viscose,Metragem incorreta,548.07
+2025-10-03,Fornecedor A,L10943,Viscose,Defeito no tecido,655.37
+2025-10-04,Fornecedor E,L10368,Jeans,Metragem incorreta,678.07
+2025-10-04,Fornecedor B,L10433,Linho,Metragem incorreta,320.62
+2025-10-04,Fornecedor E,L10319,Jeans,Defeito no tecido,446.44
+2025-10-06,Fornecedor D,L10568,Tricoline,Cor divergente,153.4
+2025-10-06,Fornecedor B,L10610,Malha,Defeito no tecido,394.23
+2025-10-07,Fornecedor B,L10134,Jeans,Atraso na entrega,359.8
+2025-10-07,Fornecedor D,L10334,Viscose,Avaria no transporte,251.34
+2025-10-07,Fornecedor B,L10970,Crepe,Metragem incorreta,369.49
+2025-10-08,Fornecedor A,L10777,Linho,Pedido errado,285.82
+2025-10-09,Fornecedor A,L10327,Linho,Cor divergente,313.11
+2025-10-09,Fornecedor A,L10898,Malha,Metragem incorreta,403.15
+2025-10-09,Fornecedor B,L10719,Crepe,Pedido errado,145.31
+2025-10-09,Fornecedor C,L10975,Jeans,Pedido errado,95.18
+2025-10-09,Fornecedor C,L10293,Tricoline,Metragem incorreta,295.25
+2025-10-10,Fornecedor D,L10334,Viscose,Defeito no tecido,235.84
+2025-10-12,Fornecedor B,L10673,Jeans,Avaria no transporte,425.31
+2025-10-12,Fornecedor B,L10672,Jeans,Cor divergente,213.75
+2025-10-12,Fornecedor E,L10455,Linho,Pedido errado,811.68
+2025-10-12,Fornecedor D,L10735,Linho,Atraso na entrega,420.74
+2025-10-12,Fornecedor D,L10259,Tricoline,Pedido errado,175.35
+2025-10-12,Fornecedor B,L10628,Jeans,Pedido errado,173.71
+2025-10-13,Fornecedor C,L10201,Crepe,Metragem incorreta,167.19
+2025-10-13,Fornecedor B,L10327,Jeans,Defeito no tecido,1536.14
+2025-10-13,Fornecedor E,L10728,Crepe,Avaria no transporte,203.78
+2025-10-13,Fornecedor B,L10688,Tricoline,Defeito no tecido,175.45
+2025-10-14,Fornecedor E,L10746,Jeans,Metragem incorreta,1112.85
+2025-10-14,Fornecedor E,L10271,Viscose,Metragem incorreta,293.58
+2025-10-15,Fornecedor D,L10180,Malha,Cor divergente,64.0
+2025-10-15,Fornecedor E,L10797,Malha,Avaria no transporte,351.66
+2025-10-16,Fornecedor B,L10407,Linho,Metragem incorreta,185.16
+2025-10-16,Fornecedor D,L10925,Tricoline,Defeito no tecido,768.32
+2025-10-16,Fornecedor D,L10219,Linho,Pedido errado,391.72
+2025-10-16,Fornecedor B,L10888,Viscose,Defeito no tecido,471.29
+2025-10-17,Fornecedor C,L10115,Crepe,Cor divergente,189.25
+2025-10-18,Fornecedor B,L10282,Malha,Avaria no transporte,1223.19
+2025-10-18,Fornecedor B,L10369,Viscose,Metragem incorreta,167.82
+2025-10-18,Fornecedor D,L10542,Malha,Avaria no transporte,223.37
+2025-10-18,Fornecedor E,L10391,Crepe,Avaria no transporte,271.81
+2025-10-19,Fornecedor D,L10200,Malha,Pedido errado,962.5
+2025-10-19,Fornecedor C,L10689,Crepe,Cor divergente,507.18
+2025-10-19,Fornecedor D,L10635,Tricoline,Avaria no transporte,328.11
+2025-10-20,Fornecedor D,L10158,Viscose,Metragem incorreta,386.3
+2025-10-21,Fornecedor B,L10198,Malha,Avaria no transporte,267.56
+2025-10-22,Fornecedor C,L10136,Linho,Cor divergente,598.88
+2025-10-22,Fornecedor D,L10221,Crepe,Avaria no transporte,35.78
+2025-10-22,Fornecedor E,L10334,Tricoline,Cor divergente,531.67
+2025-10-22,Fornecedor B,L10506,Viscose,Cor divergente,275.69
+2025-10-22,Fornecedor E,L10818,Viscose,Defeito no tecido,491.85
+2025-10-22,Fornecedor C,L10823,Tricoline,Pedido errado,124.65
+2025-10-23,Fornecedor B,L10108,Tricoline,Avaria no transporte,254.12
+2025-10-24,Fornecedor B,L10304,Viscose,Atraso na entrega,360.68
+2025-10-25,Fornecedor C,L10822,Malha,Cor divergente,327.59
+2025-10-25,Fornecedor A,L10391,Linho,Metragem incorreta,1174.17
+2025-10-26,Fornecedor B,L10423,Malha,Cor divergente,290.07
+2025-10-28,Fornecedor E,L10381,Malha,Cor divergente,313.18
+2025-10-28,Fornecedor B,L10185,Linho,Defeito no tecido,438.29
+2025-10-28,Fornecedor B,L10510,Linho,Defeito no tecido,424.59
+2025-10-28,Fornecedor E,L10745,Jeans,Defeito no tecido,507.83
+2025-10-29,Fornecedor E,L10650,Jeans,Pedido errado,613.61
+2025-10-31,Fornecedor D,L10471,Crepe,Cor divergente,380.37
+2025-10-31,Fornecedor B,L10864,Crepe,Pedido errado,450.92
+2025-10-31,Fornecedor B,L10653,Tricoline,Defeito no tecido,188.3
+2025-10-31,Fornecedor B,L10248,Viscose,Metragem incorreta,306.93
+2025-11-01,Fornecedor B,L11255,Tricoline,Metragem incorreta,174.21
+2025-11-01,Fornecedor C,L11749,Crepe,Metragem incorreta,386.96
+2025-11-02,Fornecedor A,L11695,Crepe,Defeito no tecido,235.97
+2025-11-02,Fornecedor A,L11306,Tricoline,Defeito no tecido,266.2
+2025-11-03,Fornecedor B,L11354,Viscose,Cor divergente,132.85
+2025-11-03,Fornecedor A,L11963,Viscose,Avaria no transporte,711.93
+2025-11-03,Fornecedor A,L11254,Tricoline,Defeito no tecido,205.33
+2025-11-04,Fornecedor A,L11388,Linho,Atraso na entrega,625.2
+2025-11-04,Fornecedor B,L11884,Crepe,Avaria no transporte,445.76
+2025-11-05,Fornecedor D,L11727,Linho,Defeito no tecido,619.7
+2025-11-05,Fornecedor B,L11234,Jeans,Avaria no transporte,240.13
+2025-11-06,Fornecedor E,L11744,Crepe,Atraso na entrega,177.6
+2025-11-06,Fornecedor A,L11663,Malha,Pedido errado,749.95
+2025-11-07,Fornecedor B,L11973,Tricoline,Metragem incorreta,314.3
+2025-11-09,Fornecedor C,L11592,Crepe,Defeito no tecido,290.29
+2025-11-09,Fornecedor D,L11150,Linho,Metragem incorreta,240.03
+2025-11-09,Fornecedor A,L11475,Jeans,Defeito no tecido,589.21
+2025-11-10,Fornecedor D,L11764,Crepe,Pedido errado,139.1
+2025-11-11,Fornecedor C,L11965,Linho,Pedido errado,479.76
+2025-11-11,Fornecedor D,L11723,Viscose,Cor divergente,842.64
+2025-11-13,Fornecedor B,L11948,Tricoline,Pedido errado,24.72
+2025-11-13,Fornecedor C,L11773,Malha,Pedido errado,161.21
+2025-11-13,Fornecedor A,L11466,Crepe,Avaria no transporte,46.14
+2025-11-13,Fornecedor A,L11682,Viscose,Avaria no transporte,291.39
+2025-11-13,Fornecedor B,L11100,Crepe,Defeito no tecido,80.55
+2025-11-15,Fornecedor B,L11672,Linho,Defeito no tecido,339.3
+2025-11-15,Fornecedor B,L11378,Crepe,Pedido errado,266.44
+2025-11-15,Fornecedor A,L11852,Tricoline,Avaria no transporte,400.39
+2025-11-15,Fornecedor D,L11415,Linho,Metragem incorreta,180.25
+2025-11-16,Fornecedor A,L11285,Viscose,Defeito no tecido,315.64
+2025-11-16,Fornecedor E,L11498,Crepe,Metragem incorreta,490.51
+2025-11-16,Fornecedor D,L11480,Malha,Avaria no transporte,184.13
+2025-11-17,Fornecedor A,L11774,Tricoline,Cor divergente,183.25
+2025-11-18,Fornecedor C,L11938,Malha,Avaria no transporte,241.63
+2025-11-19,Fornecedor B,L11685,Viscose,Pedido errado,585.85
+2025-11-19,Fornecedor B,L11291,Jeans,Metragem incorreta,408.82
+2025-11-20,Fornecedor C,L11553,Linho,Cor divergente,338.89
+2025-11-20,Fornecedor B,L11344,Linho,Metragem incorreta,702.16
+2025-11-20,Fornecedor D,L11336,Tricoline,Defeito no tecido,499.54
+2025-11-21,Fornecedor B,L11283,Jeans,Pedido errado,434.38
+2025-11-22,Fornecedor A,L11465,Linho,Pedido errado,639.07
+2025-11-22,Fornecedor A,L11323,Tricoline,Defeito no tecido,569.91
+2025-11-23,Fornecedor A,L11652,Viscose,Metragem incorreta,339.43
+2025-11-23,Fornecedor D,L11781,Malha,Metragem incorreta,273.79
+2025-11-24,Fornecedor B,L11751,Jeans,Metragem incorreta,312.45
+2025-11-24,Fornecedor C,L11172,Linho,Defeito no tecido,409.46
+2025-11-24,Fornecedor A,L11336,Jeans,Pedido errado,349.95
+2025-11-24,Fornecedor B,L11289,Tricoline,Pedido errado,77.94
+2025-11-25,Fornecedor A,L11332,Crepe,Atraso na entrega,513.22
+2025-11-25,Fornecedor B,L11919,Jeans,Defeito no tecido,894.93
+2025-11-25,Fornecedor B,L11663,Crepe,Metragem incorreta,646.68
+2025-11-25,Fornecedor D,L11455,Malha,Pedido errado,1046.07
+2025-11-25,Fornecedor B,L11553,Viscose,Defeito no tecido,121.03
+2025-11-25,Fornecedor B,L11740,Tricoline,Cor divergente,612.57
+2025-11-26,Fornecedor D,L11209,Viscose,Defeito no tecido,5.41
+2025-11-26,Fornecedor D,L11594,Viscose,Avaria no transporte,291.72
+2025-11-26,Fornecedor A,L11382,Jeans,Defeito no tecido,286.01
+2025-11-26,Fornecedor A,L11690,Malha,Metragem incorreta,192.97
+2025-11-26,Fornecedor A,L11754,Tricoline,Cor divergente,339.3
+2025-11-27,Fornecedor A,L11876,Viscose,Metragem incorreta,176.11
+2025-11-27,Fornecedor C,L11487,Viscose,Pedido errado,134.56
+2025-11-27,Fornecedor E,L11477,Crepe,Cor divergente,404.48
+2025-11-27,Fornecedor D,L11197,Jeans,Cor divergente,149.48
+2025-11-27,Fornecedor A,L11806,Linho,Avaria no transporte,357.25
+2025-11-27,Fornecedor B,L11544,Malha,Avaria no transporte,556.07
+2025-11-27,Fornecedor B,L11713,Jeans,Cor divergente,433.41
+2025-11-27,Fornecedor B,L11369,Jeans,Defeito no tecido,1264.92
+2025-11-28,Fornecedor B,L11653,Linho,Pedido errado,990.52
+2025-11-29,Fornecedor B,L11409,Tricoline,Metragem incorreta,327.8
+2025-11-29,Fornecedor B,L11674,Malha,Metragem incorreta,408.91
+2025-11-30,Fornecedor C,L11455,Malha,Cor divergente,87.08
+2025-11-30,Fornecedor A,L11313,Crepe,Defeito no tecido,228.71
+2025-11-30,Fornecedor A,L11603,Malha,Cor divergente,396.98
+2025-12-01,Fornecedor A,L12883,Linho,Pedido errado,83.47
+2025-12-02,Fornecedor B,L12740,Linho,Pedido errado,25.12
+2025-12-02,Fornecedor C,L12661,Malha,Avaria no transporte,256.6
+2025-12-04,Fornecedor E,L12288,Linho,Cor divergente,331.88
+2025-12-04,Fornecedor D,L12857,Tricoline,Avaria no transporte,273.08
+2025-12-05,Fornecedor C,L12811,Crepe,Metragem incorreta,694.79
+2025-12-07,Fornecedor C,L12674,Jeans,Avaria no transporte,693.32
+2025-12-07,Fornecedor B,L12428,Linho,Defeito no tecido,308.56
+2025-12-08,Fornecedor C,L12173,Linho,Atraso na entrega,162.24
+2025-12-08,Fornecedor A,L12642,Linho,Atraso na entrega,164.86
+2025-12-08,Fornecedor C,L12489,Jeans,Defeito no tecido,201.17
+2025-12-08,Fornecedor B,L12336,Crepe,Defeito no tecido,645.11
+2025-12-10,Fornecedor A,L12273,Linho,Metragem incorreta,256.1
+2025-12-11,Fornecedor B,L12502,Crepe,Atraso na entrega,67.12
+2025-12-11,Fornecedor E,L12559,Jeans,Atraso na entrega,511.48
+2025-12-11,Fornecedor A,L12596,Jeans,Atraso na entrega,237.81
+2025-12-12,Fornecedor A,L12800,Linho,Cor divergente,412.69
+2025-12-12,Fornecedor E,L12985,Tricoline,Metragem incorreta,238.62
+2025-12-13,Fornecedor A,L12776,Linho,Defeito no tecido,161.59
+2025-12-13,Fornecedor D,L12556,Jeans,Metragem incorreta,729.76
+2025-12-14,Fornecedor A,L12396,Malha,Metragem incorreta,888.88
+2025-12-14,Fornecedor B,L12410,Malha,Pedido errado,142.63
+2025-12-15,Fornecedor A,L12582,Tricoline,Defeito no tecido,533.86
+2025-12-15,Fornecedor E,L12738,Viscose,Metragem incorreta,475.95
+2025-12-17,Fornecedor B,L12568,Jeans,Metragem incorreta,410.0
+2025-12-18,Fornecedor B,L12635,Linho,Cor divergente,75.33
+2025-12-19,Fornecedor B,L12253,Linho,Metragem incorreta,374.28
+2025-12-19,Fornecedor B,L12256,Malha,Avaria no transporte,184.07
+2025-12-21,Fornecedor D,L12856,Linho,Avaria no transporte,279.8
+2025-12-21,Fornecedor D,L12678,Viscose,Cor divergente,361.44
+2025-12-22,Fornecedor C,L12919,Viscose,Defeito no tecido,54.67
+2025-12-22,Fornecedor B,L12307,Viscose,Atraso na entrega,251.73
+2025-12-22,Fornecedor B,L12482,Viscose,Cor divergente,346.59
+2025-12-22,Fornecedor C,L12727,Crepe,Defeito no tecido,689.57
+2025-12-23,Fornecedor B,L12636,Viscose,Pedido errado,879.46
+2025-12-23,Fornecedor B,L12732,Linho,Avaria no transporte,70.79
+2025-12-23,Fornecedor B,L12233,Viscose,Defeito no tecido,1422.49
+2025-12-25,Fornecedor A,L12726,Jeans,Metragem incorreta,147.58
+2025-12-25,Fornecedor A,L12115,Linho,Metragem incorreta,580.46
+2025-12-27,Fornecedor E,L12130,Jeans,Pedido errado,159.55
+2025-12-27,Fornecedor A,L12939,Linho,Defeito no tecido,82.43
+2025-12-28,Fornecedor A,L12719,Malha,Avaria no transporte,353.54
+2025-12-28,Fornecedor B,L12496,Malha,Avaria no transporte,149.22
+2025-12-28,Fornecedor E,L12731,Malha,Defeito no tecido,562.81
+2025-12-29,Fornecedor B,L12779,Jeans,Metragem incorreta,47.68
+2025-12-30,Fornecedor B,L12689,Tricoline,Avaria no transporte,131.5
